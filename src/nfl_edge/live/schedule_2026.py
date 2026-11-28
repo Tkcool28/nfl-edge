@@ -140,6 +140,18 @@ def validate_schedule(payload: dict[str, Any]) -> dict[str, Any]:
         seen_games.add(gid)
         seen_teams.update((away, home))
 
+    if "surface_authority" in payload:
+        from .surface_authority_2026 import SurfaceAuthorityError, validate_record
+
+        records = payload["surface_authority"]
+        if not isinstance(records, dict) or set(records) != seen_games:
+            raise LiveScheduleError("binary surface authority game coverage drift")
+        try:
+            for game in games:
+                validate_record(records[game["game_id"]], game)
+        except (KeyError, TypeError, SurfaceAuthorityError) as exc:
+            raise LiveScheduleError(f"invalid binary surface authority: {exc}") from exc
+
     _utc(str(payload.get("verified_at_utc")), field="verified_at_utc")
     _utc(str(payload.get("context_verified_at_utc")), field="context_verified_at_utc")
     _required_text(payload.get("schedule_version"), field="schedule_version")

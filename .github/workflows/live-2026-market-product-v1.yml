@@ -115,7 +115,12 @@ jobs:
             tests/live/test_live_markets_2026.py \
             tests/live/test_schedule_verification_2026.py \
             tests/live/test_live_product_2026.py \
-            tests/live/test_live_product_headline_hotfix_v1.py
+            tests/live/test_live_product_headline_hotfix_v1.py \
+            tests/operations/test_production_refresh_v1.py::test_saved_response_replay_never_calls_provider \
+            tests/operations/test_production_refresh_v1.py::test_started_game_replay_reuses_football_and_retains_both_raw_captures
+
+      - name: Reproduce the frozen binary Ridge Totals Arm B
+        run: python scripts/verify_binary_totals_v1.py --output "$RUNNER_TEMP/binary-totals-reference"
 
       - name: Record zero-credit gate proof
         if: always()

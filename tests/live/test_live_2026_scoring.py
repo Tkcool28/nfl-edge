@@ -1,14 +1,17 @@
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import polars as pl
 import pytest
 
+from nfl_edge.live.binary_totals_v1 import BINARY_TOTALS_VERSION, surface_class
 from nfl_edge.live.qb_inputs import adjustment_from_passing_epa
 from nfl_edge.live.roof import RoofResolver
-from nfl_edge.live.scorer_2026 import canonical_snapshot_bytes, score_week1
+from nfl_edge.live.scorer_2026 import canonical_snapshot_bytes, score_week, score_week1
 from nfl_edge.live.sleeper_qb import SleeperExpectedQBResolver, SleeperQBSource
+from nfl_edge.live.surface_authority_2026 import SCHEMA as SURFACE_SCHEMA
 from nfl_edge.live.state_2026 import bootstrap_entering_2026_state
 from nfl_edge.live.week1_2026 import (
     EXPECTED_MISSING_ROOF_GAME_IDS,
@@ -273,3 +276,44 @@ def test_week1_schedule_fixture_remains_real_16_game_surface():
     assert {
         game["game_id"] for game in schedule["games"] if game["roof_type"] is None
     } == EXPECTED_MISSING_ROOF_GAME_IDS
+
+def test_binary_surface_refit_leaves_other_live_model_outputs_identical(entering_state, tmp_path):
+    legacy = ROOT / "data/live/2026/week1_schedule_v1.json"
+    schedule = json.loads(legacy.read_text())
+    records = {}
+    for game in schedule["games"]:
+        gid = game["game_id"]
+        original = game["surface"]
+        game["surface"] = surface_class(original)
+        records[gid] = {
+            "schema": SURFACE_SCHEMA, "registry_sha256": "a" * 64, "basis": "nflverse",
+            "original_surface": original, "original_binary_class": game["surface"],
+            "surface_class": game["surface"], "source_ids": [], "source_disagrees": False,
+            "event_time_revalidation_required": False,
+            "identity": {
+                "game_id": gid, "venue_id": game["venue_id"], "venue_name": game["venue"],
+                "neutral": game["neutral_site"],
+            },
+        }
+    schedule["surface_authority"] = records  # Synthetic, point-in-time contract fixture.
+    schedule["verified_at_utc"] = AS_OF
+    candidate = tmp_path / "binary.json"
+    candidate.write_text(json.dumps(schedule))
+    common = dict(repository_root=ROOT, prediction_as_of_utc=AS_OF,
+                  resolver=SleeperExpectedQBResolver(_synthetic_source()), entering_state=entering_state)
+    baseline = score_week(schedule_path=legacy, **common)
+    binary = score_week(schedule_path=candidate, **common)
+    assert binary["model_versions"]["ridge_totals_r4"] == BINARY_TOTALS_VERSION
+    assert baseline["model_versions"]["ridge_totals_r4"] != BINARY_TOTALS_VERSION
+    changed_totals = 0
+    for old, new in zip(baseline["games"], binary["games"], strict=True):
+        assert old["game_id"] == new["game_id"]
+        for key in ("qb_elo", "expected_margin", "xgboost_v2"):
+            # The snapshot can change input provenance while preserving model decisions.
+            assert {k: v for k, v in old["football_outputs"][key].items() if k != "input_identity"} == {
+                k: v for k, v in new["football_outputs"][key].items() if k != "input_identity"
+            }
+        changed_totals += old["football_outputs"]["ridge_totals_r4"]["prediction"] != (
+            new["football_outputs"]["ridge_totals_r4"]["prediction"]
+        )
+    assert changed_totals

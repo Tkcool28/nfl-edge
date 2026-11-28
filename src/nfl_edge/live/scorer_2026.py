@@ -14,6 +14,7 @@ from nfl_edge.features.pipeline import FeatureInputs
 
 from nfl_edge.contracts.common_v1 import MODEL_OUTPUT_STATUSES, SUPPORT_STATES
 from nfl_edge.contracts.runtime_interfaces_v1 import LiveScorerRequest
+from nfl_edge.live.binary_totals_v1 import BINARY_TOTALS_VERSION
 from nfl_edge.live.features_2026 import (
     QB_SCOREABLE_STATES,
     LiveWeekFeatures,
@@ -32,7 +33,7 @@ from nfl_edge.live.roof_scenarios import missing_roof_scenario_evaluation
 from nfl_edge.live.sleeper_qb import SleeperExpectedQBResolver
 from nfl_edge.live.state_2026 import Entering2026FootballState, bootstrap_entering_2026_state
 from nfl_edge.live.totals_features import materialize_live_totals_feature_block
-from nfl_edge.live.schedule_2026 import load_schedule
+from nfl_edge.live.schedule_2026 import _utc as _schedule_utc, load_schedule
 
 SNAPSHOT_SCHEMA = "NFL_EDGE_LIVE_FOOTBALL_SNAPSHOT_V1"
 MODEL_VERSIONS = {
@@ -213,6 +214,14 @@ def score_week(
     root = Path(repository_root).resolve()
     state = entering_state or bootstrap_entering_2026_state(root)
     schedule = load_schedule(root / schedule_path)
+    binary_surface = "surface_authority" in schedule
+    model_versions = dict(MODEL_VERSIONS)
+    if binary_surface:
+        if _schedule_utc(schedule["verified_at_utc"], field="surface observed time") > _schedule_utc(
+            prediction_as_of_utc, field="prediction_as_of_utc"
+        ):
+            raise LiveScoringError("binary surface authority postdates the prediction cutoff")
+        model_versions["ridge_totals_r4"] = BINARY_TOTALS_VERSION
     season = int(schedule["season"])
     week = int(schedule["week"])
     game_count = len(schedule["games"])
@@ -245,11 +254,11 @@ def score_week(
         qb_state_version=f"{state.state_version}:qb-elo",
         qb_snapshot_version=resolver.source.snapshot_id,
         resolved_expected_qb_version=f"resolved-qb:{_sha(resolved_identity)[:24]}",
-        frozen_model_artifact_versions=MODEL_VERSIONS,
+        frozen_model_artifact_versions=model_versions,
         feature_state_versions={
             "live_football_features": f"features-v1+live-{season}-week{week}-v1",
             "live_football_context": str(schedule["context_version"]),
-            "totals": "totals-v1-exact90",
+            "totals": "totals-v1-exact90-binary-surface" if binary_surface else "totals-v1-exact90",
         },
     ).validate()
 
@@ -328,6 +337,7 @@ def score_week(
             prior_history=state.totals_training,
             current_games=totals_frozen.model_frame,
             block=qb_usable_block,
+            binary_surface=binary_surface,
         )
         totals_by = {
             str(gid): float(value)
@@ -411,7 +421,10 @@ def score_week(
                 state_version=state.state_version,
                 game_id=gid,
                 model=model,
-                football_context=football_context,
+                football_context=(
+                    {**football_context, "totals_model_version": BINARY_TOTALS_VERSION}
+                    if binary_surface and model == "ridge_totals_r4" else football_context
+                ),
                 qb_provenance=qb_provenance if model != "expected_margin" else None,
             )
             for model in MODEL_VERSIONS
@@ -430,7 +443,7 @@ def score_week(
                 prediction=totals_by[gid],
                 support="SUPPORTED",
                 input_identity=base_identity["ridge_totals_r4"],
-                artifact_version=MODEL_VERSIONS["ridge_totals_r4"],
+                artifact_version=model_versions["ridge_totals_r4"],
             )
             roof = roof_by[gid]
             if xgb_warmup:
@@ -512,7 +525,7 @@ def score_week(
                 prediction=None,
                 support=support,
                 input_identity=base_identity["ridge_totals_r4"],
-                artifact_version=MODEL_VERSIONS["ridge_totals_r4"],
+                artifact_version=model_versions["ridge_totals_r4"],
                 warnings=warnings,
             )
 
@@ -575,7 +588,7 @@ def score_week(
         "history_complete_through_utc": request.history_complete_through_utc,
         "qb_snapshot_version": request.qb_snapshot_version,
         "resolved_expected_qb_version": request.resolved_expected_qb_version,
-        "model_versions": dict(MODEL_VERSIONS),
+        "model_versions": model_versions,
         "sleeper_source": {
             "path": str(resolver.source.audit_root),
             "snapshot_id": resolver.source.snapshot_id,
@@ -593,7 +606,7 @@ def score_week(
         "guardrails": {
             "market_data_read": False,
             "odds_api_called": False,
-            "methodology_changed": False,
+            "methodology_changed": binary_surface,
             "tuning_performed": False,
             "current_outcomes_read": False,
             "xgboost_chronological_refit_preserved": True,

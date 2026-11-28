@@ -1,0 +1,419 @@
+{
+  "as_of_utc": "2026-11-26T18:07:45Z",
+  "event_time_revalidation": [
+    "2026_13_BUF_NE",
+    "2026_13_CAR_MIN",
+    "2026_13_CIN_CLE",
+    "2026_13_DAL_SEA",
+    "2026_13_DET_ATL",
+    "2026_13_GB_NO",
+    "2026_13_HOU_PIT",
+    "2026_13_JAX_CHI",
+    "2026_13_KC_LAR",
+    "2026_13_LAC_TB",
+    "2026_13_MIA_DEN",
+    "2026_13_PHI_ARI",
+    "2026_13_SF_NYG",
+    "2026_13_WAS_TEN"
+  ],
+  "expected_games": 14,
+  "games": {
+    "2026_13_BUF_NE": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873105",
+      "expected_espn_venue_id": "3738",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_BUF_NE",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "BOS00",
+        "venue_name": "Gillette Stadium"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "artificial",
+      "original_surface": "fieldturf",
+      "physical_venue": "nfl-venue-gillette-stadium",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-b-NE-gamebook"
+      ],
+      "surface_class": "artificial",
+      "venue": "Gillette Stadium",
+      "venue_id": "BOS00"
+    },
+    "2026_13_CAR_MIN": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873106",
+      "expected_espn_venue_id": "5239",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_CAR_MIN",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "MIN01",
+        "venue_name": "U.S. Bank Stadium"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "artificial",
+      "original_surface": "sportturf",
+      "physical_venue": "nfl-venue-u-s-bank-stadium",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-a-min-gamebook"
+      ],
+      "surface_class": "artificial",
+      "venue": "U.S. Bank Stadium",
+      "venue_id": "MIN01"
+    },
+    "2026_13_CIN_CLE": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873097",
+      "expected_espn_venue_id": "3679",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_CIN_CLE",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "CLE00",
+        "venue_name": "Huntington Bank Field"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "grass",
+      "original_surface": "grass",
+      "physical_venue": "nfl-venue-huntington-bank-field",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-b-CLE-gamebook"
+      ],
+      "surface_class": "grass",
+      "venue": "Huntington Bank Field",
+      "venue_id": "CLE00"
+    },
+    "2026_13_DAL_SEA": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873108",
+      "expected_espn_venue_id": "3673",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_DAL_SEA",
+        "gameday": "2026-12-07",
+        "neutral": false,
+        "venue_id": "SEA00",
+        "venue_name": "Lumen Field"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "artificial",
+      "original_surface": "fieldturf",
+      "physical_venue": "nfl-venue-lumen-field",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-a-sea-gamebook"
+      ],
+      "surface_class": "artificial",
+      "venue": "Lumen Field",
+      "venue_id": "SEA00"
+    },
+    "2026_13_DET_ATL": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873098",
+      "expected_espn_venue_id": "5348",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_DET_ATL",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "ATL97",
+        "venue_name": "Mercedes-Benz Stadium"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "artificial",
+      "original_surface": "fieldturf",
+      "physical_venue": "nfl-venue-mercedes-benz-stadium",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-b-ATL-gamebook"
+      ],
+      "surface_class": "artificial",
+      "venue": "Mercedes-Benz Stadium",
+      "venue_id": "ATL97"
+    },
+    "2026_13_GB_NO": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873099",
+      "expected_espn_venue_id": "3493",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_GB_NO",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "NOR00",
+        "venue_name": "Caesars Superdome"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "artificial",
+      "original_surface": "sportturf",
+      "physical_venue": "nfl-venue-caesars-superdome",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-b-NO-gamebook"
+      ],
+      "surface_class": "artificial",
+      "venue": "Caesars Superdome",
+      "venue_id": "NOR00"
+    },
+    "2026_13_HOU_PIT": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873107",
+      "expected_espn_venue_id": "3752",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_HOU_PIT",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "PIT00",
+        "venue_name": "Acrisure Stadium"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "grass",
+      "original_surface": "grass",
+      "physical_venue": "nfl-venue-acrisure-stadium",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-a-pit-gamebook"
+      ],
+      "surface_class": "grass",
+      "venue": "Acrisure Stadium",
+      "venue_id": "PIT00"
+    },
+    "2026_13_JAX_CHI": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873100",
+      "expected_espn_venue_id": "3933",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_JAX_CHI",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "CHI98",
+        "venue_name": "Soldier Field"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "grass",
+      "original_surface": "grass",
+      "physical_venue": "nfl-venue-soldier-field",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-b-CHI-gamebook"
+      ],
+      "surface_class": "grass",
+      "venue": "Soldier Field",
+      "venue_id": "CHI98"
+    },
+    "2026_13_KC_LAR": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873096",
+      "expected_espn_venue_id": "7065",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_KC_LAR",
+        "gameday": "2026-12-03",
+        "neutral": false,
+        "venue_id": "LAX01",
+        "venue_name": "SoFi Stadium"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "artificial",
+      "original_surface": "matrixturf",
+      "physical_venue": "nfl-venue-sofi-stadium",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-a-la-gamebook",
+        "domestic-a-lac-gamebook"
+      ],
+      "surface_class": "artificial",
+      "venue": "SoFi Stadium",
+      "venue_id": "LAX01"
+    },
+    "2026_13_LAC_TB": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873101",
+      "expected_espn_venue_id": "3886",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_LAC_TB",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "TAM00",
+        "venue_name": "Raymond James Stadium"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "grass",
+      "original_surface": "grass",
+      "physical_venue": "nfl-venue-raymond-james-stadium",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-b-TB-gamebook"
+      ],
+      "surface_class": "grass",
+      "venue": "Raymond James Stadium",
+      "venue_id": "TAM00"
+    },
+    "2026_13_MIA_DEN": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873103",
+      "expected_espn_venue_id": "3937",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_MIA_DEN",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "DEN00",
+        "venue_name": "Empower Field at Mile High"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "grass",
+      "original_surface": "grass",
+      "physical_venue": "nfl-venue-empower-field-at-mile-high",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-b-DEN-gamebook"
+      ],
+      "surface_class": "grass",
+      "venue": "Empower Field at Mile High",
+      "venue_id": "DEN00"
+    },
+    "2026_13_PHI_ARI": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873104",
+      "expected_espn_venue_id": "3970",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_PHI_ARI",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "PHO00",
+        "venue_name": "State Farm Stadium"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "grass",
+      "original_surface": "grass",
+      "physical_venue": "nfl-venue-state-farm-stadium",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-b-ARI-gamebook"
+      ],
+      "surface_class": "grass",
+      "venue": "State Farm Stadium",
+      "venue_id": "PHO00"
+    },
+    "2026_13_SF_NYG": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873095",
+      "expected_espn_venue_id": "3839",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_SF_NYG",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "NYC01",
+        "venue_name": "MetLife Stadium"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "artificial",
+      "original_surface": "fieldturf",
+      "physical_venue": "nfl-venue-metlife-stadium",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": false,
+      "source_ids": [
+        "domestic-a-nyg-gamebook",
+        "domestic-a-nyj-gamebook"
+      ],
+      "surface_class": "artificial",
+      "venue": "MetLife Stadium",
+      "venue_id": "NYC01"
+    },
+    "2026_13_WAS_TEN": {
+      "basis": "season_venue",
+      "event_time_revalidation_required": true,
+      "expected_espn_event_id": "401873102",
+      "expected_espn_venue_id": "3810",
+      "identity": {
+        "configuration": null,
+        "game_id": "2026_13_WAS_TEN",
+        "gameday": "2026-12-06",
+        "neutral": false,
+        "venue_id": "NAS00",
+        "venue_name": "Nissan Stadium"
+      },
+      "missing_nflverse": false,
+      "original_binary_class": "grass",
+      "original_surface": "grass",
+      "physical_venue": "nfl-venue-nissan-stadium",
+      "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+      "schema": "NFL_EDGE_BINARY_SURFACE_AUTHORITY_V1",
+      "source_disagrees": true,
+      "source_ids": [
+        "domestic-a-ten-gamebook"
+      ],
+      "surface_class": "artificial",
+      "venue": "Nissan Stadium",
+      "venue_id": "NAS00"
+    }
+  },
+  "invalid_rows": [],
+  "missing_nflverse_fields": [],
+  "missing_scheduled_games": [],
+  "observed_games": 14,
+  "paid_provider_requests": 0,
+  "ready_for_rollover": true,
+  "registry_matches": {
+    "season_venue": 14
+  },
+  "registry_sha256": "f867fa2ce6da41450e176d7eb6ecc9967c99afc326e207820d081a36ef1cee04",
+  "season": 2026,
+  "source_disagreements": [
+    "2026_13_WAS_TEN"
+  ],
+  "status": "READY_WITH_EVENT_REVALIDATION",
+  "unresolved_venues": [],
+  "week": 13
+}
