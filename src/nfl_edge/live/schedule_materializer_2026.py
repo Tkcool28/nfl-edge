@@ -27,6 +27,7 @@ EASTERN = ZoneInfo("America/New_York")
 
 SurfaceRecovery = tuple[str, dict[str, Any]] | None
 SurfaceResolver = Callable[[Mapping[str, Any], str, SurfaceRecovery], SurfaceRecovery]
+BinarySurfaceResolver = Callable[[Mapping[str, Any], str], dict[str, Any]]
 
 
 class ScheduleMaterializationError(RuntimeError):
@@ -115,6 +116,7 @@ def build_week_schedule(
     week: int,
     observed_at_utc: str,
     resolve_surface: SurfaceResolver | None = None,
+    resolve_binary_surface: BinarySurfaceResolver | None = None,
 ) -> dict[str, Any]:
     _utc(observed_at_utc)
     selected = [
@@ -129,21 +131,31 @@ def build_week_schedule(
 
     games: list[dict[str, Any]] = []
     surface_recoveries: list[dict[str, Any]] = []
+    binary_records: dict[str, Any] = {}
     for row in selected:
         away = _canonical_team(row, "away_team")
         home = _canonical_team(row, "home_team")
         game_id = f"{season}_{week:02d}_{away}_{home}"
-        try:
-            recovered = recover_missing_surface(row, canonical_game_id=game_id)
-            if resolve_surface is not None:
-                recovered = resolve_surface(row, game_id, recovered)
-        except SurfaceEvidenceError as exc:
-            raise ScheduleMaterializationError(str(exc)) from exc
-        if recovered is None:
-            surface = _required(row, "surface").lower()
+        if resolve_binary_surface is not None:
+            from .surface_authority_2026 import SurfaceAuthorityError
+            try:
+                decision = resolve_binary_surface(row, game_id)
+            except (SurfaceAuthorityError, NFLVerse2026IdentityError, KeyError, TypeError, ValueError) as exc:
+                raise ScheduleMaterializationError(str(exc)) from exc
+            binary_records[game_id] = decision
+            surface = decision["surface_class"]
         else:
-            surface, provenance = recovered
-            surface_recoveries.append(provenance)
+            try:
+                recovered = recover_missing_surface(row, canonical_game_id=game_id)
+                if resolve_surface is not None:
+                    recovered = resolve_surface(row, game_id, recovered)
+            except SurfaceEvidenceError as exc:
+                raise ScheduleMaterializationError(str(exc)) from exc
+            if recovered is None:
+                surface = _required(row, "surface").lower()
+            else:
+                surface, provenance = recovered
+                surface_recoveries.append(provenance)
         roof_type, roof_structure = _roof(row)
         location = str(row.get("location") or "").strip().lower()
         games.append(
@@ -183,6 +195,8 @@ def build_week_schedule(
     }
     if surface_recoveries:
         payload["surface_recovery"] = surface_recoveries
+    if binary_records:
+        payload["surface_authority"] = binary_records
     try:
         return validate_schedule(payload)
     except LiveScheduleError as exc:
@@ -196,6 +210,7 @@ def choose_active_schedule(
     active_as_of_utc: str,
     observed_at_utc: str,
     resolve_surface: SurfaceResolver | None = None,
+    resolve_binary_surface: BinarySurfaceResolver | None = None,
 ) -> dict[str, Any]:
     now = _utc(active_as_of_utc)
     # Week selection needs only source identity and kickoff time. Requiring
@@ -244,6 +259,7 @@ def choose_active_schedule(
         week=max(eligible),
         observed_at_utc=observed_at_utc,
         resolve_surface=resolve_surface,
+        resolve_binary_surface=resolve_binary_surface,
     )
 
 def fetch_nflverse_rows(*, session: requests.Session | None = None) -> list[dict[str, str]]:

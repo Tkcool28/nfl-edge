@@ -13,6 +13,7 @@ if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
 from nfl_edge.live.evidence_2026 import materialize_settled_evidence  # noqa: E402
+from nfl_edge.live.surface_authority_2026 import SurfaceAuthority  # noqa: E402
 
 
 def main() -> int:
@@ -23,11 +24,16 @@ def main() -> int:
         "--stored-kickoff-evidence-only", action="store_true",
         help="Reuse stored historical verifications without requesting ESPN.",
     )
+    parser.add_argument(
+        "--binary-surface-authority", action="store_true",
+        help="Use the reviewed registry and binary totals on newly observed schedules.",
+    )
     args = parser.parse_args()
     evidence = materialize_settled_evidence(
         output_dir=args.output_dir,
         active_as_of_utc=args.active_as_of_utc,
         verify_historical_kickoffs=not args.stored_kickoff_evidence_only,
+        surface_authority=SurfaceAuthority() if args.binary_surface_authority else None,
     )
     print(json.dumps({
         "status": "LIVE_WEEKLY_INPUTS_MATERIALIZED",

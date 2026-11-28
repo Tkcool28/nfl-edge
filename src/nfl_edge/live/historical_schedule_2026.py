@@ -21,7 +21,9 @@ from .schedule_materializer_2026 import (
     build_week_schedule,
 )
 from .schedule_verification_2026 import ScheduleVerificationError, historical_kickoff_evidence
+from .surface_authority_2026 import game_context
 from .surface_evidence_2026 import KNOWN_SURFACES
+from .binary_totals_v1 import surface_class
 
 SURFACE_RECOVERY_SCHEMA = 'NFL_EDGE_EXACT_GAME_CHECKPOINT_SURFACE_V1'
 SCHEMA = 'NFL_EDGE_HISTORICAL_SCHEDULE_CHECKPOINT_V1'
@@ -30,6 +32,7 @@ REVIEWED_ROOT = Path(__file__).resolve().parents[3] / 'config/historical_schedul
 FIELDS = ('season', 'week', 'game_type', 'game_id', 'gameday', 'gametime',
           'away_team', 'home_team', 'stadium', 'stadium_id', 'location',
           'away_rest', 'home_rest', 'surface', 'roof')
+BINARY_CONTEXT_FIELDS = ('espn', 'espn_venue_id', 'nfl_playing_configuration')
 
 
 class HistoricalScheduleError(RuntimeError):
@@ -40,14 +43,15 @@ def sha(payload):
     return hashlib.sha256(json.dumps(payload, sort_keys=True, allow_nan=False).encode()).hexdigest()
 
 
-def source_rows(rows, week):
-    return [{k: r.get(k) for k in FIELDS} for r in rows
+def source_rows(rows, week, *, binary=False):
+    fields = FIELDS + BINARY_CONTEXT_FIELDS if binary else FIELDS
+    return [{k: r.get(k) for k in fields} for r in rows
             if str(r.get('season')) == '2026' and str(r.get('week')) == str(week) and r.get('game_type') == 'REG']
 
 
 def checkpoint(rows, payload):
     return {'schema_version': SCHEMA, 'source_url': NFLVERSE_GAMES_URL,
-            'source_rows': source_rows(rows, payload['week']), 'schedule': payload}
+            'source_rows': source_rows(rows, payload['week'], binary='surface_authority' in payload), 'schedule': payload}
 
 
 def _load_bundle(directory, ref, week):
@@ -122,7 +126,12 @@ def _checkpoint_surface(bundle, ref, row, game_id, observed, reviewed):
     if _utc(source_observed) > _utc(observed):
         raise ScheduleMaterializationError(f'{game_id}: surface checkpoint observed after materialization')
     surface = str(old.get('surface') or '').strip().lower()
-    if surface not in KNOWN_SURFACES or game['surface'] != surface:
+    if 'surface_authority' in schedule:
+        record = schedule['surface_authority'][game_id]
+        supported = record['basis'] == 'nflverse' and surface_class(surface) == game['surface']
+    else:
+        supported = surface in KNOWN_SURFACES and game['surface'] == surface
+    if not supported:
         raise ScheduleMaterializationError(f'{game_id}: checkpoint lacks a supported observed surface')
     if reviewed is not None and reviewed[0] != surface:
         raise ScheduleMaterializationError(f'{game_id}: conflicting exact-game surface evidence')
@@ -132,7 +141,7 @@ def _checkpoint_surface(bundle, ref, row, game_id, observed, reviewed):
         'source_observed_at_utc': source_observed,
         'original_surface': row.get('surface'),
         'surface': surface,
-        'verified_surface_class': 'grass' if surface == 'grass' else 'artificial',
+        'verified_surface_class': surface_class(surface),
         'source_identity': context,
     }
 
@@ -159,9 +168,26 @@ def _replay(root, bundle):
             return reviewed
         return _checkpoint_surface(source(ref), ref, row, game_id, observed, reviewed)
 
+    records = payload.get('surface_authority')
+
+    def resolve_binary(row, game_id):
+        record = records[game_id]
+        if (record['identity'] != game_context(row, game_id)
+                or record['original_surface'] != row.get('surface')
+                or record['original_binary_class'] != surface_class(row.get('surface'))):
+            raise HistoricalScheduleError(f'{game_id}: binary surface checkpoint observation mismatch')
+        if record['basis'] == 'exact_checkpoint':
+            proof = record['checkpoint']
+            ref = proof['source_checkpoint_sha256']
+            token, original = _checkpoint_surface(source(ref), ref, row, game_id, observed, None)
+            if original != proof or surface_class(token) != record['surface_class']:
+                raise HistoricalScheduleError(f'{game_id}: binary surface recovery proof mismatch')
+        return record
+
     try:
         replay = build_week_schedule(bundle['source_rows'], season=2026, week=week,
-                                     observed_at_utc=observed, resolve_surface=resolve)
+                                     observed_at_utc=observed, resolve_surface=resolve,
+                                     resolve_binary_surface=resolve_binary if records is not None else None)
     except (ScheduleMaterializationError, NFLVerse2026IdentityError) as exc:
         raise HistoricalScheduleError(f'Week {week}: invalid checkpoint replay context: {exc}') from exc
     if replay != payload:
@@ -201,6 +227,9 @@ def active_surface_resolver(root, observed):
                     if recovery['surface'] != supplied:
                         raise ScheduleMaterializationError(f'{game_id}: conflicting upstream surface after recovery')
                 return reviewed
+            binary = schedule.get('surface_authority', {}).get(game_id)
+            if binary and binary['basis'] == 'exact_checkpoint':
+                recovery = binary['checkpoint']
             if recovery:
                 # Keep a direct link to the observed source across repeated omissions.
                 ref = recovery['source_checkpoint_sha256']
@@ -218,10 +247,20 @@ def active_surface_resolver(root, observed):
     return resolve
 
 
+def binary_surface_resolver(authority, root, observed):
+    """Read PR #154's validated checkpoint only when registry evidence is insufficient."""
+    prior = active_surface_resolver(root, observed)
+    return lambda row, game_id: authority.resolve(
+        row, game_id, observed, checkpoint=lambda current, gid: prior(current, gid, None),
+    )
+
+
 def reuse(
     root: Path, rows, week: int, *, allow_reviewed: bool = False,
     acquire_espn: Callable[[str], tuple[bytes, str]] | None = None,
     kickoff_audit: list[dict] | None = None,
+    resolve_binary_surface: Callable | None = None,
+    surface_audit: list[dict] | None = None,
 ):
     manifest = _manifest(root)
     ref = _pinned_ref(manifest, week)
@@ -234,7 +273,8 @@ def reuse(
     bundle = _load_bundle(directory, ref, week)
     payload = bundle['schedule']
     archived = bundle['source_rows']
-    current = source_rows(rows, week)
+    binary_records = payload.get('surface_authority')
+    current = source_rows(rows, week, binary=binary_records is not None)
     if len(current) != len(archived):
         raise HistoricalScheduleError(f'Week {week}: checkpoint slate completeness drift')
     _replay(root, bundle)
@@ -242,7 +282,8 @@ def reuse(
     discrepancies = []
     for old, new in zip(sorted(archived, key=lambda r: str(r['game_id'])),
                         sorted(current, key=lambda r: str(r['game_id'])), strict=True):
-        for field in FIELDS:
+        fields = FIELDS + BINARY_CONTEXT_FIELDS if binary_records is not None else FIELDS
+        for field in fields:
             if field == 'roof':
                 try:
                     if _roof(old) == _roof(new):
@@ -255,11 +296,31 @@ def reuse(
                 supplied = str(new[field] or '').strip().lower()
                 if not supplied:
                     continue
+                if binary_records is not None:
+                    gid = canonical_schedule_game_id(old, season=2026, week=week)
+                    if surface_class(new[field]) == binary_records[gid]['surface_class']:
+                        continue
                 if not str(old[field] or '').strip():
                     # The replayed schedule binds the recovered value. Accept
                     # its later reappearance upstream, but reject a different value.
                     game_id = canonical_schedule_game_id(old, season=2026, week=week)
                     if supplied == recovered_surfaces[game_id]:
+                        continue
+                if (old[field] != new[field] and resolve_binary_surface is not None
+                        and surface_class(new[field]) is not None):
+                    gid = canonical_schedule_game_id(old, season=2026, week=week)
+                    try:
+                        decision = resolve_binary_surface(new, gid)
+                    except ValueError as exc:
+                        raise HistoricalScheduleError(f'{gid}: changed historical surface unresolved: {exc}') from exc
+                    if (decision['basis'] in {'exact_game', 'season_venue'}
+                            and surface_class(new[field]) == decision['surface_class']):
+                        if surface_audit is not None:
+                            surface_audit.append({
+                                'checkpoint_sha256': ref, 'archived_original_surface': old[field],
+                                'archived_model_surface': recovered_surfaces[gid],
+                                'current_authority': decision,
+                            })
                         continue
             # One-time LV@SF source reconciliation; retain the pregame archive
             # (including 21:05Z and its as-of), never backdate corrected knowledge.

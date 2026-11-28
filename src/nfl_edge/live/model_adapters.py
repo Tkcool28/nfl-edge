@@ -44,6 +44,7 @@ from nfl_edge.backtest.xgboost_walk_forward_v2 import (
     construct_adaptive_split,
 )
 from nfl_edge.features.totals_v1.feature_table import EXACT_90_COLUMNS
+from nfl_edge.live.binary_totals_v1 import binary_totals_predictors, fit_binary_totals
 from nfl_edge.holdout.expected_margin_2025 import (
     FROZEN_CANDIDATE_ID as EXPECTED_MARGIN_CANDIDATE_ID,
     _assert_expected_margin_contract,
@@ -440,6 +441,7 @@ def predict_expected_margin_block(
 
 def predict_ridge_totals_r4_block(
     *, prior_history: pl.DataFrame, current_games: pl.DataFrame, block: LiveBlock,
+    binary_surface: bool = False,
 ) -> dict[str, Any]:
     _assert_frozen_model_contract()
     required = set(IDENTITY_COLUMNS) | set(EXACT_90_COLUMNS) | {"target_total_points"}
@@ -466,8 +468,12 @@ def predict_ridge_totals_r4_block(
         raise LiveFootballContractError("Ridge Totals current target leaked")
     training_x = _pandas_predictors(prior_history.select(list(EXACT_90_COLUMNS)), "ridge")
     current_x = _pandas_predictors(current.select(list(EXACT_90_COLUMNS)), "ridge")
-    model = build_candidate_model(RIDGE_TOTALS_CANDIDATE_ID)
-    model.fit(training_x, target.to_list())
+    if binary_surface:
+        model = fit_binary_totals(training_x, target.to_list())
+        current_x = binary_totals_predictors(current_x)
+    else:
+        model = build_candidate_model(RIDGE_TOTALS_CANDIDATE_ID)
+        model.fit(training_x, target.to_list())
     predictions = [float(x) for x in model.predict(current_x)]
     if len(predictions) != current.height or not all(isfinite(x) for x in predictions):
         raise LiveFootballContractError("Ridge Totals R4 produced malformed predictions")

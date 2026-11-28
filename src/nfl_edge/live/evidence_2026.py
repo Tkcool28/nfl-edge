@@ -27,6 +27,7 @@ from nfl_edge.features.totals_v1.pbp_semantics import REQUIRED_PBP_COLUMNS
 from nfl_edge.live.historical_schedule_2026 import (
     HistoricalScheduleError,
     active_surface_resolver,
+    binary_surface_resolver,
     checkpoint,
     reuse,
 )
@@ -46,6 +47,7 @@ from nfl_edge.live.schedule_materializer_2026 import (
     fetch_nflverse_rows,
 )
 from nfl_edge.live.schedule_verification_2026 import acquire_espn_evidence
+from nfl_edge.live.surface_authority_2026 import SurfaceAuthority
 
 PLAYER_STATS_URL = (
     "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet"
@@ -410,11 +412,13 @@ def _materialize_settled_evidence(
     session: requests.Session | None = None,
     schedule_rows: list[Mapping[str, Any]] | None = None,
     verify_historical_kickoffs: bool = True,
+    surface_authority: SurfaceAuthority | None = None,
 ) -> SettledSeasonEvidence:
     observed = _now()
     active_as_of = active_as_of_utc or observed
     rows = list(schedule_rows) if schedule_rows is not None else fetch_nflverse_rows(session=session)
     root = Path(output_dir)
+    resolve_binary = binary_surface_resolver(surface_authority, root, observed) if surface_authority else None
     try:
         active = choose_active_schedule(
             rows,
@@ -422,6 +426,7 @@ def _materialize_settled_evidence(
             active_as_of_utc=active_as_of,
             observed_at_utc=observed,
             resolve_surface=active_surface_resolver(root, observed),
+            resolve_binary_surface=resolve_binary,
         )
     except ScheduleMaterializationError as exc:
         raise ScheduleMaterializationError(
@@ -443,14 +448,22 @@ def _materialize_settled_evidence(
     for week in range(1, active_week):
         try:
             kickoff_audit = []
-            bundle = reuse(root, rows, week, acquire_espn=acquire_espn, kickoff_audit=kickoff_audit)
+            surface_audit = []
+            bundle = reuse(
+                root, rows, week, acquire_espn=acquire_espn, kickoff_audit=kickoff_audit,
+                resolve_binary_surface=resolve_binary, surface_audit=surface_audit,
+            )
             if bundle is None:
                 try:
-                    payload = build_week_schedule(rows, season=2026, week=week, observed_at_utc=observed)
+                    payload = build_week_schedule(
+                        rows, season=2026, week=week, observed_at_utc=observed,
+                        resolve_binary_surface=resolve_binary,
+                    )
                 except ScheduleMaterializationError:
                     bundle = reuse(
                         root, rows, week, allow_reviewed=True,
                         acquire_espn=acquire_espn, kickoff_audit=kickoff_audit,
+                        resolve_binary_surface=resolve_binary, surface_audit=surface_audit,
                     )
                     if bundle is None:
                         raise
@@ -472,6 +485,8 @@ def _materialize_settled_evidence(
         decisions.append({"week": week, "decision": decision, "checkpoint_sha256": checkpoint_sha(bundle)})
         if kickoff_audit:
             decisions[-1]["kickoff_reconciliations"] = kickoff_audit
+        if surface_audit:
+            decisions[-1]["surface_reconciliations"] = surface_audit
         _write_json_atomic(root / f"week{week}_schedule_v1.json", payload)
     for payload in schedules.values():
         surface_recoveries.extend(payload.get("surface_recovery", []))
@@ -520,7 +535,12 @@ def _materialize_settled_evidence(
         if surface_recoveries:
             manifest["surface_recovery"] = surface_recoveries
         for bundle in bundles.values():
-            _write_json_atomic(root / "schedule_checkpoints" / f"{checkpoint_sha(bundle)}.json", bundle)
+            path = root / "schedule_checkpoints" / f"{checkpoint_sha(bundle)}.json"
+            if path.exists():
+                if checkpoint_sha(json.loads(path.read_text())) != checkpoint_sha(bundle):
+                    raise SettledEvidenceError(f"immutable checkpoint corruption: {path}")
+            else:
+                _write_json_atomic(path, bundle)
         for name, frame in empties.items():
             _write_parquet_atomic(root / f"settled_{name}.parquet", frame)
         _write_json_atomic(root / "settled_evidence_manifest.json", manifest)
@@ -607,6 +627,7 @@ def materialize_settled_evidence(
     session: requests.Session | None = None,
     schedule_rows: list[Mapping[str, Any]] | None = None,
     verify_historical_kickoffs: bool = True,
+    surface_authority: SurfaceAuthority | None = None,
 ) -> SettledSeasonEvidence:
     root = Path(output_dir)
     with _evidence_lock(root, exclusive=True):
@@ -616,6 +637,7 @@ def materialize_settled_evidence(
             session=session,
             schedule_rows=schedule_rows,
             verify_historical_kickoffs=verify_historical_kickoffs,
+            surface_authority=surface_authority,
         )
 
 

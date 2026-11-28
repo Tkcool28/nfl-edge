@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+from copy import deepcopy
 from pathlib import Path
 
 from jsonschema import Draft202012Validator
@@ -316,3 +317,34 @@ def test_started_discrepancy_uses_canonical_product_and_publication_contracts(tm
     observation = json.loads(Path(capture["runtime_path"]).read_text())
     assert observation["capture_mode"] == "REPO_SIMULATION"
     assert all(lane["game_id"] != gid for lane in observation["lanes"].values())
+
+def test_totals_migration_cannot_change_any_selector_card_or_lane_inputs():
+    from nfl_edge.live.binary_totals_v1 import BINARY_TOTALS_VERSION
+
+    state = load_entering_2026_product_state(ROOT / "data/live/2026/entering_product_state_v1.json")
+    schedule = load_week1_schedule(SCHEDULE)
+    legacy = _football_snapshot(schedule)
+    binary = deepcopy(legacy)
+    binary["model_versions"]["ridge_totals_r4"] = BINARY_TOTALS_VERSION
+    for i, game in enumerate(binary["games"]):
+        total = game["football_outputs"]["ridge_totals_r4"]
+        total["artifact_version"] = BINARY_TOTALS_VERSION
+        total["prediction"] += 12 if i % 2 else -12
+    markets = _market_snapshot(schedule)
+    results = [build_product_snapshot(root=ROOT, football_snapshot=football, market_snapshot=markets,
+                                      decision_state=state) for football in (legacy, binary)]
+    (previous, previous_proof), (candidate, candidate_proof) = results
+    for result in (previous, candidate):
+        validate_product_snapshot(result)
+        Draft202012Validator(json.loads(SCHEMA.read_text())).validate(result)
+    assert list(previous["headlines"]) == ["hit_rate", "balanced", "value"]
+    assert previous["headlines"] == candidate["headlines"]
+    previous_rows, candidate_rows = [proof["selector_evidence"]["rows"]
+                                     for proof in (previous_proof, candidate_proof)]
+    assert [row for row in previous_rows if row["market_type"] != "total"] == [
+        row for row in candidate_rows if row["market_type"] != "total"
+    ]
+    assert [row for row in previous_rows if row["market_type"] == "total"] != [
+        row for row in candidate_rows if row["market_type"] == "total"
+    ]
+    assert not any(row["model_candidate"] for row in candidate_rows if row["market_type"] == "total")
