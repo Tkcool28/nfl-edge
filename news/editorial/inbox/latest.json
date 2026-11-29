@@ -1,14 +1,14 @@
 {
  "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
- "submitted_at_utc": "2026-11-28T13:20:14Z",
- "research_generated_at_utc": "2026-11-28T13:20:14Z",
+ "submitted_at_utc": "2026-11-29T01:12:39Z",
+ "research_generated_at_utc": "2026-11-29T01:12:39Z",
  "article": {
   "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-  "edition": "Morning Brief",
-  "title": "NFL EDGE Saturday Morning Brief",
-  "dek": "Sunday is a backup-quarterback slate, the board held all three cards overnight, and rain is coming to Cincinnati and Cleveland.",
-  "published_at_utc": "2026-11-28T13:20:14Z",
-  "research_generated_at_utc": "2026-11-28T13:20:14Z",
+  "edition": "Evening Brief",
+  "title": "NFL EDGE Saturday Evening Brief",
+  "dek": "Saturday's injury calls are in, the rain forecast firmed up, and the Sunday-night total slid — the board's cards are the evening check.",
+  "published_at_utc": "2026-11-29T01:12:39Z",
+  "research_generated_at_utc": "2026-11-29T01:12:39Z",
   "sections": [
    {
     "icon": "📰",
@@ -16,79 +16,70 @@
     "title": "What Matters Today",
     "items": [
      {
-      "headline": "Sunday's quarterback carousel: new names under center in seven games",
+      "headline": "Sunday night is getting wetter — and Bowers is still a question mark",
       "paragraphs": [
-       "Sunday's slate is full of new names at quarterback. Baltimore starts Jacoby Brissett at Houston — Lamar Jackson is on injured reserve with a thumb injury, and backup Tyler Huntley is on IR too. Brissett has started two games for the Ravens since they traded for him from Arizona, and he is 0-2 in them.",
-       "Las Vegas starts rookie Fernando Mendoza for the third time, Sunday night in Cleveland. He is the No. 1 overall pick, and the Raiders named him a team captain for the game. New England starts Tommy DeVito, the Chargers start DJ Uiagalelei, and San Francisco starts Mac Jones — all three were set Friday when Drake Maye, Justin Herbert and Brock Purdy were ruled out.",
-       "The rest of the board: Geno Smith leads the Jets at Miami, where Kyle McCord makes his third straight start for the Dolphins. Arizona starts Josh Johnson. Tennessee starts Cam Ward. The app already has every one of these names — the cards below were built on them."
+       "Las Vegas tight end Brock Bowers is still questionable for Sunday night in Cleveland. He missed Friday's practice with the ankle injury that kept him out last week, and the Raiders signed tight end Carter Runyon to the active roster on Saturday.",
+       "The weather is not helping. Rain is now a near certainty in Cleveland for the 8:20 p.m. ET kickoff — around 48 degrees, wind gusting to about 38 mph. The total for the game has already slid from 41 to 38.5 at Circa.",
+       "Bowers is a game-time call. Las Vegas inactives land about 90 minutes before kickoff, around 6:50 p.m. ET. If he sits, rookie quarterback Fernando Mendoza loses his best target in his first prime-time start, in the worst weather of the weekend."
       ],
-      "takeaway": "Seven Sunday games have a backup or new starter at quarterback. The app already knows — read the cards as they are, not as they were last week.",
+      "takeaway": "Bowers is the one name to watch before Sunday night. Check the board after inactives land — don't guess on a game-time call.",
       "evidence_ids": [
-       "ev-brissett",
-       "ev-mendoza",
-       "ev-qbs"
+       "ev-bowers",
+       "ev-weather-eve",
+       "ev-total-move"
       ],
       "sources": [
        {
-        "label": "Houston Texans",
-        "url": "https://www.houstontexans.com/news/know-the-texans-foe-week-12-baltimore-ravens-2026"
+        "label": "NBC Sports",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-sign-te-carter-runyon-to-active-roster"
        },
        {
-        "label": "Raiders Wire",
-        "url": "https://raiderswire.usatoday.com/story/sports/nfl/raiders/2026/11/27/raiders-qb-fernando-mendoza-named-team-captain-for-third-nfl-start/92982606007/"
-       },
-       {
-        "label": "NFL EDGE product/latest",
-        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+        "label": "Heavy — Raiders-Browns weather",
+        "url": "https://heavy.com/sports/nfl/las-vegas-raiders/raiders-browns-sunday-weather-forecast-delay/"
        }
       ]
      },
      {
-      "headline": "Injury board: Henry is back, Hunter is out",
+      "headline": "Saturday's injury calls: McMillan is in, Winfield is out",
       "paragraphs": [
-       "Derrick Henry cleared the concussion protocol Friday after full practices Thursday and Friday, and he is set to play Sunday at Houston. Baltimore's run game is its best route to keeping this one close.",
-       "Houston will be without edge rusher Danielle Hunter, out with a hamstring injury. The Texans also ruled out receiver Kayshon Boutte and tight end Brevin Jordan.",
-       "Nothing else moved overnight on the injury front. Purdy, Herbert and Maye were all ruled out Friday, and their backups are already in the app."
+       "Carolina wide receiver Tetairoa McMillan is active for Monday night at Tampa Bay — he was cleared Saturday after carrying a questionable tag. The Panthers also got tight end Darren Waller, linebacker Jaelan Phillips and tight end Mitchell Evans back.",
+       "Tampa Bay goes the other way. Safety Antoine Winfield Jr. is out for Monday night with an ankle injury. Carolina linebacker Bobby Okereke is out too, with a foot injury.",
+       "Two more from Saturday: New England put wide receiver A.J. Brown on injured reserve with a hamstring injury, and Minnesota added linebacker Blake Cashman to the report as questionable with a back injury for Sunday against Atlanta."
       ],
-      "takeaway": "Henry plays, Hunter doesn't. Both were decided Friday — nothing new overnight.",
+      "takeaway": "McMillan plays Monday, Winfield doesn't. Both were decided Saturday — the Sunday quarterback names are unchanged.",
       "evidence_ids": [
-       "ev-injuries",
-       "ev-qb-outs"
+       "ev-inj-sat"
       ],
       "sources": [
        {
-        "label": "The Banner",
-        "url": "https://www.thebanner.com/sports/ravens-nfl/ravens-texans-jacoby-brissett-cj-stroud-playoffs-afc-north-L2ZNR7TNWBFZXITZX6V2P4V4TY/"
+        "label": "CypherOdds injury moves",
+        "url": "https://cypherodds.com/news/football-nfl/nfl-injury-report-moves-for-saturday-november-28-injuries-nfl-20261128"
        },
        {
-        "label": "San Francisco 49ers",
-        "url": "https://www.49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf"
-       },
-       {
-        "label": "New England Patriots",
-        "url": "https://www.patriots.com/news/week-12-injury-report-patriots-at-chargers"
+        "label": "Footballguys news",
+        "url": "https://www.footballguys.com/news.php?page=0"
        }
       ]
      },
      {
-      "headline": "Rain coming Sunday in Cincinnati and Cleveland",
+      "headline": "Rain firms up for Sunday — and snow is possible in Pittsburgh",
       "paragraphs": [
-       "Rain is forecast for Sunday in Cincinnati, where the Saints visit the Bengals at 1:00 p.m. ET — around 48 to 50 degrees, with a 94 to 100 percent chance of rain during the game and wind gusting to about 28 mph.",
-       "Rain is also forecast for Sunday night in Cleveland, where the Raiders visit the Browns at 8:20 p.m. ET — around 47 to 48 degrees, a 97 to 100 percent chance of rain, wind gusting to about 31 mph.",
-       "Santa Clara could see light rain too, with wind around 17 mph gusting to 32 for Seahawks at 49ers at 4:25 p.m. ET. Miami looks dry. Wet weather is a fact to know, not a totals edge on its own."
+       "The rain forecast firmed up Saturday. Cincinnati is now at an 87 to 95 percent chance of rain during the Saints-Bengals game, 1:00 p.m. ET, around 50 degrees with gusts to about 38 mph. Cleveland is at a near-certain 100 percent.",
+       "Santa Clara is wet too: Seahawks at 49ers, 4:25 p.m. ET, around 65 degrees with a 73 to 90 percent chance of rain and gusts to about 32 mph. Indianapolis is likely to see rain as well, but Lucas Oil Stadium has a roof — expect it closed.",
+       "Denver at Pittsburgh could see light snow, around 37 degrees at kickoff. Miami and Jacksonville stay dry."
       ],
-      "takeaway": "Two Sunday games will be wet. Know it before kickoff — don't bet the weather by itself.",
+      "takeaway": "Three outdoor games will be wet, one could be snowy. Know the weather before kickoff — don't bet the weather by itself.",
       "evidence_ids": [
-       "ev-weather"
+       "ev-weather-eve"
       ],
       "sources": [
        {
-        "label": "Sharp Shot Picks",
-        "url": "https://sharpshotpicks.com/nfl-weather/"
+        "label": "Heavy — Raiders-Browns weather",
+        "url": "https://heavy.com/sports/nfl/las-vegas-raiders/raiders-browns-sunday-weather-forecast-delay/"
        },
        {
-        "label": "FFBeacon",
-        "url": "https://ffbeacon.com/season/weather"
+        "label": "Heavy — Seahawks-49ers weather",
+        "url": "https://heavy.com/sports/nfl/seattle-seahawks/seahawks-49ers-weather-forecast-darnold-jones/"
        }
       ]
      }
@@ -100,23 +91,19 @@
     "title": "What It Means for NFL EDGE",
     "items": [
      {
-      "headline": "The board held all three cards — and it already has the new quarterbacks",
+      "headline": "The evening board moved: a new Balanced card and a pricier Hit Rate",
       "paragraphs": [
-       "Nothing changed on the board overnight. Hit Rate is still Cleveland moneyline -230 on FanDuel for Sunday night, with the app giving the Browns about a 65 percent chance to win. That is the card most likely to win — not the best value. Its expected value is negative, and the app says so plainly. Hit Rate is about win probability, not profit.",
-       "Balanced is still Indianapolis +5.5 at -105 on FanDuel, hosting the Giants at 1:00 p.m. ET. The app gives the Colts about a 51 percent chance to cover. It is the middle ground: a strong pick without paying too much. The worst price the app still calls a bet is -108.",
-       "Value is still empty. No offer met the Value contract this morning, so there is no Value card. That is the app telling you nothing is priced wrong enough to chase — not a broken board.",
-       "All three cards were built after the quarterback news landed. The backup names are already in the numbers. If your book still shows a line from before a quarterback change, tap Check, type in your book's line and price, and the app runs it back through the model and gives you a bet or no-bet verdict on your price."
+       "The evening board moved since the morning. Here is what it says now.",
+       "Hit Rate is still Cleveland moneyline at -260 on FanDuel for Las Vegas at Cleveland at 8:20 p.m. ET Sunday. The app gives it about a 64 percent chance to win. That is the card most likely to win — not the best value. Its expected value is negative, and the app says so plainly. Hit Rate is about win probability, not profit. The worst price the app still calls a bet on this card is -269.",
+       "Balanced is a new card tonight: Carolina +3 at -110 on DraftKings, Carolina at Tampa Bay at 8:15 p.m. ET Monday. The app gives it about a 50 percent chance to cover. It is the middle ground: a strong pick without paying too much. The worst price the app still calls a bet is -113. The old card, Indianapolis +5.5, drifted to -115 on FanDuel — past the morning's -108 play-through — so the app let it go.",
+       "Value is still empty. No offer met the Value contract tonight, so there is no Value card. That is the app telling you nothing is priced wrong enough to chase — not a broken board.",
+       "No new quarterback news landed since the morning. The seven backup names from this morning still stand, and the board already has every one of them. If your book still shows a line from before a quarterback change, tap Check, type in your book's line and price, and the app runs it back through the model and gives you a bet or no-bet verdict on your price."
       ],
-      "takeaway": "Same three cards as last night, built on the new quarterbacks. Read them as they are now.",
+      "takeaway": "Hit Rate got pricier, Balanced swapped to Carolina. Read the new cards as they are — and Check your book's price.",
       "evidence_ids": [
-       "ev-board"
+       "ev-board-eve"
       ],
-      "sources": [
-       {
-        "label": "NFL EDGE product/latest",
-        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-       }
-      ]
+      "sources": []
      }
     ]
    },
@@ -127,14 +114,14 @@
     "mode": "learning",
     "items": [
      {
-      "headline": "Handle vs. bets: two numbers that tell different stories",
+      "headline": "Play-through: the worst price the app still calls a bet",
       "paragraphs": [
-       "When you see a betting split, you usually see two numbers: handle and bets. Handle is the share of the money. Bets is the share of the tickets. They sound alike. They tell different stories.",
-       "Here is a clearly labeled hypothetical. Say 70 percent of the tickets are on the favorite, but only 40 percent of the money is. That means lots of small bets on the favorite and fewer, bigger bets on the underdog. The crowd and the money disagree — and that disagreement is what a Fade watches for.",
-       "When both numbers point the same way — most tickets and most money on the same side — there is no disagreement to read. That is not a Fade. It is just a popular side.",
-       "We checked the free splits board this morning. It showed a college game, not an NFL one, so there is no NFL split to read today — and no Fade without one."
+       "Every card on the board has a play-through. It is the worst price the app still calls a bet.",
+       "Here is a clearly labeled hypothetical. Say a card shows a pick at -150, and the play-through is -160. At -150, the app says bet. At -170, it says no bet — same team, same game, worse price.",
+       "The play-through is the line between a good price and a bad one. A number past it is not a better version of the same bet. It is a different bet, and the app will not bless it.",
+       "That is why the brief keeps telling you to Check your book's number. Your book's price is the one that matters, and the play-through is how the app judges it."
       ],
-      "takeaway": "Handle is the money, bets are the tickets. When they disagree, pay attention — when they agree, there is nothing to fade.",
+      "takeaway": "Know the play-through before you bet — if your price is past it, the app says no bet, even on the right team.",
       "editorial_only": true,
       "evidence_ids": [],
       "sources": []
@@ -147,20 +134,21 @@
     "title": "Line Movement",
     "items": [
      {
-      "headline": "The cards didn't move overnight — and that's the news",
+      "headline": "The cards moved since the morning — and the Sunday-night total slid",
       "paragraphs": [
-       "The morning board is identical to last night's: same Hit Rate, same Balanced, same empty Value, same prices. Cleveland moneyline is still -230 on FanDuel. Indianapolis +5.5 is still -105.",
-       "No card crossed its play-through overnight, and no card disappeared. When the board holds still after a night of quarterback news, it means the prices already had the news in them.",
+       "Two changes since the morning. Hit Rate is still Cleveland moneyline, but the price moved from -230 to -260 on FanDuel — the market steamed the Browns, and the app's play-through moved with it to -269, so it is still a bet. Balanced is a new card: Indianapolis +5.5 drifted to -115 on FanDuel, past the morning's -108 play-through, so the app swapped it for Carolina +3 at -110 on DraftKings for Monday night at Tampa Bay. Value is still empty.",
+       "One real move happened away from the cards: the Las Vegas-Cleveland total slid from 41 to 38.5 at Circa as the rain forecast firmed up. That is the weather showing up in the market, not a new opinion on either team.",
        "Your book may not have caught up. If the number on your screen is better than the card's number, tap Check and type it in — the app re-runs your price and tells you bet or no bet. If it is worse than the play-through, the app says no bet, same team, same game."
       ],
-      "takeaway": "No movement on the cards overnight. If your book's number differs from the card, Check it before you bet.",
+      "takeaway": "The cards moved — Hit Rate got pricier and Balanced swapped. The Sunday-night total moved on the weather too. If your book's number differs from the card, Check it before you bet.",
       "evidence_ids": [
-       "ev-board"
+       "ev-board-eve",
+       "ev-total-move"
       ],
       "sources": [
        {
-        "label": "NFL EDGE product/latest",
-        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+        "label": "Heavy — Raiders-Browns weather",
+        "url": "https://heavy.com/sports/nfl/las-vegas-raiders/raiders-browns-sunday-weather-forecast-delay/"
        }
       ]
      }
@@ -172,16 +160,22 @@
     "title": "Today's Tip",
     "items": [
      {
-      "headline": "Check before kickoff — inactives land about 90 minutes out",
+      "headline": "One check before Sunday night — inactives land about 90 minutes out",
       "paragraphs": [
-       "Inactives land about 90 minutes before kickoff. That is the last hard news before the games, and it can change a game — a late scratch at running back or on the offensive line matters.",
-       "So check the board in the morning and check it again before kickoff. If your book has a good number now and Check says bet, take it — the Sunday late rush on big-name teams can push a line past the app's playable number while you wait.",
-       "And one honest note: settlement here is manual. The tracker only works if you are honest with yourself. Log the losers too — that is how the board gets better."
+       "The last hard news before Sunday night lands with inactives, about 90 minutes before the 8:20 p.m. ET kickoff — around 6:50 p.m. ET. That is when you learn whether Bowers plays.",
+       "If your book has a good number now and Check says bet, take it. The Sunday late rush on big-name teams can push a line past the app's playable number while you wait. A good number today beats a hoped-for number tomorrow.",
+       "And check the board again in the morning — it refreshes every morning and evening, and the Sunday morning edition will have the final injury picture."
       ],
-      "takeaway": "Check twice today: once now, once before kickoff. And log every result, win or lose.",
-      "editorial_only": true,
-      "evidence_ids": [],
-      "sources": []
+      "takeaway": "Check inactives before Sunday night, and take a good number when Check says bet — don't wait on a hope.",
+      "evidence_ids": [
+       "ev-bowers"
+      ],
+      "sources": [
+       {
+        "label": "NBC Sports",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-sign-te-carter-runyon-to-active-roster"
+       }
+      ]
      }
     ]
    }
@@ -189,110 +183,85 @@
  },
  "evidence": [
   {
-   "evidence_id": "ev-qbs",
-   "category": "injury",
-   "verification": "INTERNAL_CANONICAL",
-   "fact": "Morning board generated 2026-11-28T12:08:57Z (Week 12). Expected starters: Jacoby Brissett (BAL), C.J. Stroud (HOU), Fernando Mendoza (LV), Deshaun Watson (CLE), Tommy DeVito (NE), DJ Uiagalelei (LAC), Mac Jones (SF), Sam Darnold (SEA), J.J. McCarthy (NYG), Anthony Richardson Sr. (IND), Geno Smith (NYJ), Kyle McCord (MIA), Josh Johnson (ARI), Jayden Daniels (WAS), Cam Ward (TEN), Trevor Lawrence (JAX), Michael Penix Jr. (ATL), Kirk Cousins (MIN), Joe Burrow (CIN), Tyler Shough (NO).",
-   "interpretation": "Sunday's slate is full of backup and new starters at quarterback, and the app's numbers were built on those names.",
-   "app_guidance": "Read the cards as they are now — they already reflect the quarterback changes.",
-   "sources": [
-    {
-     "label": "NFL EDGE product/latest",
-     "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-    }
-   ]
-  },
-  {
-   "evidence_id": "ev-brissett",
+   "evidence_id": "ev-bowers",
    "category": "injury",
    "verification": "EXTERNAL_VERIFIED",
-   "fact": "Lamar Jackson (thumb) and Tyler Huntley (toe) are both on injured reserve, so Jacoby Brissett starts at quarterback for Baltimore at Houston on Sunday. Brissett was traded to Baltimore from Arizona three weeks ago and is 0-2 in his two Ravens starts, with 1 touchdown and 2 interceptions.",
-   "interpretation": "Baltimore's offense runs through the run game and short passing with Brissett; Houston is a 6.5-point home favorite.",
-   "app_guidance": "The app already lists Brissett as the expected starter — the board's Houston numbers were built on him.",
+   "fact": "Las Vegas tight end Brock Bowers is listed as questionable (ankle) for Sunday night at Cleveland. He was limited Wednesday and Thursday, did not practice Friday, and missed last week's loss at Denver with the same ankle injury. The Raiders signed tight end Carter Runyon to the active roster on Saturday.",
+   "interpretation": "Bowers is a genuine game-time call for the Sunday night game, and the Raiders are preparing to play without him.",
+   "app_guidance": "Las Vegas inactives land about 90 minutes before the 8:20 p.m. ET kickoff. Check the board after they land before trusting any price on this game.",
    "sources": [
     {
-     "label": "Houston Texans",
-     "url": "https://www.houstontexans.com/news/know-the-texans-foe-week-12-baltimore-ravens-2026"
-    }
-   ]
-  },
-  {
-   "evidence_id": "ev-mendoza",
-   "category": "injury",
-   "verification": "EXTERNAL_VERIFIED",
-   "fact": "Las Vegas rookie quarterback Fernando Mendoza, the No. 1 overall pick in the 2026 NFL Draft, makes his third start Sunday night at Cleveland, and the Raiders named him a team captain for the game. He started the past two weeks after the Raiders traded Kirk Cousins to Minnesota.",
-   "interpretation": "Mendoza's third start comes on the road in the rain in Cleveland; the rookie is still looking for his first win as a starter.",
-   "app_guidance": "The app already lists Mendoza as the expected starter for Sunday night.",
-   "sources": [
-    {
-     "label": "Raiders Wire",
-     "url": "https://raiderswire.usatoday.com/story/sports/nfl/raiders/2026/11/27/raiders-qb-fernando-mendoza-named-team-captain-for-third-nfl-start/92982606007/"
-    }
-   ]
-  },
-  {
-   "evidence_id": "ev-injuries",
-   "category": "injury",
-   "verification": "EXTERNAL_VERIFIED",
-   "fact": "Derrick Henry cleared the concussion protocol on Friday after full practices on Thursday and Friday, and he is set to play Sunday at Houston. Houston will be without edge rusher Danielle Hunter (hamstring), receiver Kayshon Boutte and tight end Brevin Jordan.",
-   "interpretation": "Baltimore gets its strongest downhill runner back; Houston loses its top edge rusher.",
-   "app_guidance": "Both are already reflected in the board — Henry's return helps Baltimore's run-first route to keeping it close.",
-   "sources": [
-    {
-     "label": "The Banner",
-     "url": "https://www.thebanner.com/sports/ravens-nfl/ravens-texans-jacoby-brissett-cj-stroud-playoffs-afc-north-L2ZNR7TNWBFZXITZX6V2P4V4TY/"
-    }
-   ]
-  },
-  {
-   "evidence_id": "ev-qb-outs",
-   "category": "injury",
-   "verification": "EXTERNAL_VERIFIED",
-   "fact": "Brock Purdy (ankle) was ruled out Friday for Sunday's game against Seattle; Mac Jones will start for San Francisco. Justin Herbert (concussion) was ruled out Friday for Sunday's game against New England; DJ Uiagalelei will start for the Chargers. Drake Maye (fibula) is out for New England, so Tommy DeVito starts for the Patriots.",
-   "interpretation": "Three Sunday games changed quarterbacks on Friday; the board has already caught up.",
-   "app_guidance": "The app already lists Jones, Uiagalelei and DeVito as expected starters.",
-   "sources": [
-    {
-     "label": "San Francisco 49ers",
-     "url": "https://www.49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf"
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-sign-te-carter-runyon-to-active-roster"
     },
     {
-     "label": "New England Patriots",
-     "url": "https://www.patriots.com/news/week-12-injury-report-patriots-at-chargers"
+     "label": "Raiders Wire / USA Today",
+     "url": "https://raiderswire.usatoday.com/story/sports/nfl/raiders/2026/11/27/raiders-final-week-12-injury-report-breakdown-browns/92985672007/"
     }
    ]
   },
   {
-   "evidence_id": "ev-weather",
+   "evidence_id": "ev-inj-sat",
+   "category": "injury",
+   "verification": "EXTERNAL_VERIFIED",
+   "fact": "Saturday injury-report moves: Carolina WR Tetairoa McMillan went from questionable to active for Monday night at Tampa Bay; Carolina TE Darren Waller, LB Jaelan Phillips and TE Mitchell Evans were also activated. Tampa Bay S Antoine Winfield Jr. went from questionable to out (ankle) for Monday night. Carolina LB Bobby Okereke went from questionable to out (foot). New England placed WR A.J. Brown on injured reserve (hamstring). Minnesota added LB Blake Cashman as questionable (back) for Sunday vs Atlanta.",
+   "interpretation": "The Monday-night game tilts slightly toward Carolina's passing game with McMillan in and Winfield out; none of the Saturday moves changes a Sunday card's quarterback picture.",
+   "app_guidance": "These are Monday-night and depth-chart moves. The Sunday cards were already built on the settled quarterback names.",
+   "sources": [
+    {
+     "label": "CypherOdds injury moves",
+     "url": "https://cypherodds.com/news/football-nfl/nfl-injury-report-moves-for-saturday-november-28-injuries-nfl-20261128"
+    },
+    {
+     "label": "Footballguys news",
+     "url": "https://www.footballguys.com/news.php?page=0"
+    }
+   ]
+  },
+  {
+   "evidence_id": "ev-weather-eve",
    "category": "weather",
    "verification": "EXTERNAL_VERIFIED",
-   "fact": "Rain is forecast for Sunday in Cincinnati (Saints at Bengals, 1:00 p.m. ET, around 48 to 50 degrees, 94 to 100 percent chance of rain during the game, wind 11 to 13 mph gusting to about 28) and Cleveland (Raiders at Browns, 8:20 p.m. ET, around 47 to 48 degrees, 97 to 100 percent chance of rain, wind 14 mph gusting to about 31). Santa Clara could see light rain for Seahawks at 49ers (4:25 p.m. ET, 65 degrees, 30 percent chance of rain, wind 17 mph gusting to 32). Miami looks dry (76 degrees, 9 percent chance of rain).",
-   "interpretation": "Two Sunday games will be wet, and a third could be. Wet weather is a fact to know, not a totals edge on its own.",
-   "app_guidance": "Know the conditions before kickoff; do not bet the weather by itself.",
+   "fact": "Sunday rain forecast, updated Saturday: Cincinnati (Saints at Bengals, 1:00 p.m. ET) 87 to 95 percent chance of rain during the game, around 50 degrees, wind gusting to about 38 mph. Cleveland (Raiders at Browns, 8:20 p.m. ET) near-certain rain, around 48 degrees, wind gusting to about 38 mph, per the National Weather Service. Santa Clara (Seahawks at 49ers, 4:25 p.m. ET) 73 to 90 percent chance of rain, around 65 degrees, gusts to about 32 mph. Denver at Pittsburgh could see light snow, around 37 degrees at kickoff. Indianapolis rain is likely but Lucas Oil Stadium has a retractable roof. Miami and Jacksonville stay dry.",
+   "interpretation": "Three outdoor Sunday games will be wet and one could be snowy. Weather is a fact to know before kickoff, not a totals edge on its own.",
+   "app_guidance": "Know the weather, then read the cards as they are. If your book's number moved on the weather, Check it before you bet.",
    "sources": [
     {
-     "label": "Sharp Shot Picks",
-     "url": "https://sharpshotpicks.com/nfl-weather/"
+     "label": "Heavy — Raiders-Browns weather",
+     "url": "https://heavy.com/sports/nfl/las-vegas-raiders/raiders-browns-sunday-weather-forecast-delay/"
     },
     {
-     "label": "FFBeacon",
-     "url": "https://ffbeacon.com/season/weather"
+     "label": "Heavy — Seahawks-49ers weather",
+     "url": "https://heavy.com/sports/nfl/seattle-seahawks/seahawks-49ers-weather-forecast-darnold-jones/"
+    },
+    {
+     "label": "Sharp Shot Picks NFL weather",
+     "url": "https://sharpshotpicks.com/nfl-weather/"
     }
    ]
   },
   {
-   "evidence_id": "ev-board",
-   "category": "board",
-   "verification": "INTERNAL_CANONICAL",
-   "fact": "Morning board generated 2026-11-28T12:08:57Z: Hit Rate Cleveland moneyline -230 FanDuel (LV at CLE, Sun 8:20 p.m. ET), model probability 0.645, market 0.672, EV -0.033, play-through -238, reliability MEDIUM; Balanced Indianapolis +5.5 -105 FanDuel (NYG at IND, Sun 1:00 p.m. ET), model 0.505, market 0.509, EV ~0.000, play-through +5.5 at -108, reliability MEDIUM; Value NO_PLAY (no offer satisfies the frozen VALUE lane contract). Identical cards and prices to the Friday evening board.",
-   "interpretation": "The board held still overnight after the quarterback news — the prices already had the news in them.",
-   "app_guidance": "Read the cards as they are now. If your book's number differs, tap Check and type in your book's line and price.",
+   "evidence_id": "ev-total-move",
+   "category": "market",
+   "verification": "EXTERNAL_VERIFIED",
+   "fact": "The Las Vegas at Cleveland total fell from 41 to 38.5 at Circa as the rain-and-wind forecast for Sunday night firmed up, per VSiN.",
+   "interpretation": "The weather is showing up in the market. A total move on a forecast is not a new opinion on either team.",
+   "app_guidance": "If your book's total moved with the weather, Check your price — the app re-runs it through the model and tells you bet or no bet.",
    "sources": [
     {
-     "label": "NFL EDGE product/latest",
-     "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+     "label": "Heavy — Raiders-Browns weather",
+     "url": "https://heavy.com/sports/nfl/las-vegas-raiders/raiders-browns-sunday-weather-forecast-delay/"
     }
    ]
+  },
+  {
+   "evidence_id": "ev-board-eve",
+   "category": "board",
+   "verification": "INTERNAL_CANONICAL",
+   "fact": "Evening board generated 2026-11-29T00:08:51Z (Week 12): Hit Rate Cleveland moneyline -260 FanDuel (LV at CLE, Sun 8:20 p.m. ET), model probability 0.645, market 0.698, EV -0.028, play-through -269, reliability MEDIUM; Balanced Carolina +3 -110 DraftKings (CAR at TB, Mon 8:15 p.m. ET), model 0.505, market 0.498, EV -0.041, play-through -113, reliability MEDIUM; Value empty. Morning board: Hit Rate Cleveland moneyline -230 FanDuel, play-through -238; Balanced Indianapolis +5.5 -105 FanDuel, play-through -108. Indianapolis +5.5 now -115 FanDuel. Quarterbacks unchanged from the morning board.",
+   "interpretation": "The evening board is the fresh read after the 6:00 p.m. ET refresh. Cards are quoted as they stand now.",
+   "app_guidance": "Read the cards as they are now. If your book's number differs, tap Check and type it in.",
+   "sources": []
   }
  ]
 }
