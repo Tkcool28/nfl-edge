@@ -1,0 +1,119 @@
+{
+  "builder_version": "prospective-card-tracking-v1",
+  "lane_results": [
+    {
+      "correction": null,
+      "game_id": "2026_12_WAS_ARI",
+      "grade": "PENDING",
+      "lane_key": "balanced",
+      "official_score": null,
+      "official_source_product_sha256": "964fd006b52c780e203cf38ef4539c4412f2f1a11dfa13325d61b7d0b45b7165",
+      "official_source_publication_id": "publication-964fd006b52c780e203cf38e",
+      "price_used_for_scoring": -106,
+      "realized_units": null,
+      "result_id": "result-8c20929d8bc860c23fd3b54c",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.75
+    },
+    {
+      "correction": null,
+      "game_id": "2026_12_LV_CLE",
+      "grade": "PENDING",
+      "lane_key": "hit_rate",
+      "official_score": null,
+      "official_source_product_sha256": "c2409ac0acb7226d24fbbe6c8652a0648f14de8f99bfbf000c89b54bc8f84660",
+      "official_source_publication_id": "publication-c2409ac0acb7226d24fbbe6c",
+      "price_used_for_scoring": -260,
+      "realized_units": null,
+      "result_id": "result-21ce570bc43a28b29359bcbc",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.25
+    },
+    {
+      "correction": null,
+      "game_id": "2026_12_CAR_TB",
+      "grade": "PENDING",
+      "lane_key": "hit_rate",
+      "official_score": null,
+      "official_source_product_sha256": "bfcaf4869692437e68dc4084841e676e544365ce779f7811b966bb7ffcfb7db8",
+      "official_source_publication_id": "publication-bfcaf4869692437e68dc4084",
+      "price_used_for_scoring": -187,
+      "realized_units": null,
+      "result_id": "result-47f461a643327205c037e801",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.25
+    },
+    {
+      "correction": null,
+      "game_id": "2026_12_CAR_TB",
+      "grade": "PENDING",
+      "lane_key": "balanced",
+      "official_score": null,
+      "official_source_product_sha256": "bfcaf4869692437e68dc4084841e676e544365ce779f7811b966bb7ffcfb7db8",
+      "official_source_publication_id": "publication-bfcaf4869692437e68dc4084",
+      "price_used_for_scoring": -120,
+      "realized_units": null,
+      "result_id": "result-ee54b8a802ade993da228a96",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.75
+    }
+  ],
+  "portfolio_results": [
+    {
+      "game_id": "2026_12_WAS_ARI",
+      "grade": "PENDING",
+      "lane_keys": [
+        "balanced"
+      ],
+      "portfolio_entry_id": "portfolio-2f28306e91f4a3b77a54fec4",
+      "price_used_for_scoring": -106,
+      "realized_units": null,
+      "units_risked": 0.75
+    },
+    {
+      "game_id": "2026_12_LV_CLE",
+      "grade": "PENDING",
+      "lane_keys": [
+        "hit_rate"
+      ],
+      "portfolio_entry_id": "portfolio-ce08692bb1a85bea58a53d97",
+      "price_used_for_scoring": -260,
+      "realized_units": null,
+      "units_risked": 0.25
+    },
+    {
+      "game_id": "2026_12_CAR_TB",
+      "grade": "PENDING",
+      "lane_keys": [
+        "hit_rate"
+      ],
+      "portfolio_entry_id": "portfolio-755d003d27db993645c2febf",
+      "price_used_for_scoring": -187,
+      "realized_units": null,
+      "units_risked": 0.25
+    },
+    {
+      "game_id": "2026_12_CAR_TB",
+      "grade": "PENDING",
+      "lane_keys": [
+        "balanced"
+      ],
+      "portfolio_entry_id": "portfolio-f94b2e62043b8037ff924297",
+      "price_used_for_scoring": -120,
+      "realized_units": null,
+      "units_risked": 0.75
+    }
+  ],
+  "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_RESULT_V1",
+  "season": 2026,
+  "settlement_status": "PENDING",
+  "week": 12
+}
