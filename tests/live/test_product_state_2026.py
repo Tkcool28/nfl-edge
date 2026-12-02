@@ -601,24 +601,111 @@ def test_week10_gap_rejects_evidence_drift(tmp_path, week10_gap_history, change,
         advance_live_value_state(entering=ValueSelectorState(), evidence=evidence, run_root=tmp_path)
 
 
-def test_week10_gap_audit_matches_production_and_offline_preprovider(
-    tmp_path, monkeypatch, capsys, week10_gap_history,
+@pytest.fixture
+def week12_gap_history(tmp_path, monkeypatch, week10_gap_history):
+    prior, *_ = week10_gap_history
+    slate = product_state._WEEK12_KICKOFFS
+    excluded = product_state._WEEK12_EXCLUDED_GAME
+    week11 = "2026_11_FIX_TST"
+    _write_proof(tmp_path, name="week11", week=11, captured_at="2026-11-18T12:00:00Z",
+                 games=[{"game_id": week11, "kickoff_at_utc": "2026-11-19T12:00:00Z"}],
+                 rows=[_selector_row(game_id=week11, week=11, market="spread")])
+    rows = [
+        _selector_row(market=market, side=side, game_id=gid, week=12)
+        for gid in slate if gid != excluded
+        for market in ("moneyline", "spread", "total") for side in ("home", "away")
+    ]
+    _write_proof(tmp_path, name="week12", week=12, captured_at="2026-11-26T12:08:55Z",
+                 games=[{"game_id": gid, "kickoff_at_utc": ko} for gid, ko in slate.items()], rows=rows)
+    status = tmp_path / "week12/run-status.json"
+    status.write_text(json.dumps({"week": 12, "outcome": "SUCCESS"}))
+    proof = status.parent / "product/deterministic-proof.json"
+    failed = tmp_path / product_state._WEEK12_SCHEDULE_FAILURE / "run-status.json"
+    failed.parent.mkdir()
+    failed.write_text(json.dumps({"week": 12, "outcome": "SCHEDULE_NOT_READY"}))
+    pins = {
+        "week12": (product_state._sha256(status), product_state._sha256(proof)),
+        failed.parent.name: (product_state._sha256(failed), None),
+    }
+    monkeypatch.setattr(product_state, "_WEEK12_RUN_HASHES", pins)
+    games = prior.games.to_dicts() + [
+        dict(game_id=gid, season=2026, season_type="REG", week=week, away_score=17, home_score=20)
+        for week, gids in [(11, [week11]), (12, slate)] for gid in gids
+    ]
+    evidence = _evidence(through_week=12, games=games)
+    evidence.manifest = prior.manifest
+    evidence.manifest["schedule_checkpoints"]["12"] = product_state._WEEK12_CHECKPOINT
+    return evidence, status, proof, pins
+
+
+@pytest.mark.parametrize("change, message", [
+    ("missing_settlement", "mismatched settled evidence"),
+    ("cutoff_drift", "mismatched kickoff cutoff"),
+    ("another_gap", "six authentic evaluator rows"),
+    ("new_pregame", "unreviewed Week 12 selector proof"),
+    ("changed_bytes", "selector proof changed"),
+    ("at_kickoff", "settled Week 12"),
+    ("wrong_failure", "status conflicts with inventory"),
+    ("checkpoint", "mismatched settled evidence"),
+])
+def test_week12_evidence_drift(tmp_path, week12_gap_history, change, message):
+    evidence, status, proof, pins = week12_gap_history
+    if change == "new_pregame":
+        gid = product_state._WEEK12_EXCLUDED_GAME
+        _write_proof(tmp_path, name="new", week=12, captured_at="2026-11-26T00:59:59Z",
+                     games=[{"game_id": gid, "kickoff_at_utc": product_state._WEEK12_KICKOFFS[gid]}],
+                     rows=[_selector_row(game_id=gid, week=12, market="spread")])
+    elif change == "changed_bytes":
+        proof.write_bytes(proof.read_bytes() + b" ")
+    elif change == "wrong_failure":
+        failure = product_state._WEEK12_SCHEDULE_FAILURE
+        path = tmp_path / failure / "run-status.json"
+        path.write_text(json.dumps({"week": 12, "outcome": "FOOTBALL_STATE_NOT_READY"}))
+        pins[failure] = (product_state._sha256(path), None)
+    elif change == "missing_settlement":
+        evidence.games = evidence.games.filter(pl.col("game_id") != product_state._WEEK12_EXCLUDED_GAME)
+    elif change == "cutoff_drift":
+        evidence.manifest.setdefault("schedule_recovery_decisions", []).append({
+            "week": 12, "kickoff_reconciliations": [{
+                "game_id": product_state._WEEK12_EXCLUDED_GAME,
+                "selector_eligibility_cutoff_utc": "2026-11-26T01:01:00Z",
+            }],
+        })
+    elif change == "checkpoint":
+        evidence.manifest["schedule_checkpoints"]["12"] = "unexpected"
+    else:
+        payload = json.loads(proof.read_bytes())
+        selector = payload["selector_evidence"]
+        if change == "at_kickoff":
+            selector["captured_at_utc"] = "2026-11-26T18:00:00Z"
+        else:
+            selector["rows"].pop()
+        proof.write_text(json.dumps(payload))
+        pins["week12"] = (product_state._sha256(status), product_state._sha256(proof))
+    with pytest.raises(Entering2026ProductStateError, match=message):
+        advance_live_value_state(entering=ValueSelectorState(), evidence=evidence, run_root=tmp_path)
+
+
+@pytest.mark.parametrize("history", ["week10_gap_history", "week12_gap_history"])
+def test_partial_gap_audit_matches_production_and_offline_preprovider(
+    tmp_path, monkeypatch, capsys, request, history,
 ):
     from nfl_edge.operations import production_refresh_v1 as refresh
     from scripts import verify_live_2026_preprovider_v1 as preprovider
 
-    evidence, _, _, _ = week10_gap_history
+    evidence, _, _, _ = request.getfixturevalue(history)
+    week = evidence.through_week + 1
     evidence.feature_inputs = lambda: evidence.games
     active = SimpleNamespace(
-        path=tmp_path / "week11_schedule_v1.json",
+        path=tmp_path / f"week{week}_schedule_v1.json",
         payload={"schedule_version": "fixture"},
         rollover_at_utc="2026-11-17T06:00:00Z",
         season=2026,
-        week=11,
+        week=week,
     )
     advanced = SimpleNamespace(
         state_version="fixture",
-        completed_2026_blocks=list(range(1, 11)),
+        completed_2026_blocks=list(range(1, week)),
         summary=lambda: {},
     )
     sleeper = SimpleNamespace(
@@ -643,7 +730,7 @@ def test_week10_gap_audit_matches_production_and_offline_preprovider(
 
     monkeypatch.setattr(refresh, "load_capture", stop_at_market_seam)
     monkeypatch.setattr(refresh, "acquire_live_response", lambda **kwargs: pytest.fail("provider called"))
-    as_of = "2026-11-18T00:05:00Z"
+    as_of = "2026-12-02T00:05:00Z" if week == 13 else "2026-11-18T00:05:00Z"
     monkeypatch.setattr("sys.argv", [
         "verify_live_2026_preprovider_v1.py", "--repository-root", str(tmp_path),
         "--schedule-root", str(tmp_path), "--evidence-root", str(tmp_path),
@@ -657,9 +744,16 @@ def test_week10_gap_audit_matches_production_and_offline_preprovider(
     ))
     assert outcome is refresh.RefreshOutcome.MARKET_ACQUISITION_FAILED
     assert production["provider_request_count"] == offline["provider_request_count"] == 0
-    assert production["selector_state_observations"] == offline["selector_state_observations"] == {
-        "moneyline": 2, "spread": 8,
-    }
+    assert production["selector_state_observations"] == offline["selector_state_observations"]
+    if week == 13:
+        audit = offline["selector_recovery"][-1]
+        assert set(audit["settled_game_ids"]) == set(product_state._WEEK12_KICKOFFS)
+        covered = set(audit["settled_game_ids"]) - {"2026_12_GB_LAR"}
+        assert set(audit["selected_run_by_game"]) == set(audit["accepted_pregame_game_ids"]) == covered
+        assert audit["accepted_evaluator_rows"] == 90
+        assert audit["accepted_market_settlement_rows"] == 60
+    else:
+        assert offline["selector_state_observations"] == {"moneyline": 2, "spread": 8}
     assert production["selector_recovery"] == offline["selector_recovery"]
     status = json.loads((tmp_path / "latest-status.json").read_text())
     assert status["selector_recovery"] == offline["selector_recovery"]

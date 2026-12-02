@@ -83,6 +83,92 @@ _WEEK9_FAILED_STATUS_SHA256 = {
 }
 
 
+_WEEK12_CHECKPOINT = "f72a5a4feabd318dd0589e20d5e31891f49baa1e8ea3e348ec0fb9a786053d1f"
+_WEEK12_EXCLUDED_GAME = "2026_12_GB_LAR"
+_WEEK12_KICKOFFS = {
+    "2026_12_ATL_MIN": "2026-11-29T18:00:00Z",
+    "2026_12_BAL_HOU": "2026-11-29T18:00:00Z",
+    "2026_12_CAR_TB": "2026-12-01T01:15:00Z",
+    "2026_12_CHI_DET": "2026-11-26T18:00:00Z",
+    "2026_12_DEN_PIT": "2026-11-27T20:00:00Z",
+    "2026_12_GB_LAR": "2026-11-26T01:00:00Z",
+    "2026_12_KC_BUF": "2026-11-27T01:20:00Z",
+    "2026_12_LV_CLE": "2026-11-30T01:20:00Z",
+    "2026_12_NE_LAC": "2026-11-29T21:05:00Z",
+    "2026_12_NO_CIN": "2026-11-29T18:00:00Z",
+    "2026_12_NYG_IND": "2026-11-29T18:00:00Z",
+    "2026_12_NYJ_MIA": "2026-11-29T18:00:00Z",
+    "2026_12_PHI_DAL": "2026-11-26T21:30:00Z",
+    "2026_12_SEA_SF": "2026-11-29T21:25:00Z",
+    "2026_12_TEN_JAX": "2026-11-29T18:00:00Z",
+    "2026_12_WAS_ARI": "2026-11-29T21:25:00Z"
+}
+# Native status/proof digests, including the post-kickoff schedule failure.
+_WEEK12_SCHEDULE_FAILURE = "refresh-20261126T022840.937903Z"
+_WEEK12_RUN_HASHES = {
+    "refresh-20261125T000504.832882Z": (
+        "e308aa8edf2093717ed8d00af9bfd9ef7ed3368767dd0086a063226599ad949f",
+        None,
+    ),
+    "refresh-20261125T120504.003588Z": (
+        "7a926be4091bd472594206206465f68b77f36d0354171a8ad2679c95293ee36e",
+        None,
+    ),
+    "refresh-20261126T000504.039967Z": (
+        "f75617d4e81de138160ae242ade71bdf15aa3daf1b5858a89d3ae2e1aaa9827e",
+        None,
+    ),
+    "refresh-20261126T022840.937903Z": (
+        "0750e1e75754ad612505bccd14727c7bbef4b74c69864ab467bb999ed3853336",
+        None,
+    ),
+    "refresh-20261126T120503.481723Z": (
+        "8452699c8cad4162a921fc7a53e1c2f08c675ada6df1a733d017e00d3ef46292",
+        "e008fac82d2f0724288ffa87e4dc8819bf30b870b8fa969d7505909615e174f6",
+    ),
+    "refresh-20261127T000503.567122Z": (
+        "13bab004f78cc1b471497ec865913882a8b38f19909bd95fc26167f49dd33d79",
+        "330580ea314a1d0032e29fbd2eb70793abdef2824ca2542c4dd397af10057098",
+    ),
+    "refresh-20261127T120503.785638Z": (
+        "ed9950b529f47bf3ff2ba2cfb4eecdbe5ee4c2116af865b7ab93279c10ce5bf4",
+        "f5ad9d05f34f0a2ef5f54056f98cccc5c55e5b8aa439f0887ec05dea55f1ad23",
+    ),
+    "refresh-20261128T000504.002715Z": (
+        "efaa475fbe5febe29e5b7b639981754428a04a4fc36e07fcbbe7a6683e03083a",
+        "11bea9c6e92733ec72a3379ac29c28ce7a587d769260682ddedba3615e080827",
+    ),
+    "refresh-20261128T120503.811072Z": (
+        "bbaec473d4dc9a04da3768857c46349160dfc30ea99e0363d15dc0629d6c5ba6",
+        "bd6a40410104b23c1b32f0ec314f9e116f6abf55b0fcbeed9c42b155ac4f4e39",
+    ),
+    "refresh-20261129T000503.304972Z": (
+        "3bf849636269ba79ef1014bee4621bffb1772d3679a95dc03040d87d00f37300",
+        "be27951a97700cdecfb4bcc3a954b579b71df0e62d5bf3c99f09a74927e4ce2c",
+    ),
+    "refresh-20261129T120503.873258Z": (
+        "e66421c680387111a4dbb9669164240f0665543e4bb91654d79ca20f9285d36c",
+        "064a43d347c717e2769fcbebd9406b2fb0f722b83f2439ecdc9e5e480bd58cf2",
+    ),
+    "refresh-20261130T000503.653580Z": (
+        "4beb69f76c63afeb22810a7d53697cdf5dc02ae1da145123545287e0d1b00a9a",
+        "49260fa0c9f758c2b4a2729d9cd3f20b51f8b2e4a6ac8852ac72a03aaef131dc",
+    ),
+    "refresh-20261130T120503.684880Z": (
+        "00d7021b4e68a625d14331d77dd916f007266b3abe88108a02edc7f0cc1b369b",
+        "c892e4c32064ce9f6c0017ddd0d3cc43870dcf870aa652d5c57f5178664e2e40",
+    ),
+    "refresh-20261201T000503.802542Z": (
+        "383971ae6d51d66a271ebc88a95cab5ac93866a42a634c8bc4276f490195f53f",
+        "067a40975bd401beb0628e7ddd588b05e9011929a3e5769cf9385cc4143fdbdf",
+    ),
+    "refresh-20261201T120503.711532Z": (
+        "565b52943783e0ef885c0fd3c3e36901111c38f2b0031cc5b5d983e12f018b36",
+        "793543d1f52e372b53583c318c27cd575cf38c650278ce6b5f805fa4d7688377",
+    ),
+}
+
+
 _WEEK10_CHECKPOINT = "28066c8c30623acc93f95df5814d2fc6aec1d026c49dc9e8d6660c7142070173"
 _WEEK10_EXCLUDED_GAME = "2026_10_WAS_NYG"
 _WEEK10_KICKOFFS = {
@@ -892,8 +978,9 @@ def _week9_gap_audit(
     }
 
 
-def _week10_gap_board(
+def _partial_gap_board(
     *,
+    week: int,
     evidence,
     game_rows: list[dict[str, Any]],
     run_root: Path,
@@ -902,81 +989,97 @@ def _week10_gap_board(
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     # The callers have already validated all settled football artifacts and
     # the checkpoint bundle. Keep this exception scoped to that exact slate.
+    if week == 10:
+        checkpoint, excluded_game = _WEEK10_CHECKPOINT, _WEEK10_EXCLUDED_GAME
+        slate, pins = _WEEK10_KICKOFFS, _WEEK10_RUN_HASHES
+    elif week == 12:
+        checkpoint, excluded_game = _WEEK12_CHECKPOINT, _WEEK12_EXCLUDED_GAME
+        slate, pins = _WEEK12_KICKOFFS, _WEEK12_RUN_HASHES
+        if any(slate.get(gid) is None or _parse_utc(slate[gid]) != cutoff
+               for gid, cutoff in kickoff_cutoffs.items()):
+            raise Entering2026ProductStateError("Week 12 selector gap has mismatched kickoff cutoff")
+    else:
+        raise Entering2026ProductStateError(f"unsupported partial selector board for Week {week}")
     manifest = getattr(evidence, "manifest", {})
     settled_ids = {str(row["game_id"]) for row in game_rows}
     if (
         manifest.get("season") != 2026
-        or manifest.get("schedule_checkpoints", {}).get("10") != _WEEK10_CHECKPOINT
-        or settled_ids != _WEEK10_KICKOFFS.keys()
-        or len(game_rows) != len(_WEEK10_KICKOFFS)
+        or manifest.get("schedule_checkpoints", {}).get(str(week)) != checkpoint
+        or settled_ids != slate.keys()
+        or len(game_rows) != len(slate)
         or any(row.get("season") != 2026 or row.get("season_type") != "REG" for row in game_rows)
     ):
-        raise Entering2026ProductStateError("Week 10 selector gap has mismatched settled evidence")
-    excluded, = (row for row in game_rows if row["game_id"] == _WEEK10_EXCLUDED_GAME)
-    if (excluded.get("away_score"), excluded.get("home_score")) != (24, 21):
-        raise Entering2026ProductStateError("Week 10 selector gap has mismatched WAS–NYG settlement")
-    accepted_ids = settled_ids - {_WEEK10_EXCLUDED_GAME}
+        raise Entering2026ProductStateError(f"Week {week} selector gap has mismatched settled evidence")
+    excluded, = (row for row in game_rows if row["game_id"] == excluded_game)
+    if week == 10 and (excluded.get("away_score"), excluded.get("home_score")) != (24, 21):
+        raise Entering2026ProductStateError(f"Week {week} selector gap has mismatched WAS–NYG settlement")
+    accepted_ids = settled_ids - {excluded_game}
 
     for status_path in sorted(run_root.glob("*/run-status.json")):
-        if status_path.parent.name not in _WEEK10_RUN_HASHES:
+        if status_path.parent.name not in pins:
             status = json.loads(status_path.read_bytes())
-            if str(status.get("week")) == "10":
+            if str(status.get("week")) == str(week):
                 raise Entering2026ProductStateError(
-                    f"unreviewed Week 10 selector status requires review: {status_path.parent.name}"
+                    f"unreviewed Week {week} selector status requires review: {status_path.parent.name}"
                 )
     for proof_path in sorted(run_root.glob("*/product/deterministic-proof.json")):
         run_id = proof_path.parents[1].name
-        if run_id not in _WEEK10_RUN_HASHES:
+        if run_id not in pins:
             selector = json.loads(proof_path.read_bytes()).get("selector_evidence")
             if isinstance(selector, Mapping) and (
-                str(selector.get("week")) == "10" or "2026_10_" in json.dumps(selector)
+                str(selector.get("week")) == str(week) or f"2026_{week:02d}_" in json.dumps(selector)
             ):
                 raise Entering2026ProductStateError(
-                    f"unreviewed Week 10 selector proof requires review: {run_id}"
+                    f"unreviewed Week {week} selector proof requires review: {run_id}"
                 )
 
     proofs = []
     reviewed_runs = {}
-    for run_id, (status_sha, proof_sha) in sorted(_WEEK10_RUN_HASHES.items()):
+    for run_id, (status_sha, proof_sha) in sorted(pins.items()):
         run = run_root / run_id
         status_path = run / "run-status.json"
         proof_path = run / "product/deterministic-proof.json"
         status_bytes = status_path.read_bytes() if status_path.is_file() else b""
         if hashlib.sha256(status_bytes).hexdigest() != status_sha:
-            raise Entering2026ProductStateError(f"Week 10 selector status missing or changed: {run_id}")
+            raise Entering2026ProductStateError(f"Week {week} selector status missing or changed: {run_id}")
         status = json.loads(status_bytes)
         expected_outcome = "SUCCESS" if proof_sha else "FOOTBALL_STATE_NOT_READY"
-        if status.get("week") != 10 or status.get("outcome") != expected_outcome:
-            raise Entering2026ProductStateError(f"Week 10 selector status conflicts with inventory: {run_id}")
+        if week == 12 and run_id == _WEEK12_SCHEDULE_FAILURE:
+            expected_outcome = "SCHEDULE_NOT_READY"
+        if status.get("week") != week or status.get("outcome") != expected_outcome:
+            raise Entering2026ProductStateError(f"Week {week} selector status conflicts with inventory: {run_id}")
         reviewed_runs[run_id] = {"status_sha256": status_sha, "proof_sha256": proof_sha}
+        if week == 12:
+            reviewed_runs[run_id]["outcome"] = expected_outcome
         if proof_sha is None:
             if proof_path.exists():
-                raise Entering2026ProductStateError(f"Week 10 unexpected selector proof requires review: {run_id}")
+                raise Entering2026ProductStateError(f"Week {week} unexpected selector proof requires review: {run_id}")
             continue
         if not proof_path.is_file():
-            raise Entering2026ProductStateError(f"Week 10 selector proof missing: {run_id}")
+            raise Entering2026ProductStateError(f"Week {week} selector proof missing: {run_id}")
         proof_bytes = proof_path.read_bytes()
         if hashlib.sha256(proof_bytes).hexdigest() != proof_sha:
-            raise Entering2026ProductStateError(f"Week 10 selector proof changed: {run_id}")
+            raise Entering2026ProductStateError(f"Week {week} selector proof changed: {run_id}")
         proof = json.loads(proof_bytes)
         selector = proof["selector_evidence"]
         kickoffs = {game["game_id"]: game["kickoff_at_utc"] for game in selector["games"]}
         if (
             selector.get("season") != 2026
-            or selector.get("week") != 10
-            or len(selector["games"]) != len(_WEEK10_KICKOFFS)
-            or kickoffs != _WEEK10_KICKOFFS
-            or _parse_utc(selector["captured_at_utc"]) < _parse_utc(kickoffs[_WEEK10_EXCLUDED_GAME])
+            or selector.get("week") != week
+            or len(selector["games"]) != len(kickoffs)
+            or (week == 10 and kickoffs != slate)
+            or any(slate.get(gid) != kickoff for gid, kickoff in kickoffs.items())
+            or _parse_utc(selector["captured_at_utc"]) < _parse_utc(slate[excluded_game])
             or any(row["game_id"] not in accepted_ids for row in selector["rows"])
         ):
-            raise Entering2026ProductStateError(f"Week 10 selector identity or timing requires review: {run_id}")
+            raise Entering2026ProductStateError(f"Week {week} selector identity or timing requires review: {run_id}")
         reviewed_runs[run_id]["captured_at_utc"] = selector["captured_at_utc"]
         proofs.append((proof_path, proof))
 
     selected_runs: dict[str, str] = {}
     rows = _final_pregame_selector_rows(
         run_root=run_root,
-        week=10,
+        week=week,
         required_game_ids=accepted_ids,
         successful_proofs=proofs,
         selected_runs=selected_runs,
@@ -984,17 +1087,17 @@ def _week10_gap_board(
         cutoff_rejections=cutoff_rejections,
     )
     if rows is None or Counter(str(row["game_id"]) for row in rows) != dict.fromkeys(accepted_ids, 6):
-        raise Entering2026ProductStateError("Week 10 selector gap requires six authentic evaluator rows per covered game")
+        raise Entering2026ProductStateError(f"Week {week} selector gap requires six authentic evaluator rows per covered game")
     return rows, {
         "reason": "DOCUMENTED_PARTIAL_PREGAME_MARKET_OBSERVATION",
         "season": 2026,
         "season_type": "REG",
-        "week": 10,
+        "week": week,
         "settled_game_ids": sorted(settled_ids),
         "football_settlement_complete": True,
-        "excluded_market_observation_game_id": _WEEK10_EXCLUDED_GAME,
-        "excluded_game_kickoff_at_utc": _WEEK10_KICKOFFS[_WEEK10_EXCLUDED_GAME],
-        "schedule_checkpoint_sha256": _WEEK10_CHECKPOINT,
+        "excluded_market_observation_game_id": excluded_game,
+        "excluded_game_kickoff_at_utc": slate[excluded_game],
+        "schedule_checkpoint_sha256": checkpoint,
         "accepted_pregame_game_ids": sorted(accepted_ids),
         "accepted_evaluator_rows": len(rows),
         "reviewed_runs": reviewed_runs,
@@ -1028,7 +1131,7 @@ def advance_live_value_state(
         by_week.setdefault(week, set()).add(gid)
 
     manifest = getattr(evidence, "manifest", {})
-    week10_checkpoint = manifest.get("schedule_checkpoints", {}).get("10")
+    checkpoints = manifest.get("schedule_checkpoints", {})
     kickoff_audits = {
         decision["week"]: decision["kickoff_reconciliations"]
         for decision in manifest.get("schedule_recovery_decisions", [])
@@ -1045,11 +1148,15 @@ def advance_live_value_state(
             item["game_id"]: _parse_utc(item["selector_eligibility_cutoff_utc"]) for item in corrections
         }
         excluded_runs: dict[str, set[str]] = {}
-        week10_audit = None
-        if week == 10 and (week10_checkpoint == _WEEK10_CHECKPOINT or required_game_ids & _WEEK10_KICKOFFS.keys()):
-            rows, week10_audit = _week10_gap_board(
+        partial_audit = None
+        if (
+            week == 10 and (checkpoints.get("10") == _WEEK10_CHECKPOINT or required_game_ids & _WEEK10_KICKOFFS.keys())
+            or week == 12
+        ):
+            rows, partial_audit = _partial_gap_board(
+                week=week,
                 evidence=evidence, run_root=run_root,
-                game_rows=[row for row in settled_games if _game_week(row) == 10],
+                game_rows=[row for row in settled_games if _game_week(row) == week],
                 kickoff_cutoffs=cutoffs, cutoff_rejections=excluded_runs,
             )
         else:
@@ -1094,22 +1201,24 @@ def advance_live_value_state(
             settled_rows.append(row)
         previous_state = state
         state = advance_value_state(state, settled_rows)
-        if week10_audit is not None:
+        if partial_audit is not None:
             before = {
                 "moneyline": len(previous_state.ml_observations),
                 "spread": len(previous_state.spread_observations),
             }
             after = {"moneyline": len(state.ml_observations), "spread": len(state.spread_observations)}
-            if len(settled_rows) != 52 or before != {"moneyline": 1, "spread": 7} or after != {"moneyline": 2, "spread": 8}:
+            if week == 10 and (len(settled_rows) != 52 or before != {"moneyline": 1, "spread": 7} or after != {"moneyline": 2, "spread": 8}):
                 raise Entering2026ProductStateError("Week 10 selector gap has mismatched selector advancement")
+            if week == 12 and len(settled_rows) != 60:
+                raise Entering2026ProductStateError("Week 12 selector gap has mismatched market settlement")
             if recovery_audit is not None:
-                week10_audit.update(
+                partial_audit.update(
                     accepted_market_settlement_rows=len(settled_rows),
                     entering_observations=before,
                     exiting_observations=after,
-                    observations_appended={"moneyline": 1, "spread": 1},
+                    observations_appended={market: after[market] - count for market, count in before.items()},
                     selector_state_before_sha256=_selector_state_sha256(previous_state),
                     selector_state_after_sha256=_selector_state_sha256(state),
                 )
-                recovery_audit.append(week10_audit)
+                recovery_audit.append(partial_audit)
     return state
