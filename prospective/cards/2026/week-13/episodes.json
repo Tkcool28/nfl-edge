@@ -200,7 +200,7 @@
       "publication_count": 5,
       "returned_after_gap": false,
       "selection": "PIT",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "DISAPPEARED",
       "worst_line": 2.5,
       "worst_price": -105
     },
@@ -296,7 +296,7 @@
       "publication_count": 4,
       "returned_after_gap": false,
       "selection": "GB",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "REPLACED",
       "worst_line": null,
       "worst_price": -286
     },
@@ -420,8 +420,98 @@
       "publication_count": 2,
       "returned_after_gap": true,
       "selection": "PIT",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "REPLACED",
       "worst_line": 2.5,
+      "worst_price": -105
+    },
+    {
+      "best_line": null,
+      "best_price": -290,
+      "episode_id": "episode-67d2381be85d7cacbab7ef68",
+      "first_line": null,
+      "first_price": -290,
+      "first_publication_id": "publication-063c853daf00810d128d719d",
+      "first_seen_at_utc": "2026-12-05T00:09:01.504172Z",
+      "game_id": "2026_13_SF_NYG",
+      "lane": "HIT_RATE",
+      "lane_key": "hit_rate",
+      "last_line": null,
+      "last_price": -290,
+      "last_publication_id": "publication-063c853daf00810d128d719d",
+      "last_seen_at_utc": "2026-12-05T00:09:01.504172Z",
+      "logical_recommendation_id": "logical-8258798755b24c0408834c8b",
+      "market": "MONEYLINE",
+      "normalized_selection": "SF",
+      "normalized_side": "away",
+      "observations": [
+        {
+          "american_odds": -290,
+          "book": "DRAFTKINGS",
+          "exact_offer_identity_id": "offer-08b6e39a0fc84d0eb94fbe40",
+          "line": null,
+          "play_through": {
+            "line": null,
+            "price_american": -301
+          },
+          "publication_id": "publication-063c853daf00810d128d719d",
+          "published_at_utc": "2026-12-05T00:09:01.504172Z",
+          "recommended_units": 1.0,
+          "source_product_sha256": "063c853daf00810d128d719d155f68311ceb891f98e2d575dea8d0b5885f85db",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-e407691cca014ebc0154d8f3"
+        }
+      ],
+      "publication_count": 1,
+      "returned_after_gap": false,
+      "selection": "SF",
+      "terminal_reason": "WEEK_HISTORY_END",
+      "worst_line": null,
+      "worst_price": -290
+    },
+    {
+      "best_line": 6.5,
+      "best_price": -105,
+      "episode_id": "episode-15fcb76425be88a7e68a4dba",
+      "first_line": 6.5,
+      "first_price": -105,
+      "first_publication_id": "publication-063c853daf00810d128d719d",
+      "first_seen_at_utc": "2026-12-05T00:09:01.504172Z",
+      "game_id": "2026_13_DET_ATL",
+      "lane": "BALANCED",
+      "lane_key": "balanced",
+      "last_line": 6.5,
+      "last_price": -105,
+      "last_publication_id": "publication-063c853daf00810d128d719d",
+      "last_seen_at_utc": "2026-12-05T00:09:01.504172Z",
+      "logical_recommendation_id": "logical-4c7b6a57fe0b380dbd18b849",
+      "market": "SPREAD",
+      "normalized_selection": "ATL",
+      "normalized_side": "home",
+      "observations": [
+        {
+          "american_odds": -105,
+          "book": "FANDUEL",
+          "exact_offer_identity_id": "offer-71d8cab0b4d47cc80a44e905",
+          "line": 6.5,
+          "play_through": {
+            "line": 6.5,
+            "price_american": -108
+          },
+          "publication_id": "publication-063c853daf00810d128d719d",
+          "published_at_utc": "2026-12-05T00:09:01.504172Z",
+          "recommended_units": 0.75,
+          "source_product_sha256": "063c853daf00810d128d719d155f68311ceb891f98e2d575dea8d0b5885f85db",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-89ea88dbce49f480d764b0e9"
+        }
+      ],
+      "publication_count": 1,
+      "returned_after_gap": false,
+      "selection": "ATL",
+      "terminal_reason": "WEEK_HISTORY_END",
+      "worst_line": 6.5,
       "worst_price": -105
     }
   ],
@@ -432,7 +522,8 @@
     "publication-648a5bb7e04bb448e9ec8d20",
     "publication-ecfb0fac917c5748691decaa",
     "publication-0717dd2fe3a02c8d62a3b15b",
-    "publication-53ee71c6df8fc051a60d31ea"
+    "publication-53ee71c6df8fc051a60d31ea",
+    "publication-063c853daf00810d128d719d"
   ],
   "week": 13
 }
