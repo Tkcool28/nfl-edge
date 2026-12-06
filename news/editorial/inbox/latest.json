@@ -1,14 +1,14 @@
 {
   "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
-  "submitted_at_utc": "2026-12-06T01:09:33Z",
-  "research_generated_at_utc": "2026-12-06T01:09:33Z",
+  "submitted_at_utc": "2026-12-06T13:21:06Z",
+  "research_generated_at_utc": "2026-12-06T13:21:06Z",
   "article": {
     "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-    "published_at_utc": "2026-12-06T01:09:33Z",
-    "edition": "Evening Brief",
-    "title": "NFL EDGE Saturday Evening Brief",
-    "dek": "Purdy is back in after all, the Balanced pick flipped to Arizona, and Nashville's forecast got worse.",
-    "research_generated_at_utc": "2026-12-06T01:09:33Z",
+    "published_at_utc": "2026-12-06T13:21:06Z",
+    "edition": "Morning Brief",
+    "title": "NFL EDGE Sunday Morning Brief",
+    "dek": "Balanced flipped to Atlanta overnight, Green Bay costs a little more, and Nashville's storm picture eased for the kickoff window.",
+    "research_generated_at_utc": "2026-12-06T13:21:06Z",
     "sections": [
       {
         "id": "what-matters",
@@ -16,16 +16,16 @@
         "icon": "📰",
         "items": [
           {
-            "headline": "Purdy is in — he flew to New Jersey and will start Sunday",
+            "headline": "Penix Jr. is the last quarterback to watch — inactives decide it before kickoff",
             "paragraphs": [
-              "The 49ers' quarterback question is settled. Brock Purdy stayed in the Bay Area on Friday for the birth of his second child and did not travel on the team charter, which put him on the report as questionable for personal reasons. On Saturday afternoon he flew to New Jersey, rejoined the team at its hotel, and the 49ers removed the questionable designation.",
-              "NBC Sports Bay Area's Matt Maiocco and NFL Network's Ian Rapoport both report Purdy will be in the starting lineup for the 1:00 p.m. ET kickoff at the Giants. He practiced fully on Friday and was cleared from the ankle injury that kept him out last week, so the football part was never the issue — it was the flight.",
-              "One honest note: the app has not caught up yet. The board still lists Purdy as Questionable because its quarterback snapshot predates the Saturday news. The board's numbers for this game were built with Purdy as the starter, so they stand — but if the app shows a different tag than this brief, trust the news, and the app will catch up at the next refresh."
+              "Every other quarterback question is settled. Brock Purdy is in for San Francisco after flying to New Jersey on Saturday, and Justin Herbert is cleared and starting for the Chargers at Tampa Bay. Tommy DeVito starts for New England with Drake Maye out, Spencer Rattler starts for New Orleans with Tyler Shough out, and Kyle McCord, J.J. McCarthy, Shedeur Sanders, Joe Milton and Kedon Slovis are all listed as their teams' expected starters.",
+              "The one left is Atlanta's Michael Penix Jr. He is still questionable with a back injury after missing Friday's practice and having an MRI, and Andy Dalton took the first-team reps on Friday. The app still lists Penix Jr. as Atlanta's expected starter — but the final answer comes with the inactive lists, about 90 minutes before the 1:00 p.m. ET kickoff against Detroit.",
+              "Giants receiver Malik Nabers and linebacker Abdul Carter are questionable too after missing practice all week, and running back Cam Skattebo is still out. Those three are decided by the same inactive lists."
             ],
-            "takeaway": "Purdy starts. The baby watch is over, and the 49ers have their quarterback for Sunday.",
+            "takeaway": "Every quarterback is settled except Penix Jr. — check the inactives before you touch anything on Detroit-Atlanta.",
             "evidence_ids": [
-              "ev-purdy-pm",
-              "ev-board-pm"
+              "ev-qb-am",
+              "ev-board-am"
             ],
             "sources": [
               {
@@ -33,60 +33,30 @@
                 "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-availability-giants/1985802/"
               },
               {
-                "label": "theScore - Report: 49ers' Purdy to start vs. Giants after being questionable",
-                "url": "https://www.thescore.com/nfl/news/3676454/report-49-ers-purdy-to-start-vs-giants-after-being-questionable-with-personal-matter"
-              },
-              {
-                "label": "NFL EDGE board - latest product view",
-                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              }
-            ]
-          },
-          {
-            "headline": "Herbert is cleared, Penix Jr. is the new question, and two more backups start Sunday",
-            "paragraphs": [
-              "Justin Herbert cleared the concussion protocol on Saturday and will start for the Chargers at Tampa Bay. He missed last week, practiced fully on Friday, and the clearance came through in time. The board still shows him as Questionable — same lag as Purdy, same fix at the next refresh.",
-              "The new quarterback question is in Atlanta. Michael Penix Jr. (back) is questionable after sitting out Friday's practice and getting an MRI, and Andy Dalton took the first-team reps. If Penix Jr. cannot go, Dalton starts against Detroit. That one is decided with the inactives, about 90 minutes before the 1:00 p.m. ET kickoff.",
-              "Two more backup quarterbacks are already decided. Drake Maye (fibula) is out for New England against Buffalo, so Tommy DeVito starts for the Patriots. Tyler Shough (shoulder) is out for New Orleans, so Spencer Rattler starts against Green Bay. On the Giants' side, nothing changed: Malik Nabers (heel) and Abdul Carter (neck) are still game-time calls after missing practice all week, and Cam Skattebo (calf) is still out. And for next week, not this one: Rams edge rusher Myles Garrett is week-to-week with a hamstring strain, though he says he expects to play Dec. 13 at San Francisco."
-            ],
-            "takeaway": "Herbert is in, Maye and Shough are out, Penix Jr. is the last quarterback to watch — decided about 90 minutes before kickoff.",
-            "evidence_ids": [
-              "ev-injuries-pm",
-              "ev-board-pm"
-            ],
-            "sources": [
-              {
                 "label": "Fantasy Football Doctor - Week 13 Start 'Em, Sit 'Em (Herbert cleared, Penix Jr. MRI)",
                 "url": "https://fantasyfootballdoctor.com/2026/12/05/week-13-start-em-sit-em-2026/"
               },
               {
-                "label": "Fantasy Six Pack - 2026 Fantasy Football Week 13 Final Injury Report",
-                "url": "https://fantasysixpack.net/2026-fantasy-football-week-13-final-injury-report/"
-              },
-              {
-                "label": "USA TODAY - Rams star Myles Garrett considered week-to-week with hamstring strain",
-                "url": "https://www.usatoday.com/story/sports/nfl/rams/2026/12/04/myles-garrett-injury-update-status/93093801007/"
-              },
-              {
                 "label": "NFL EDGE board - latest product view",
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
               }
             ]
           },
           {
-            "headline": "Nashville's forecast got worse — severe storms likely, Flood Watch in place",
+            "headline": "Nashville's storm picture eased — the game window looks calm",
             "paragraphs": [
-              "Nashville is now the storm game. A Flood Watch runs from 6:00 a.m. Sunday to midnight, with strong storms and severe thunderstorms likely during the day, a 100% chance of rain and about an inch and a half of it, and wind around 14 mph. Lightning delays are a real possibility for Washington at Tennessee.",
-              "The rest of the wet games are unchanged from the morning: rain in Chicago (Jacksonville at Chicago, 54 degrees, 15 mph wind), Cleveland (Cincinnati at Cleveland, light rain from kickoff with the wind building to 18 mph) and Pittsburgh (Houston at Pittsburgh, rain through the Sunday night game). Denver is still the cold one, 34 to 36 degrees with a chance of light snow for Miami at Denver."
+              "One correction from last night's brief, plainly: it said severe storms were likely in Nashville. The National Weather Service hourly forecast for the game window now shows cloudy skies, 70 to 71 degrees, wind around 15 mph, and only a slight chance of rain showers — about a 12% rain chance at the 1:00 p.m. ET kickoff, rising to about 24% during the game. Nashville is a wet day, not a storm game at kickoff.",
+              "The rest of the weather picture stands from last night's check. Rain in Chicago, Cleveland and Pittsburgh, and Denver is still the cold one at 34 to 36 degrees with a chance of light snow for the 4:05 p.m. ET kickoff.",
+              "Weather is a fact to know, not a reason to bet a total on its own. If a total looks interesting, run it through the app and let the model and evaluator judge it."
             ],
-            "takeaway": "Nashville went from showers to severe storms likely. Four wet games, one cold one — weather is a fact to know, not a reason to bet a total on its own.",
+            "takeaway": "Nashville calmed down for kickoff. Rain in Chicago, Cleveland and Pittsburgh, cold in Denver — weather is a fact to know, not a reason to bet a total on its own.",
             "evidence_ids": [
-              "ev-weather-pm"
+              "ev-weather-am"
             ],
             "sources": [
               {
-                "label": "Weather.com - Nashville 10-day forecast (Flood Watch, severe thunderstorms Sunday)",
-                "url": "https://weather.com/united-states/tennessee/city/nashville/tenday"
+                "label": "National Weather Service - Nashville hourly forecast",
+                "url": "https://api.weather.gov/gridpoints/OHX/50,57/forecast/hourly"
               },
               {
                 "label": "DraftKings Network - NFL Week 13 weather forecast",
@@ -102,34 +72,16 @@
         "icon": "💡",
         "items": [
           {
-            "headline": "Balanced flipped to Arizona — and Value is empty again",
+            "headline": "Balanced flipped to Atlanta — and the app is on the other side of the crowd",
             "paragraphs": [
-              "Balanced is now Arizona +3.5 at +100 on FanDuel. The Cardinals get three and a half points at home against Philadelphia, and the app has it at about 50% against a market number of about 52%. Balanced is the middle ground: a strong pick without paying too much. It is a good starting point if you are new to this.",
-              "That replaces Atlanta +6.5, the morning Balanced pick. Atlanta's number is still on the board at -105 on FanDuel and -107 on DraftKings, but it is no longer the pick the app is making. If you liked Atlanta this morning, that is a number to run through Check — not a card anymore.",
-              "Hit Rate is unchanged: Green Bay moneyline at -272 on DraftKings (-280 on FanDuel). The app puts the Packers at about 75% to win, against a market number of about 71%. At -272, every $2.72 you risk wins $1. Hit Rate is the pick that looks most likely to win — the app's own tutorial says Hit Rate is not the same as profit rate. Value is empty again. No offer on the board cleared the app's Value bar this evening."
+              "Balanced flipped again overnight. It is now Atlanta +6.5 at +100 on DraftKings, with the app putting Atlanta at about 50.6% against a market probability of about 49.3%. It replaces Arizona +3.5, which was the evening pick. Atlanta is the home underdog against Detroit, and the app's number likes the points.",
+              "Here is the part worth noticing: Detroit draws 91% of the tickets on this game, and Green Bay draws 88% of the tickets in New Orleans. The crowd is heavy on both favorites. The app does not follow the crowd — it prices the number. That is not a reason to take Atlanta, and it is not a reason to leave it. It is how the app works.",
+              "Hit Rate is still Green Bay on the moneyline, now -280 on FanDuel, with the app at about 74.7% against a market probability of about 71.1%. Hit Rate is the pick that looks most likely to win — it is not the value play, and it is not supposed to be. Value is still empty: no offer satisfies the Value lane right now."
             ],
-            "takeaway": "Two live cards: Green Bay moneyline -272 for Hit Rate, Arizona +3.5 for Balanced. No Value play this evening. Check your book's price on either before you bet.",
+            "takeaway": "Two live cards: Green Bay moneyline -280 for Hit Rate, Atlanta +6.5 for Balanced. No Value play. Check your book's price on either before you bet.",
             "evidence_ids": [
-              "ev-board-pm"
-            ],
-            "sources": [
-              {
-                "label": "NFL EDGE board - latest product view",
-                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              }
-            ]
-          },
-          {
-            "headline": "What to do when the board has not caught the news yet",
-            "paragraphs": [
-              "The board behind this brief was generated at 5:09 in the evening, and the 6:00 refresh had not landed when it was written. Its quarterback tags still say Questionable for Purdy and Herbert, even though both will play. The market numbers inside it are fresh — the prices were pulled minutes before this brief — but the quarterback snapshot is older.",
-              "That is normal on a fast news day, and it is what Check is for. If a quarterback or an injury changes after the board refreshes, type your book's line and price into Check and the app runs it back through the model and the evaluator and gives you a bet or no-bet verdict on your price. It is a full re-evaluation, not a blind override.",
-              "The same goes for any game where your book is not DraftKings or FanDuel. The board shows two books. Your book's number is the one that matters, and Check is how you test it."
-            ],
-            "takeaway": "When the news moves faster than the board, don't trust a stale tag. Type your book's price into Check and let the app judge that price.",
-            "evidence_ids": [
-              "ev-board-pm",
-              "ev-purdy-pm"
+              "ev-board-am",
+              "ev-splits-am"
             ],
             "sources": [
               {
@@ -137,8 +89,31 @@
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
               },
               {
-                "label": "NBC Sports Bay Area - Brock Purdy rejoins 49ers, will start Sunday vs. Giants",
-                "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-availability-giants/1985802/"
+                "label": "Covers - NFL Week 13 early looks, DraftKings splits",
+                "url": "https://www.covers.com/forum/nfl-betting-21/snfmnf-early-looks---prodigy-systems-104065696"
+              }
+            ]
+          },
+          {
+            "headline": "The board has not had its morning refresh yet — read it with that in mind",
+            "paragraphs": [
+              "The board in this brief was generated at 5:09 a.m. Denver time. The 6:00 a.m. refresh had not landed when this brief was written, so the numbers here are from that board. If a line moves after you read this, the board will catch up at the next refresh — but you do not have to wait for it.",
+              "Tap Check, type in your book's line and price, and the app runs it back through the model and evaluator and returns a bet or no-bet verdict on your price. It is a full re-evaluation of the price you can actually get, not a blind override of the board.",
+              "That matters most today for Atlanta. Penix Jr. is the one open question on the board, and his status lands with the inactives. If your book's Atlanta number moves on that news, Check it before you bet it."
+            ],
+            "takeaway": "When the news moves faster than the board, don't trust a stale tag. Type your book's price into Check and let the app judge that price.",
+            "evidence_ids": [
+              "ev-board-am",
+              "ev-qb-am"
+            ],
+            "sources": [
+              {
+                "label": "NFL EDGE board - latest product view",
+                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+              },
+              {
+                "label": "Fantasy Football Doctor - Week 13 Start 'Em, Sit 'Em (Herbert cleared, Penix Jr. MRI)",
+                "url": "https://fantasyfootballdoctor.com/2026/12/05/week-13-start-em-sit-em-2026/"
               }
             ]
           }
@@ -151,13 +126,13 @@
         "mode": "learning",
         "items": [
           {
-            "headline": "The hook: why a half point matters",
+            "headline": "Reverse line movement: when the line moves against the crowd",
             "paragraphs": [
-              "A spread with a half point in it — +6.5, +3.5, -2.5 — is called a hook. The half point means the bet cannot push. You either win or lose, no tie, no money back.",
-              "Here is a clearly labeled hypothetical. Say your team is +6.5 and loses by 6. You win the bet, because 6 is inside 6.5. Now take the same team at +6 instead. A 6-point loss is a push — your stake comes back, but you win nothing. That half point is the difference between a win and a push.",
-              "The hook cuts the other way too. A favorite at -6.5 has to win by 7; at -6, a 6-point win pushes. Books charge for the hook: a line with a hook often costs a little more juice, like -115 instead of -110. That is why a number like Pittsburgh +2.5 on one book and +1.5 on another is not the same bet — the hook changes what you need."
+              "Reverse line movement is when a line moves toward the side with fewer bets on it. Most bettors are on one side, and the number still moves the other way. That is worth noticing, because it can mean bigger wagers are landing on the less popular side.",
+              "Here is a clearly labeled hypothetical. Say a team draws 75% of the bets, but the line moves from -7 to -6.5 — toward the side with 25% of the bets. The crowd is on the favorite, yet the favorite is getting cheaper. Something pushed the number the other way, and the ticket count alone does not explain it.",
+              "That move is a question, not an answer. It does not mean the less popular side is the right bet. It means check the money split, not just the ticket split, and check the news — an injury or a quarterback change can move a line the same way. If the money and the tickets disagree and the line follows the money, you may be looking at the same football opinion for a better price. If they agree, there is no signal at all."
             ],
-            "takeaway": "A half point turns pushes into wins or losses. When two books show the same team a hook apart, check both prices — the better number is usually the one with the hook on your side.",
+            "takeaway": "A line moving against the ticket count is a question, not an answer — check the money split and the news before it changes your mind.",
             "editorial_only": true,
             "evidence_ids": [],
             "sources": []
@@ -170,26 +145,20 @@
         "icon": "👀",
         "items": [
           {
-            "headline": "Balanced flipped, Green Bay drifted, and Pittsburgh's number still lives on one book",
+            "headline": "Balanced flipped, Green Bay costs more, and Pittsburgh's +2.5 is back on DraftKings",
             "paragraphs": [
-              "The big move since the morning is the Balanced pick itself: Atlanta +6.5 is out, Arizona +3.5 at +100 on FanDuel is in. Atlanta's number did not move — it is still -105 on FanDuel and -107 on DraftKings. The app changed its mind, not the market.",
-              "Green Bay's moneyline drifted a little. Hit Rate is -272 on DraftKings this evening, against -270 on FanDuel in the morning, and FanDuel is now -280. The app's play-through price is -282. Same pick, slightly worse price than the morning.",
-              "Pittsburgh +2.5 is still a one-book number: FanDuel has it at -115, while DraftKings has the Steelers at +1.5. There is no Pittsburgh card on the board this evening, so the +2.5 on FanDuel is a number to check, not a pick the app is making. The Chargers are steady too — +6.0 on DraftKings and +5.5 on FanDuel, the same spread as the morning with the FanDuel price now +100.",
-              "Cincinnati -7 is steady on both books, and the splits agree with it — 67% of the handle and 66% of the bets on the Bengals, up a touch from 64% of the handle this morning. One honest note: the board behind this brief was generated at 5:09 in the evening, and the 6:00 refresh had not landed when it was written. If the app shows a different number than this brief, trust the app and run your price through Check."
+              "Balanced flipped overnight, from Arizona +3.5 in the evening to Atlanta +6.5 at +100 on DraftKings this morning. Arizona is off the card; Atlanta is on it.",
+              "Green Bay's moneyline costs a little more than it did last night: -280 on FanDuel now, after -272 on DraftKings in the evening brief. The spread is Green Bay -6 on DraftKings and -6.5 on FanDuel at New Orleans.",
+              "Pittsburgh +2.5 is back on DraftKings as well as FanDuel. Last night it survived only on FanDuel. The Chargers' number shortened too: +6 on DraftKings and +5.5 on FanDuel, after +6.5 last night. Cincinnati -7 is steady on both books, with Pinnacle holding -7.5."
             ],
-            "takeaway": "Balanced flipped to Arizona. Green Bay costs a little more than this morning, Pittsburgh +2.5 survives only on FanDuel, and Cincinnati -7 is steady.",
+            "takeaway": "Balanced flipped to Atlanta. Green Bay costs a little more, Pittsburgh's +2.5 is back on both books, and Cincinnati -7 is steady.",
             "evidence_ids": [
-              "ev-board-pm",
-              "ev-vsin-pm"
+              "ev-board-am"
             ],
             "sources": [
               {
                 "label": "NFL EDGE board - latest product view",
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              },
-              {
-                "label": "VSiN - NFL betting splits (DraftKings)",
-                "url": "https://data.vsin.com/nfl/betting-splits/"
               }
             ]
           }
@@ -201,15 +170,15 @@
         "icon": "✅",
         "items": [
           {
-            "headline": "The 49ers' quarterback is settled — the only waiting left is the inactives",
+            "headline": "One wait left: the inactives",
             "paragraphs": [
-              "Purdy is in, so there is nothing left to wait on for the 49ers. The waiting that is still real is the inactives, about 90 minutes before the 1:00 p.m. ET kickoffs: that is when Nabers, Carter and Penix Jr. are decided. Until then, those three games are guesses, not bets.",
-              "Don't wait on the rest of the board. Green Bay -272 and Arizona +3.5 are there right now. If your book has a good number and Check says bet, bet now — a good number today beats a hoped-for number tomorrow, because waiting lets the number drift the wrong way too."
+              "Check Green Bay and Atlanta now if the price is there — a good number today beats a hoped-for number later, because waiting lets the number drift the wrong way too. The only waiting left is the inactive lists, about 90 minutes before the 1:00 p.m. ET kickoffs, for Penix Jr., Nabers and Carter.",
+              "One honest note, since settlement is manual: the tracker only works if you are honest with it. Log the losers too. A tracker that only holds the wins is not a record, it is a souvenir."
             ],
-            "takeaway": "Check Green Bay and Arizona now if the price is there; wait on the inactives for Nabers, Carter and Penix Jr.",
+            "takeaway": "Bet the good numbers now; wait on the inactives. And log every result, wins and losses — the tracker only works if you're honest with it.",
             "evidence_ids": [
-              "ev-board-pm",
-              "ev-purdy-pm"
+              "ev-board-am",
+              "ev-qb-am"
             ],
             "sources": [
               {
@@ -217,8 +186,8 @@
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
               },
               {
-                "label": "NBC Sports Bay Area - Brock Purdy rejoins 49ers, will start Sunday vs. Giants",
-                "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-availability-giants/1985802/"
+                "label": "Fantasy Football Doctor - Week 13 Start 'Em, Sit 'Em (Herbert cleared, Penix Jr. MRI)",
+                "url": "https://fantasyfootballdoctor.com/2026/12/05/week-13-start-em-sit-em-2026/"
               }
             ]
           }
@@ -228,31 +197,31 @@
   },
   "evidence": [
     {
-      "evidence_id": "ev-purdy-pm",
+      "evidence_id": "ev-board-am",
+      "category": "board",
+      "verification": "INTERNAL_CANONICAL",
+      "fact": "NFL EDGE board served at 2026-12-06T12:09:00Z (generated 5:09 a.m. Denver; the 6:00 a.m. refresh had not landed when this brief was written). Hit Rate: Green Bay moneyline -280 on FanDuel (play-through -290), model probability about 74.7% against a market probability of about 71.1%. Balanced FLIPPED: Atlanta +6.5 at +100 on DraftKings (play-through -103), model probability about 50.6% against a market probability of about 49.3% — replacing Arizona +3.5, which was the evening Balanced pick. Value: no play — no offer currently satisfies the Value lane contract. Quarterbacks listed as expected starters: Brock Purdy (San Francisco), Justin Herbert (LA Chargers), Michael Penix Jr. (Atlanta), Tommy DeVito (New England), Kyle McCord (Miami), J.J. McCarthy (NY Giants), Shedeur Sanders (Cleveland), Spencer Rattler (New Orleans), Joe Milton (Philadelphia), Kedon Slovis (Arizona). Spreads: Green Bay -6 on DraftKings and -6.5 on FanDuel at New Orleans; Cincinnati -7 on DraftKings and FanDuel, -7.5 on Pinnacle; Pittsburgh +2.5 now on DraftKings as well as FanDuel; LA Chargers +6 on DraftKings and +5.5 on FanDuel (was +6.5); Detroit -6.5 at Atlanta; Washington -3.5 at Tennessee (model margin Washington by about 5.25); San Francisco -7.5 at the NY Giants (model margin only about 1.17); Denver -17.5 on DraftKings and -16.5 on FanDuel against Miami.",
+      "interpretation": "The Balanced card changed overnight, Green Bay's moneyline price drifted up, and Pittsburgh's +2.5 is back on both books. The board predates the 6:00 a.m. refresh, so prices may move after this brief is read.",
+      "app_guidance": "Check the two live cards at the reader's own book with the Check function before betting.",
+      "sources": [
+        {
+          "label": "NFL EDGE board - latest product view",
+          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+        }
+      ]
+    },
+    {
+      "evidence_id": "ev-qb-am",
       "category": "injury",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "San Francisco quarterback Brock Purdy WILL start Sunday against the New York Giants. Purdy stayed in the Bay Area on Friday for the birth of his second child and did not travel on the team charter, which put him on the report as questionable for personal reasons. On Saturday afternoon he flew to New Jersey, rejoined the team at its hotel, and the 49ers removed the questionable designation. NBC Sports Bay Area's Matt Maiocco and NFL Network's Ian Rapoport both report Purdy will be in the starting lineup for the 1:00 p.m. ET kickoff at MetLife Stadium. Backup Mac Jones (ankle) remains questionable.",
-      "interpretation": "The 49ers' quarterback question, open all week, is settled. The board still lists Purdy as Questionable because its quarterback snapshot predates the Saturday news — the app will catch up at the next refresh.",
-      "app_guidance": "The 49ers game can be judged on the board's numbers again, since they were built with Purdy as the starter. The inactives, about 90 minutes before kickoff, remain the final word for the other game-time calls.",
+      "fact": "Sunday quarterback picture, verified Saturday and confirmed by the app's quarterback list this morning: San Francisco QB Brock Purdy WILL start at the NY Giants (flew to New Jersey Saturday, questionable designation removed). LA Chargers QB Justin Herbert cleared the concussion protocol Saturday and will start at Tampa Bay. Atlanta QB Michael Penix Jr. (back) is still questionable after a Friday DNP and an MRI; Andy Dalton took the first-team reps Friday and starts if Penix Jr. cannot go, against Detroit — the final answer comes with the inactive lists about 90 minutes before the 1:00 p.m. ET kickoff. New England QB Drake Maye (fibula) is out against Buffalo, so Tommy DeVito starts. New Orleans ruled out QB Tyler Shough (shoulder), so Spencer Rattler starts against Green Bay. Giants WR Malik Nabers (heel) and OLB Abdul Carter (neck) are still questionable after missing practice all week; RB Cam Skattebo (calf) remains out.",
+      "interpretation": "Every quarterback question except Penix Jr. is settled. Penix Jr. is the only starter still to be decided, and the decision lands with the inactives.",
+      "app_guidance": "Do not touch anything on Detroit-Atlanta until the inactives land; the rest of the board's quarterback tags can be trusted this morning.",
       "sources": [
         {
           "label": "NBC Sports Bay Area - Brock Purdy rejoins 49ers, will start Sunday vs. Giants",
           "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-availability-giants/1985802/"
         },
-        {
-          "label": "theScore - Report: 49ers' Purdy to start vs. Giants after being questionable",
-          "url": "https://www.thescore.com/nfl/news/3676454/report-49-ers-purdy-to-start-vs-giants-after-being-questionable-with-personal-matter"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-injuries-pm",
-      "category": "injury",
-      "verification": "EXTERNAL_VERIFIED",
-      "fact": "Saturday quarterback news since the morning brief: Los Angeles Chargers QB Justin Herbert cleared the concussion protocol on Saturday and will start at Tampa Bay, after missing Week 12 and practicing fully on Friday. Atlanta QB Michael Penix Jr. (back) is still questionable after a Friday DNP and an MRI; Andy Dalton took the first-team reps Friday and starts if Penix Jr. cannot go, against Detroit. New England QB Drake Maye (fibula) is out against Buffalo, so Tommy DeVito starts for the Patriots. New Orleans ruled out QB Tyler Shough (shoulder), so Spencer Rattler starts against Green Bay. Giants WR Malik Nabers (heel) and OLB Abdul Carter (neck) are still questionable after missing practice all week, with no Saturday update; RB Cam Skattebo (calf) remains out. Rams edge rusher Myles Garrett is week-to-week with a hamstring strain suffered Thursday night against Kansas City; he says he expects to play Dec. 13 at San Francisco, but the Rams have given no firm timetable.",
-      "interpretation": "Two quarterback questions resolved Saturday (Herbert in, Maye out), one new one opened (Penix Jr.), and the Giants' two game-time calls are unchanged. None of the Sunday inactives are final until about 90 minutes before kickoff.",
-      "app_guidance": "Herbert's clearance settles the Chargers game; Penix Jr. is the one quarterback left to watch before the 1:00 p.m. ET games. Run any price through Check once the starter is known.",
-      "sources": [
         {
           "label": "Fantasy Football Doctor - Week 13 Start 'Em, Sit 'Em (Herbert cleared, Penix Jr. MRI)",
           "url": "https://fantasyfootballdoctor.com/2026/12/05/week-13-start-em-sit-em-2026/"
@@ -260,23 +229,23 @@
         {
           "label": "Fantasy Six Pack - 2026 Fantasy Football Week 13 Final Injury Report",
           "url": "https://fantasysixpack.net/2026-fantasy-football-week-13-final-injury-report/"
-        },
-        {
-          "label": "USA TODAY - Rams star Myles Garrett considered week-to-week with hamstring strain",
-          "url": "https://www.usatoday.com/story/sports/nfl/rams/2026/12/04/myles-garrett-injury-update-status/93093801007/"
         }
       ]
     },
     {
-      "evidence_id": "ev-weather-pm",
+      "evidence_id": "ev-weather-am",
       "category": "weather",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "Sunday, Dec. 6, 2026, kickoff-window forecasts: Nashville (Washington at Tennessee, 1:00 p.m. ET) is now the storm game — a Flood Watch runs 6:00 a.m. Sunday to midnight, with strong storms, severe thunderstorms likely, 100% rain chance and about 1.57 inches of rain, wind around 14 mph. The other wet games are unchanged from the morning: rain in Chicago (Jacksonville at Chicago, 54 degrees, 15 mph wind), Cleveland (Cincinnati at Cleveland, light rain from kickoff, wind building to 18 mph) and Pittsburgh (Houston at Pittsburgh, rain through the Sunday night game). Denver (Miami at Denver, 4:05 p.m. ET) is still the cold one at 34 to 36 degrees with a chance of light snow.",
-      "interpretation": "Nashville's forecast got worse through the day: from showers under a Flood Watch to severe thunderstorms likely. Lightning delays are a real possibility there. Weather is a fact to know, not a reason to bet a total on its own.",
-      "app_guidance": "If weather changes how you feel about a game, run the price through Check rather than guessing at a total.",
+      "fact": "Sunday, Dec. 6, 2026, kickoff-window forecasts: Nashville (Washington at Tennessee, 1:00 p.m. ET) looks much calmer than last night's severe-storm picture — the National Weather Service hourly forecast for the game window shows cloudy skies, 70 to 71 degrees, wind around 15 mph, and only a slight chance of rain showers (about 12% rain chance at kickoff, rising to about 24% during the game). The other forecasts stand from last night's check: rain in Chicago (Jacksonville at Chicago, 54 degrees, 15 mph wind), Cleveland (Cincinnati at Cleveland, light rain from kickoff, wind building to 18 mph) and Pittsburgh (Houston at Pittsburgh, rain through the Sunday night game). Denver (Miami at Denver, 4:05 p.m. ET) is still the cold one at 34 to 36 degrees with a chance of light snow.",
+      "interpretation": "Nashville is a wet day, not a storm game at kickoff. The rain and cold elsewhere are facts to know, not a reason to bet a total on their own.",
+      "app_guidance": "No app action from weather alone; check totals only through the app's model and evaluator.",
       "sources": [
         {
-          "label": "Weather.com - Nashville 10-day forecast (Flood Watch, severe thunderstorms Sunday)",
+          "label": "National Weather Service - Nashville hourly forecast",
+          "url": "https://api.weather.gov/gridpoints/OHX/50,57/forecast/hourly"
+        },
+        {
+          "label": "Weather.com - Nashville 10-day forecast",
           "url": "https://weather.com/united-states/tennessee/city/nashville/tenday"
         },
         {
@@ -286,30 +255,20 @@
       ]
     },
     {
-      "evidence_id": "ev-board-pm",
-      "category": "board",
-      "verification": "INTERNAL_CANONICAL",
-      "fact": "NFL EDGE board served at 2026-12-06T01:08:01Z (generated 5:09 p.m. Denver; the 6:00 p.m. refresh had not landed when this brief was written). Hit Rate: Green Bay moneyline -272 on DraftKings (-280 on FanDuel), model probability about 74.7% against a market probability of about 71.1%, play-through -282. Balanced FLIPPED: Arizona +3.5 at +100 on FanDuel (also -103 on DraftKings), model probability about 50.4% against a market probability of about 51.7%, play-through -103 — replacing Atlanta +6.5, which was the morning Balanced pick and is still on the board at -107 on DraftKings and -105 on FanDuel. Value: no play — no offer currently satisfies the Value lane contract. The board's quarterback snapshot still lists Brock Purdy and Justin Herbert as Questionable; it predates Saturday's news that both will play. Pittsburgh +2.5 is still on FanDuel at -115 while DraftKings has +1.5. The Chargers are +6.0 on DraftKings and +5.5 at +100 on FanDuel. Cincinnati -7 is steady on both books.",
-      "interpretation": "One live card changed since the morning: Balanced moved from Atlanta to Arizona. Hit Rate is unchanged, Value is still empty, and the board's quarterback tags lag Saturday's news.",
-      "app_guidance": "Check your own book's price on either card before betting. If the app shows a different number than this brief, trust the app — the board moves every morning and evening.",
-      "sources": [
-        {
-          "label": "NFL EDGE board - latest product view",
-          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-vsin-pm",
+      "evidence_id": "ev-splits-am",
       "category": "splits",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "VSiN's free DraftKings splits row for Sunday, Dec. 6 (Cincinnati at Cleveland): spread Cincinnati -7 draws 67% of handle and 66% of bets; Cleveland +7 draws 33% of handle and 34% of bets. Total 40.5: Under draws 87% of handle and 53% of bets; Over draws 13% of handle and 47% of bets. Moneyline Cincinnati -329 draws 91% of handle and 91% of bets. Tickets and handle agree on the same side in every market shown (morning: 64% handle, 66% bets on the Bengals).",
-      "interpretation": "There is no public-versus-sharper disagreement in the free row. Tickets and handle pointing the same way is not a Fade.",
-      "app_guidance": "No Fade signal from this row. Use the board and Check for the Bengals-Browns game instead.",
+      "fact": "DraftKings betting splits via Covers Prodigy (page updated Saturday, Dec. 5, 11:53 a.m. ET): Detroit draws 91% of the tickets on Detroit at Atlanta. Green Bay draws 88% of the tickets on Green Bay at New Orleans. VSiN's free splits row this morning showed a college basketball game, not an NFL game, so there is no fresh verified VSiN NFL row this morning; VSiN's own row last night for Cincinnati at Cleveland showed tickets and handle agreeing on the Bengals (67% of handle, 66% of bets).",
+      "interpretation": "The crowd is heavy on Detroit and Green Bay, while the app's Balanced pick is Atlanta. Ticket share alone is not a sharp signal — it only shows where the crowd is.",
+      "app_guidance": "Use the split as context for the Balanced pick, not as a reason to take it or leave it.",
       "sources": [
         {
-          "label": "VSiN - NFL betting splits (DraftKings)",
-          "url": "https://data.vsin.com/nfl/betting-splits/"
+          "label": "Covers - NFL Week 13 early looks, DraftKings splits",
+          "url": "https://www.covers.com/forum/nfl-betting-21/snfmnf-early-looks---prodigy-systems-104065696"
+        },
+        {
+          "label": "VSiN - betting splits (free tier)",
+          "url": "https://data.vsin.com/betting-splits/"
         }
       ]
     }
