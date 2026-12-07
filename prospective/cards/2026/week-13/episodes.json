@@ -606,7 +606,7 @@
       "publication_count": 3,
       "returned_after_gap": true,
       "selection": "GB",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "DISAPPEARED",
       "worst_line": null,
       "worst_price": -280
     },
@@ -696,9 +696,54 @@
       "publication_count": 1,
       "returned_after_gap": true,
       "selection": "ATL",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "REPLACED",
       "worst_line": 6.5,
       "worst_price": 100
+    },
+    {
+      "best_line": 2.5,
+      "best_price": -116,
+      "episode_id": "episode-7b115cb976ce175a65ab086d",
+      "first_line": 2.5,
+      "first_price": -116,
+      "first_publication_id": "publication-02273cec78464d42543a2be6",
+      "first_seen_at_utc": "2026-12-07T00:08:56.877178Z",
+      "game_id": "2026_13_HOU_PIT",
+      "lane": "BALANCED",
+      "lane_key": "balanced",
+      "last_line": 2.5,
+      "last_price": -116,
+      "last_publication_id": "publication-02273cec78464d42543a2be6",
+      "last_seen_at_utc": "2026-12-07T00:08:56.877178Z",
+      "logical_recommendation_id": "logical-754b7b9a62e5ce50f382b2ea",
+      "market": "SPREAD",
+      "normalized_selection": "PIT",
+      "normalized_side": "home",
+      "observations": [
+        {
+          "american_odds": -116,
+          "book": "DRAFTKINGS",
+          "exact_offer_identity_id": "offer-6b31ec33c9dcac3eefe88b23",
+          "line": 2.5,
+          "play_through": {
+            "line": 2.5,
+            "price_american": -119
+          },
+          "publication_id": "publication-02273cec78464d42543a2be6",
+          "published_at_utc": "2026-12-07T00:08:56.877178Z",
+          "recommended_units": 0.75,
+          "source_product_sha256": "02273cec78464d42543a2be687a1d1f3ec7ed1cc5da91f85cde413f97da24a8a",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-6688381d9b282a1e3e1e2230"
+        }
+      ],
+      "publication_count": 1,
+      "returned_after_gap": true,
+      "selection": "PIT",
+      "terminal_reason": "WEEK_HISTORY_END",
+      "worst_line": 2.5,
+      "worst_price": -116
     }
   ],
   "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_EPISODES_V1",
@@ -712,7 +757,8 @@
     "publication-063c853daf00810d128d719d",
     "publication-268d41ad8dc421e0de0f1a66",
     "publication-5c42d996910d0f75d83c5f74",
-    "publication-846fcc518c20876734483bed"
+    "publication-846fcc518c20876734483bed",
+    "publication-02273cec78464d42543a2be6"
   ],
   "week": 13
 }
