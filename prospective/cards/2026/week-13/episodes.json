@@ -741,9 +741,54 @@
       "publication_count": 1,
       "returned_after_gap": true,
       "selection": "PIT",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "DISAPPEARED",
       "worst_line": 2.5,
       "worst_price": -116
+    },
+    {
+      "best_line": null,
+      "best_price": -297,
+      "episode_id": "episode-7d9be0ce8cfce4288c254995",
+      "first_line": null,
+      "first_price": -297,
+      "first_publication_id": "publication-155700ce6a4bd5d114dfa51e",
+      "first_seen_at_utc": "2026-12-07T12:09:01.461023Z",
+      "game_id": "2026_13_DAL_SEA",
+      "lane": "HIT_RATE",
+      "lane_key": "hit_rate",
+      "last_line": null,
+      "last_price": -297,
+      "last_publication_id": "publication-155700ce6a4bd5d114dfa51e",
+      "last_seen_at_utc": "2026-12-07T12:09:01.461023Z",
+      "logical_recommendation_id": "logical-34a4534f0deb0a31fbfd603a",
+      "market": "MONEYLINE",
+      "normalized_selection": "SEA",
+      "normalized_side": "home",
+      "observations": [
+        {
+          "american_odds": -297,
+          "book": "DRAFTKINGS",
+          "exact_offer_identity_id": "offer-03251547bed5d92e3670536b",
+          "line": null,
+          "play_through": {
+            "line": null,
+            "price_american": -302
+          },
+          "publication_id": "publication-155700ce6a4bd5d114dfa51e",
+          "published_at_utc": "2026-12-07T12:09:01.461023Z",
+          "recommended_units": 0.25,
+          "source_product_sha256": "155700ce6a4bd5d114dfa51e54c3c8571ada7d50be7a1b9859f7e00d09e189de",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-c3b1814bd0a092eb7cf4232d"
+        }
+      ],
+      "publication_count": 1,
+      "returned_after_gap": false,
+      "selection": "SEA",
+      "terminal_reason": "WEEK_HISTORY_END",
+      "worst_line": null,
+      "worst_price": -297
     }
   ],
   "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_EPISODES_V1",
@@ -758,7 +803,8 @@
     "publication-268d41ad8dc421e0de0f1a66",
     "publication-5c42d996910d0f75d83c5f74",
     "publication-846fcc518c20876734483bed",
-    "publication-02273cec78464d42543a2be6"
+    "publication-02273cec78464d42543a2be6",
+    "publication-155700ce6a4bd5d114dfa51e"
   ],
   "week": 13
 }
