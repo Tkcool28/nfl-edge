@@ -747,7 +747,7 @@
     },
     {
       "best_line": null,
-      "best_price": -297,
+      "best_price": -260,
       "episode_id": "episode-7d9be0ce8cfce4288c254995",
       "first_line": null,
       "first_price": -297,
@@ -757,9 +757,9 @@
       "lane": "HIT_RATE",
       "lane_key": "hit_rate",
       "last_line": null,
-      "last_price": -297,
-      "last_publication_id": "publication-155700ce6a4bd5d114dfa51e",
-      "last_seen_at_utc": "2026-12-07T12:09:01.461023Z",
+      "last_price": -260,
+      "last_publication_id": "publication-6f4332287a7b5c9e4fc7f7d9",
+      "last_seen_at_utc": "2026-12-08T00:09:01.736764Z",
       "logical_recommendation_id": "logical-34a4534f0deb0a31fbfd603a",
       "market": "MONEYLINE",
       "normalized_selection": "SEA",
@@ -781,9 +781,26 @@
           "state": "BET",
           "value_at": null,
           "wager_identity_id": "wager-c3b1814bd0a092eb7cf4232d"
+        },
+        {
+          "american_odds": -260,
+          "book": "FANDUEL",
+          "exact_offer_identity_id": "offer-97f8f45456cb5fb4a33fea53",
+          "line": null,
+          "play_through": {
+            "line": null,
+            "price_american": -264
+          },
+          "publication_id": "publication-6f4332287a7b5c9e4fc7f7d9",
+          "published_at_utc": "2026-12-08T00:09:01.736764Z",
+          "recommended_units": 0.25,
+          "source_product_sha256": "6f4332287a7b5c9e4fc7f7d9f71c23dd96f9ca3d99adb17e8a5875d32e802632",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-c3b1814bd0a092eb7cf4232d"
         }
       ],
-      "publication_count": 1,
+      "publication_count": 2,
       "returned_after_gap": false,
       "selection": "SEA",
       "terminal_reason": "WEEK_HISTORY_END",
@@ -804,7 +821,8 @@
     "publication-5c42d996910d0f75d83c5f74",
     "publication-846fcc518c20876734483bed",
     "publication-02273cec78464d42543a2be6",
-    "publication-155700ce6a4bd5d114dfa51e"
+    "publication-155700ce6a4bd5d114dfa51e",
+    "publication-6f4332287a7b5c9e4fc7f7d9"
   ],
   "week": 13
 }
