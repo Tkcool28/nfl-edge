@@ -1,0 +1,119 @@
+{
+  "builder_version": "prospective-card-tracking-v1",
+  "lane_results": [
+    {
+      "correction": null,
+      "game_id": "2026_13_GB_NO",
+      "grade": "PENDING",
+      "lane_key": "hit_rate",
+      "official_score": null,
+      "official_source_product_sha256": "846fcc518c20876734483bed5e8fa42a59756ab4d7c29b9ee13cb00e3ff3c8c2",
+      "official_source_publication_id": "publication-846fcc518c20876734483bed",
+      "price_used_for_scoring": -280,
+      "realized_units": null,
+      "result_id": "result-b08a907ad4fa6e8561952d33",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 1.0
+    },
+    {
+      "correction": null,
+      "game_id": "2026_13_DET_ATL",
+      "grade": "PENDING",
+      "lane_key": "balanced",
+      "official_score": null,
+      "official_source_product_sha256": "846fcc518c20876734483bed5e8fa42a59756ab4d7c29b9ee13cb00e3ff3c8c2",
+      "official_source_publication_id": "publication-846fcc518c20876734483bed",
+      "price_used_for_scoring": 100,
+      "realized_units": null,
+      "result_id": "result-c534e67971e6f75b0921b35c",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.75
+    },
+    {
+      "correction": null,
+      "game_id": "2026_13_HOU_PIT",
+      "grade": "PENDING",
+      "lane_key": "balanced",
+      "official_score": null,
+      "official_source_product_sha256": "02273cec78464d42543a2be687a1d1f3ec7ed1cc5da91f85cde413f97da24a8a",
+      "official_source_publication_id": "publication-02273cec78464d42543a2be6",
+      "price_used_for_scoring": -116,
+      "realized_units": null,
+      "result_id": "result-24d54ee1df3c78962df638b9",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.75
+    },
+    {
+      "correction": null,
+      "game_id": "2026_13_DAL_SEA",
+      "grade": "PENDING",
+      "lane_key": "hit_rate",
+      "official_score": null,
+      "official_source_product_sha256": "6f4332287a7b5c9e4fc7f7d9f71c23dd96f9ca3d99adb17e8a5875d32e802632",
+      "official_source_publication_id": "publication-6f4332287a7b5c9e4fc7f7d9",
+      "price_used_for_scoring": -260,
+      "realized_units": null,
+      "result_id": "result-16aaa8894b5654a5d7f3a506",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.25
+    }
+  ],
+  "portfolio_results": [
+    {
+      "game_id": "2026_13_GB_NO",
+      "grade": "PENDING",
+      "lane_keys": [
+        "hit_rate"
+      ],
+      "portfolio_entry_id": "portfolio-85956a1da293f12a63ebdc37",
+      "price_used_for_scoring": -280,
+      "realized_units": null,
+      "units_risked": 1.0
+    },
+    {
+      "game_id": "2026_13_DET_ATL",
+      "grade": "PENDING",
+      "lane_keys": [
+        "balanced"
+      ],
+      "portfolio_entry_id": "portfolio-27329d7906f24e2cd1e5f6c0",
+      "price_used_for_scoring": 100,
+      "realized_units": null,
+      "units_risked": 0.75
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "grade": "PENDING",
+      "lane_keys": [
+        "balanced"
+      ],
+      "portfolio_entry_id": "portfolio-6b31ec33c9dcac3eefe88b23",
+      "price_used_for_scoring": -116,
+      "realized_units": null,
+      "units_risked": 0.75
+    },
+    {
+      "game_id": "2026_13_DAL_SEA",
+      "grade": "PENDING",
+      "lane_keys": [
+        "hit_rate"
+      ],
+      "portfolio_entry_id": "portfolio-97f8f45456cb5fb4a33fea53",
+      "price_used_for_scoring": -260,
+      "realized_units": null,
+      "units_risked": 0.25
+    }
+  ],
+  "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_RESULT_V1",
+  "season": 2026,
+  "settlement_status": "PENDING",
+  "week": 13
+}
