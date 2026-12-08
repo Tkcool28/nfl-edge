@@ -1,14 +1,14 @@
 {
   "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
-  "submitted_at_utc": "2026-12-07T13:17:32Z",
-  "research_generated_at_utc": "2026-12-07T13:17:32Z",
+  "submitted_at_utc": "2026-12-08T01:10:15Z",
+  "research_generated_at_utc": "2026-12-08T01:10:15Z",
   "article": {
     "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-    "published_at_utc": "2026-12-07T13:17:32Z",
-    "edition": "Morning Brief",
-    "title": "NFL EDGE Monday Morning Brief",
-    "dek": "Sunday is settled — Pittsburgh won the night game, both hurt quarterbacks face scans today, and one game is left: Dallas at Seattle tonight.",
-    "research_generated_at_utc": "2026-12-07T13:17:32Z",
+    "published_at_utc": "2026-12-08T01:10:15Z",
+    "edition": "Evening Brief",
+    "title": "NFL EDGE Monday Evening Brief",
+    "dek": "Seattle's moneyline is now a live Hit Rate card, the scans are in on both hurt quarterbacks, and Dallas-Seattle kicks off tonight in the Seattle damp.",
+    "research_generated_at_utc": "2026-12-08T01:10:15Z",
     "sections": [
       {
         "id": "what-matters",
@@ -16,22 +16,18 @@
         "icon": "📰",
         "items": [
           {
-            "headline": "Sunday is settled — Pittsburgh won the night game",
+            "headline": "A live card for tonight: Seattle moneyline",
             "paragraphs": [
-              "The Steelers beat the Texans 13-10 on a Chris Boswell field goal as time expired. That settles the evening brief's only live card: Pittsburgh +2.5 won outright, not just against the number.",
-              "The rest of Sunday: New England upset Buffalo 26-24 behind Tommy DeVito, Arizona outlasted Philadelphia 39-38, Denver rolled Miami 41-10, Minnesota beat Carolina 30-17, and Cleveland handled Cincinnati 27-10. Detroit beat Atlanta 20-12, Green Bay beat New Orleans 33-20, Chicago beat Jacksonville 27-9, Tampa Bay beat the Chargers 20-12, San Francisco beat the Giants 33-23, and Tennessee beat Washington 27-20.",
-              "One game is left in Week 13: Dallas at Seattle tonight, 8:15 p.m. ET."
+              "The evening board fires a Hit Rate card on tonight's game: Seattle moneyline at -260 on FanDuel. The app gives Seattle about a 63% chance to win. The market prices it near 71%.",
+              "Hit Rate is the most-likely-winner card. It does not chase value. That is the whole point of the lane: which supported pick looks most likely to win, not which one is the best price.",
+              "The app flags this one honestly. Reliability is LOW and the warning reads HEAVILY_JUICED. The play-through is -264, so if your book's price is worse than that, the card no longer applies at your price.",
+              "The model still thinks the spread is far too big. It has Seattle by less than half a point against a market line of 6 to 6.5. The moneyline and the spread are two different questions, and the app answers them separately."
             ],
-            "takeaway": "Pittsburgh +2.5 won outright 13-10. Sunday's finals are in the books; Dallas-Seattle is the only game left.",
+            "takeaway": "Hit Rate fires on Seattle moneyline -260 (FanDuel), model 63% to win. Balanced and Value have no play tonight.",
             "evidence_ids": [
-              "ev-results",
-              "ev-board-am"
+              "ev-board-pm"
             ],
             "sources": [
-              {
-                "label": "PFF - NFL scores and recaps for every Week 13 game",
-                "url": "https://www.pff.com/news/nfl-scores-and-recaps-for-every-week-13-game-3"
-              },
               {
                 "label": "NFL EDGE board",
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
@@ -39,43 +35,47 @@
             ]
           },
           {
-            "headline": "Two hurt quarterbacks get scans today",
+            "headline": "The scans are in: Daniels good news, Penix out, Gibbs day-to-day",
             "paragraphs": [
-              "Washington's Jayden Daniels hurt his left ankle on the first drive against Tennessee. X-rays came back normal and he briefly came back, but he went 0-for-4, was ruled out at halftime, and left the stadium in a walking boot. He gets an MRI today. Marcus Mariota finished the game and threw for 240 yards with a rushing touchdown.",
-              "Atlanta's Michael Penix Jr. lasted one series against Detroit before a left shoulder injury ended his day. He gets an MRI on his throwing shoulder today, and coach Kevin Stefanski said Andy Dalton would start if Penix Jr. misses time. Dalton threw for 253 yards with a touchdown and two interceptions in the 20-12 loss.",
-              "Elsewhere: Detroit's Jahmyr Gibbs was carted off with an ankle injury but came back to the sideline and said he would be fine with a week of treatment. Detroit lost All-Pro tackle Penei Sewell to a knee injury in the same game. Cleveland linebacker Carson Schwesinger broke his tibia and fibula — season over, surgery Sunday night. Pittsburgh's Rico Dowdle left with a concussion."
+              "Jayden Daniels got the best news of the three. His MRI came back clean, head coach Dan Quinn said Monday, and the plan is for him to practice this week to play against Houston in Week 14. There could be some limits based on soreness over the next 48 hours, but the plan is for him to go.",
+              "Michael Penix Jr. is out for Week 14. The Falcons ruled him out Monday with the left shoulder injury from Sunday's loss to Detroit. Andy Dalton is expected to start at Cleveland. Dalton threw for 253 yards with a touchdown and two interceptions in relief on Sunday.",
+              "Jahmyr Gibbs is the open question. Tests showed a low ankle sprain and he is day-to-day. He was cleared to return on Sunday but the Lions held him out of a decided game. There is a chance Detroit holds him out this week against Tennessee as a precaution. He is sore, with some swelling, and practice reports decide it."
             ],
-            "takeaway": "Daniels and Penix Jr. both get MRIs today. Mariota and Dalton are the named fallbacks; Gibbs says he will be fine.",
+            "takeaway": "Daniels is trending to play vs Houston, Penix is out and Dalton starts at Cleveland, and Gibbs is day-to-day with a real chance he sits vs Tennessee.",
             "evidence_ids": [
-              "ev-daniels",
-              "ev-penix",
-              "ev-injuries"
+              "ev-daniels-pm",
+              "ev-penix-pm",
+              "ev-gibbs-pm"
             ],
             "sources": [
               {
-                "label": "NBC Sports - X-rays negative on Jayden Daniels' ankle",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/x-rays-negative-on-jayden-daniels-ankle-but-he-will-undergo-further-testing"
+                "label": "Commanders - Final thoughts: Positive updates on Jayden Daniels",
+                "url": "https://www.commanders.com/news/final-thoughts-positive-updates-on-jayden-daniels"
               },
               {
-                "label": "Reuters - NFL injury roundup",
-                "url": "https://www.reuters.com/sports/nfl-injury-roundup-qbs-jayden-daniels-michael-penix-jr-hurt-again--flm-2026-12-07/"
+                "label": "USA Today - Michael Penix Jr. ruled out for Week 14",
+                "url": "https://www.usatoday.com/story/sports/fantasy/player-updates/2026/12/07/fantasy-falcons-qb-michael-penix-jr-to-miss-week-14-due-to-injury/93132381007/"
+              },
+              {
+                "label": "NBC Sports - Report: Tests show low-ankle sprain for Jahmyr Gibbs",
+                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-tests-show-low-ankle-sprain-for-jahmyr-gibbs"
               }
             ]
           },
           {
-            "headline": "Seattle tonight: cool, breezy, showers possible",
+            "headline": "Seattle tonight: damp, breezy, light rain possible",
             "paragraphs": [
-              "Dallas at Seattle kicks off at 8:15 p.m. ET at Lumen Field. Expect about 50 degrees, showers possible, and wind from the south at 12 to 14 mph with gusts into the mid-20s through the game.",
-              "That is the forecast, nothing more. Weather is a fact to know, not a totals edge by itself."
+              "About 50 degrees at kickoff at Lumen Field, with a south wind around 10 mph and a light rain chance near 22%. The rain chance rises as the night goes on, and gusts reach into the mid-20s later in the game.",
+              "That is a typical December night in Seattle. Know it before kickoff. It is not, by itself, a reason to re-price the total."
             ],
-            "takeaway": "About 50 degrees in Seattle tonight, showers possible, wind gusting into the mid-20s.",
+            "takeaway": "About 50 degrees in Seattle tonight, light rain possible, wind gusting into the mid-20s later on.",
             "evidence_ids": [
-              "ev-weather-am"
+              "ev-weather-pm"
             ],
             "sources": [
               {
-                "label": "weather.com - Lumen Field hourly forecast",
-                "url": "https://weather.com/us/wa/city/seattle/hourbyhour"
+                "label": "DraftKings Network - Cowboys vs. Seahawks weather forecast",
+                "url": "https://dknetwork.draftkings.com/2026/12/07/cowboys-vs-seahawks-weather-forecast-mnf/"
               }
             ]
           }
@@ -87,15 +87,15 @@
         "icon": "💡",
         "items": [
           {
-            "headline": "No live card for tonight's game",
+            "headline": "How to use the Seattle card",
             "paragraphs": [
-              "All three cards are empty for Dallas-Seattle. Hit Rate looked at Seattle on the moneyline at -297 and the numbers do not clear the bar — the app's chance is about 72 percent against a break-even of about 75 percent. Balanced and Value have nothing either.",
-              "Here is the interesting part: the app's model has Dallas basically even, about half a point ahead, while the market has Seattle favored by 6.5 to 7. That is a big gap between the model and the market. But a gap alone is not a bet, and no card fired — so there is no pick here.",
-              "The model's total is 47.5 against a market total of 51.5. Same story: a gap worth knowing about, not a bet on its own."
+              "A -260 moneyline means every $2.60 you risk wins $1. That is the price mechanics, not a stake suggestion. Your actual stake comes from the app, from your bankroll and how aggressive you set it.",
+              "The play-through number is the guardrail. The app says this card is a bet down to -264. If your book shows Seattle at -270 or -280, that is a different price than the one the app evaluated. Tap Check, type in your book's line and price, and the app runs it back through the model and gives you a bet or no-bet verdict on your price.",
+              "Balanced and Value have nothing tonight. That does not make the Hit Rate card weaker or stronger. Each lane answers its own question, and tonight only one of them has an answer."
             ],
-            "takeaway": "No card fires on Dallas-Seattle. The model likes Dallas far more than the market does, but the gap alone is not a bet.",
+            "takeaway": "Seattle -260 means $2.60 risked wins $1. The card holds down to -264 — worse than that at your book, tap Check and let the app re-evaluate your price.",
             "evidence_ids": [
-              "ev-board-am"
+              "ev-board-pm"
             ],
             "sources": [
               {
@@ -105,19 +105,24 @@
             ]
           },
           {
-            "headline": "The board already caught the quarterback changes",
+            "headline": "Week 14 is not on the board yet",
             "paragraphs": [
-              "The app lists Andy Dalton as Atlanta's expected starter and Marcus Mariota for Washington. Both changes landed on the board before this brief went out.",
-              "The board has not flipped to Week 14 yet — Dallas-Seattle is still the only game on it. When it flips, the Week 14 lines will come with it, and the quarterback questions from today will be priced in. If your book already has a Week 14 number you like, type it into Check and let the app judge your price."
+              "The board still shows Week 13. The quarterback news from today — Penix out, Dalton starting, Daniels trending to play — will land on the Week 14 games when the board flips.",
+              "Do not guess at Week 14 prices from this morning's early numbers. When the board flips, the app's model and evaluator will have the new quarterback picture baked in. Check the new prices then, before the weekend rush moves them."
             ],
-            "takeaway": "Dalton and Mariota are already listed as the expected starters. Check your own book's Week 14 price when the board flips.",
+            "takeaway": "The board has not flipped to Week 14 yet, so the Penix and Daniels news is not priced into the app — check the new board when it flips.",
             "evidence_ids": [
-              "ev-board-am"
+              "ev-board-pm",
+              "ev-week14-pm"
             ],
             "sources": [
               {
                 "label": "NFL EDGE board",
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+              },
+              {
+                "label": "ESPN scoreboard - Week 14 odds",
+                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?week=14&seasontype=2"
               }
             ]
           }
@@ -130,13 +135,14 @@
         "mode": "learning",
         "items": [
           {
-            "headline": "Handle vs. bets: two ways to count the crowd",
+            "headline": "The hook: the half-point that decides bets",
             "paragraphs": [
-              "Two numbers get mixed up all the time. “Bets” counts tickets — how many people bet a side. “Handle” counts dollars — how much money is on that side. They can point in opposite directions, and that is the whole idea behind a betting split.",
-              "Hypothetical example, not a real game: say 70 out of every 100 tickets are on the favorite, but only 45 out of every 100 dollars are. Most of the crowd is on the favorite, but most of the money is on the underdog. That gap is what people mean when they say the money and the crowd disagree.",
-              "Why it matters: a few big tickets can move the handle without moving the ticket count. A split is a question, not an answer — it tells you where to look, not what to bet. When a real one shows up on a game the app likes, this brief will walk through it the same way. This morning the free splits page showed no NFL game, so there is no real split to write about today."
+              "A spread with a half-point in it — like -6.5 or +3.5 — has what bettors call a hook. That half-point means the bet cannot push. It wins or it loses, no middle ground.",
+              "Hypothetical example, not a real game: say a team is favored by 6.5 and wins by exactly 7. You win. Now move the line to 7 with no hook. Same 7-point win, and the bet pushes — your money comes back. Same final score, different result, all because of the hook.",
+              "Why it matters: -6.5 and -7 are different bets even though they look almost the same. When you read a line, check whether your number has a hook before you place it. And when you tap Check in the app, the price you type in should be the exact line your book offers, hook included.",
+              "Tonight the free splits page showed a college basketball game as its featured game, so there is no NFL split to write about. When a real NFL split shows up, this brief will walk through it the same way."
             ],
-            "takeaway": "Bets count tickets, handle counts dollars. When they disagree, that gap is the split — a question to investigate, not a bet by itself.",
+            "takeaway": "The hook is the half-point that turns a push into a win or a loss — always know whether your number has one before you place the bet.",
             "editorial_only": true,
             "evidence_ids": [],
             "sources": []
@@ -149,15 +155,16 @@
         "icon": "👀",
         "items": [
           {
-            "headline": "Seattle shortened a half-point; the total hasn't moved",
+            "headline": "Seattle shortened a half-point on DraftKings; the total hasn't moved",
             "paragraphs": [
-              "The evening brief had Seattle at -7 for tonight. This morning DraftKings lists Seattle -6.5 at -111, with Dallas +6.5 at -108. Pinnacle still has Seattle -7. So the DraftKings number drifted a half-point toward Dallas overnight while another book held firm.",
-              "The total has not moved: 51.5 on DraftKings, FanDuel, and Pinnacle. The app's total number sits at 47.5, four points under the market.",
-              "If your book still has Seattle -7, or Dallas at +7, type it into Check. The app runs your price back through the model and the evaluator and gives you a bet or no-bet verdict on your number."
+              "DraftKings had Seattle at -6.5 this morning. Tonight it is -6.0 at -110. FanDuel still has Seattle -6.5, now at even money, and Pinnacle has -6.0. The books do not agree on the half-point, and that disagreement is the story.",
+              "The total has not moved. It is 51.5 everywhere — DraftKings, FanDuel, and Pinnacle all show the same number.",
+              "The app caught the move. The evening board shows the new DraftKings number, not the morning one. If your book still shows -6.5, tap Check with your book's price and let the app tell you whether that number is still playable."
             ],
-            "takeaway": "Seattle -7 became -6.5 on DraftKings overnight; Pinnacle still has -7. The total is steady at 51.5.",
+            "takeaway": "DraftKings moved Seattle from -6.5 to -6.0 during the day; FanDuel still has -6.5. The total is steady at 51.5.",
             "evidence_ids": [
-              "ev-board-am"
+              "ev-board-pm",
+              "ev-morning-line"
             ],
             "sources": [
               {
@@ -167,41 +174,24 @@
             ]
           },
           {
-            "headline": "The Balanced card is settled — Pittsburgh won outright",
+            "headline": "Cleveland lengthened again after the Penix news",
             "paragraphs": [
-              "Pittsburgh +2.5 was the evening brief's only live card, and it won the game outright, 13-10. The card is closed as a winner. Nothing live replaces it — all three cards are empty for tonight.",
-              "Settle it honestly in the tracker. A win counts the same as a loss when it comes to keeping the record straight."
+              "Cleveland was -3.5 against Atlanta in this morning's early Week 14 numbers. Tonight it is -4.5. That is another full point after the Falcons ruled Penix out and confirmed Dalton as the starter.",
+              "Minnesota held steady at -5.5 at New England. Detroit is -8.5 against Tennessee with Gibbs day-to-day, and Houston is -2.5 at Washington with Daniels trending to play. These are early Week 14 numbers, not picks — and they are moving on news, not on the app's model."
             ],
-            "takeaway": "Pittsburgh +2.5 won outright 13-10. The card is closed; no live card takes its place tonight.",
+            "takeaway": "Cleveland -3.5 this morning became -4.5 tonight on the Penix news. Minnesota held at -5.5. Early Week 14 movement, not picks.",
             "evidence_ids": [
-              "ev-results",
-              "ev-board-am"
-            ],
-            "sources": [
-              {
-                "label": "PFF - NFL scores and recaps for every Week 13 game",
-                "url": "https://www.pff.com/news/nfl-scores-and-recaps-for-every-week-13-game-3"
-              },
-              {
-                "label": "NFL EDGE board",
-                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              }
-            ]
-          },
-          {
-            "headline": "Week 14 lines are already moving",
-            "paragraphs": [
-              "The board has not flipped to Week 14 yet, but the books have posted next week's games and the early numbers are moving on the weekend's news. Minnesota at New England shortened from -6.0 to -5.5. Cleveland lengthened from -1.5 to -3.5 against Atlanta after the Penix Jr. injury. Washington is +3.5 at home against Houston with Mariota expected to start.",
-              "These are movement notes from the early lines, not picks. When the board flips to Week 14, the market-watch section will compare these openers with where the lines sit then."
-            ],
-            "takeaway": "Cleveland lengthened to -3.5 after the Penix news; Minnesota shortened to -5.5. Early Week 14 movement, not picks.",
-            "evidence_ids": [
-              "ev-week14"
+              "ev-week14-pm",
+              "ev-penix-pm"
             ],
             "sources": [
               {
                 "label": "ESPN scoreboard - Week 14 odds",
                 "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?week=14&seasontype=2"
+              },
+              {
+                "label": "USA Today - Michael Penix Jr. ruled out for Week 14",
+                "url": "https://www.usatoday.com/story/sports/fantasy/player-updates/2026/12/07/fantasy-falcons-qb-michael-penix-jr-to-miss-week-14-due-to-injury/93132381007/"
               }
             ]
           }
@@ -215,13 +205,12 @@
           {
             "headline": "Monday game? Monday check.",
             "paragraphs": [
-              "Dallas-Seattle kicks off at 8:15 p.m. ET. Inactives land about 90 minutes before kickoff, so the final picture arrives late in the day — check the app again before the game if anything changes.",
-              "If your book has a number you like right now and Check says bet, bet now. A good number today beats a hoped-for number tonight, because waiting lets the number drift the wrong way too.",
-              "And the tracker only works if you are honest with yourself. Settlement is manual — log the Pittsburgh win, and log the losers too."
+              "Dallas-Seattle kicks off at 8:15 p.m. ET. If Check says bet at your price, bet now — a good number tonight beats a hoped-for number that drifts the wrong way.",
+              "And log the result honestly either way. Settlement is manual and the tracker only works if you are honest with yourself. Log the losers too."
             ],
             "takeaway": "Dallas-Seattle kicks off at 8:15 p.m. ET. If Check says bet at your price, bet now — and log the result honestly either way.",
             "evidence_ids": [
-              "ev-board-am"
+              "ev-board-pm"
             ],
             "sources": [
               {
@@ -236,12 +225,12 @@
   },
   "evidence": [
     {
-      "evidence_id": "ev-board-am",
+      "evidence_id": "ev-board-pm",
       "category": "board",
       "verification": "INTERNAL_CANONICAL",
-      "fact": "NFL EDGE board served at 2026-12-07T12:09:01Z (5:09 a.m. Denver). Week 13 board: only Dallas at Seattle is still to play, 8:15 p.m. ET kickoff. DraftKings: Seattle -6.5 (-111), Dallas +6.5 (-108); total 51.5; moneyline Seattle -297, Dallas +242. FanDuel: Seattle -6.5 (-115); Pinnacle: Seattle -7. Model expected margin +0.44 for Dallas (essentially even) and model total 47.5 against the market 51.5. Hit Rate evaluated Seattle on the moneyline at -297: app chance about 71.8% against a break-even of about 74.8%, EV about -0.04, reliability LOW, no play. Balanced: NO_PLAY. Value: NO_PLAY.",
-      "interpretation": "No card fires on tonight's game. The model rates Dallas far closer than the market does, but the gap alone is not a bet.",
-      "app_guidance": "Run tonight's game through Check at your own book's price; the app judges your price, not the board's.",
+      "fact": "NFL EDGE board served at 2026-12-08T00:09:01Z (6:09 p.m. Denver), Week 13, FRESH. Only Dallas at Seattle is still to play (PREGAME, 8:15 p.m. ET kickoff). DraftKings: Seattle -6.0 (-110), Dallas +6.0 (-110); total 51.5 (Over -102, Under -117); moneyline Seattle -267, Dallas +220. FanDuel: Seattle -6.5 (+100), Dallas +6.5 (-120); total 51.5; moneyline Seattle -260, Dallas +215. Pinnacle: Seattle -6.0 (-107); total 51.5. Model expected margin: Seattle by 0.44 points; model total 47.5. Quarterbacks: Dak Prescott at Sam Darnold. Headline cards: Hit Rate BET on Seattle moneyline -260 (FanDuel), model probability 63.0%, market implied about 70.7%, EV -1.4%, play-through -264, reliability LOW, warning HEAVILY_JUICED, 0.25 units. Balanced NO_PLAY. Value NO_PLAY. The board has not flipped to Week 14 yet.",
+      "interpretation": "The model still rates this game far closer than the market does (Seattle by less than half a point against a 6 to 6.5 point spread), while the Hit Rate card fires on Seattle moneyline because it ranks the most likely winner, not the best price.",
+      "app_guidance": "Hit Rate is the most-likely-winner card. The -260 price means every $2.60 risked wins $1. Play-through is -264: if your book's price is worse than that, the card no longer applies — tap Check with your book's price.",
       "sources": [
         {
           "label": "NFL EDGE board",
@@ -250,86 +239,90 @@
       ]
     },
     {
-      "evidence_id": "ev-results",
-      "category": "results",
-      "verification": "EXTERNAL_VERIFIED",
-      "fact": "Week 13 Sunday finals: Pittsburgh 13, Houston 10 (Chris Boswell 32-yard field goal as time expired); New England 26, Buffalo 24; Arizona 39, Philadelphia 38; Denver 41, Miami 10; Minnesota 30, Carolina 17; Cleveland 27, Cincinnati 10; Detroit 20, Atlanta 12; Green Bay 33, New Orleans 20; Chicago 27, Jacksonville 9; Tampa Bay 20, Los Angeles Chargers 12; San Francisco 33, New York Giants 23; Tennessee 27, Washington 20. Thursday: Kansas City 17, Los Angeles Rams 10. Pittsburgh +2.5, the evening brief's Balanced card, won outright.",
-      "interpretation": "Sunday is settled. The only live card from the evening brief won.",
-      "app_guidance": "Settle the Pittsburgh card honestly in the tracker; the board moves on to Dallas-Seattle tonight.",
+      "evidence_id": "ev-morning-line",
+      "category": "board",
+      "verification": "INTERNAL_CANONICAL",
+      "fact": "This morning's edition (board served 2026-12-07T12:09:01Z) showed DraftKings Seattle -6.5 (-111), Dallas +6.5 (-108), total 51.5, and no live card for tonight's game. This morning's shadow-tracked Week 14 lines had Cleveland -3.5 vs Atlanta and Minnesota -5.5 at New England.",
+      "interpretation": "Morning baseline for the evening line-movement comparison.",
+      "app_guidance": "Compare the morning line with tonight's board to see what moved during the day.",
       "sources": [
         {
-          "label": "PFF - NFL scores and recaps for every Week 13 game",
-          "url": "https://www.pff.com/news/nfl-scores-and-recaps-for-every-week-13-game-3"
+          "label": "NFL EDGE board",
+          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
         }
       ]
     },
     {
-      "evidence_id": "ev-daniels",
+      "evidence_id": "ev-daniels-pm",
       "category": "injury",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "Washington quarterback Jayden Daniels left the 27-20 loss to Tennessee with a left ankle injury on the first drive, when left tackle Brandon Coleman was pushed into him. X-rays came back normal and he briefly returned, going 0-for-4, then was ruled out at halftime. He left the stadium in a walking boot with a limp and gets more scans (MRI) on Monday. Marcus Mariota finished the game, 14 of 24 for 240 yards with a 20-yard touchdown run. Washington hosts Houston in Week 14.",
-      "interpretation": "Daniels' Week 14 status is undecided until Monday's scans; Mariota is the fallback and has started for Washington before.",
-      "app_guidance": "Watch the Monday scan news before touching Washington-Houston; the app lists Mariota as Washington's expected starter for now.",
+      "fact": "Washington quarterback Jayden Daniels' MRI on his left ankle came back clean, head coach Dan Quinn said Monday. The plan is for Daniels to practice this week in preparation to play against the Houston Texans in Week 14. Daniels left Sunday's 27-20 loss to Tennessee on the first drive after left tackle Brandon Coleman was pushed into him and stepped on his ankle; he briefly returned but could not finish. Quinn said there could be some limits based on soreness over the next 48 hours, but 'the plan for him is to go.'",
+      "interpretation": "Good news for Washington and for the Week 14 Houston game: the starter is trending to play, with practice participation the thing to watch.",
+      "app_guidance": "When the board flips to Week 14, check the Houston-Washington price with Daniels practicing; if practice reports turn, re-check before Sunday.",
       "sources": [
         {
-          "label": "NBC Sports - X-rays negative on Jayden Daniels' ankle",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/x-rays-negative-on-jayden-daniels-ankle-but-he-will-undergo-further-testing"
+          "label": "Commanders - Final thoughts: Positive updates on Jayden Daniels",
+          "url": "https://www.commanders.com/news/final-thoughts-positive-updates-on-jayden-daniels"
         },
         {
-          "label": "Reuters - NFL injury roundup",
-          "url": "https://www.reuters.com/sports/nfl-injury-roundup-qbs-jayden-daniels-michael-penix-jr-hurt-again--flm-2026-12-07/"
+          "label": "NBC Sports - Jayden Daniels is expected to practice this week",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-is-expected-to-practice-this-week"
         }
       ]
     },
     {
-      "evidence_id": "ev-penix",
+      "evidence_id": "ev-penix-pm",
       "category": "injury",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "Atlanta quarterback Michael Penix Jr. left the 20-12 loss to Detroit with a left shoulder injury after one series and did not return. He gets an MRI on his throwing shoulder on Monday. Coach Kevin Stefanski said Andy Dalton would start if Penix Jr. misses time. Dalton finished the game, 23 of 40 for 253 yards, one touchdown and two interceptions. Atlanta also signed Daniel Jones to the practice squad as cover.",
-      "interpretation": "Atlanta's Week 14 starter is undecided until the MRI; Dalton is the named next man up.",
-      "app_guidance": "The app already lists Dalton as Atlanta's expected starter. Check the MRI news before betting Atlanta-Cleveland.",
+      "fact": "Atlanta quarterback Michael Penix Jr. (left shoulder) will not play in the Week 14 game against the Cleveland Browns, head coach Kevin Stefanski said Monday. Penix hurt his throwing shoulder on the first series of Sunday's 20-12 loss to Detroit and did not return. Andy Dalton, who went 23-for-40 for 253 yards, one touchdown and two interceptions in relief, is expected to start at Cleveland. Stefanski said it is not fair to go into detail on Penix's injury until the team gets more information.",
+      "interpretation": "Atlanta's quarterback question is settled for Week 14: Dalton starts, and the market has already moved Cleveland out to -4.5.",
+      "app_guidance": "When the board flips to Week 14, check the Cleveland-Atlanta price with Dalton confirmed as the starter.",
       "sources": [
         {
-          "label": "Reuters - NFL injury roundup",
-          "url": "https://www.reuters.com/sports/nfl-injury-roundup-qbs-jayden-daniels-michael-penix-jr-hurt-again--flm-2026-12-07/"
+          "label": "USA Today - Michael Penix Jr. ruled out for Week 14",
+          "url": "https://www.usatoday.com/story/sports/fantasy/player-updates/2026/12/07/fantasy-falcons-qb-michael-penix-jr-to-miss-week-14-due-to-injury/93132381007/"
+        },
+        {
+          "label": "Atlanta Falcons - As Falcons await answers on Michael Penix Jr., Andy Dalton prepares",
+          "url": "https://www.atlantafalcons.com/news/as-falcons-await-answers-on-michael-penix-jr-andy-dalton-prepares"
         }
       ]
     },
     {
-      "evidence_id": "ev-injuries",
+      "evidence_id": "ev-gibbs-pm",
       "category": "injury",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "Detroit running back Jahmyr Gibbs was carted to the locker room with a right ankle injury in the fourth quarter against Atlanta, then returned to the sideline and said he would be fine with a week of treatment. Detroit All-Pro tackle Penei Sewell was carted off with a knee injury in the first quarter and ruled out. Cleveland linebacker Carson Schwesinger sustained a season-ending tibia and fibula fracture and had surgery Sunday night. Pittsburgh running back Rico Dowdle was ruled out with a concussion. Green Bay guard Aaron Banks injured his elbow and did not return.",
-      "interpretation": "Gibbs looks likely to be fine; Sewell and Schwesinger are the serious ones to track into Week 14.",
-      "app_guidance": "Detroit and Cleveland lines for Week 14 should be checked again after the injury news settles.",
+      "fact": "Detroit running back Jahmyr Gibbs suffered a low ankle sprain in Sunday's 20-12 win at Atlanta and is considered day-to-day, ESPN's Adam Schefter and Ian Rapoport reported Monday after tests. Gibbs was carted to the locker room in the fourth quarter after his ankle twisted on a short run; he was cleared to return but the Lions held him out of a decided game. Rapoport reported there is a chance Gibbs is held out this week against the Tennessee Titans as a precaution. Head coach Dan Campbell said Gibbs is sore with some swelling and the team will see how the week goes.",
+      "interpretation": "The least certain of the three Monday injury answers: Gibbs avoided a serious injury, but his Week 14 status is genuinely open and practice reports decide it.",
+      "app_guidance": "Watch Detroit's practice reports through the week; if Gibbs sits or is limited, re-check the Detroit-Tennessee price in the app.",
       "sources": [
         {
-          "label": "Reuters - NFL injury roundup",
-          "url": "https://www.reuters.com/sports/nfl-injury-roundup-qbs-jayden-daniels-michael-penix-jr-hurt-again--flm-2026-12-07/"
+          "label": "NBC Sports - Report: Tests show low-ankle sprain for Jahmyr Gibbs",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-tests-show-low-ankle-sprain-for-jahmyr-gibbs"
         }
       ]
     },
     {
-      "evidence_id": "ev-weather-am",
+      "evidence_id": "ev-weather-pm",
       "category": "weather",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "Dallas at Seattle, Monday 8:15 p.m. ET kickoff at Lumen Field: about 50 degrees, showers possible, wind from the south 12 to 14 mph with gusts into the mid-20s through the game window.",
-      "interpretation": "A breezy, damp night in Seattle. Weather is a fact, not a totals edge by itself.",
-      "app_guidance": "Note the conditions; let the app's total number and Check do the judging.",
+      "fact": "Dallas at Seattle, Monday 8:15 p.m. ET kickoff at Lumen Field: about 50 degrees at kickoff, south wind around 10 mph, chance of light rain about 22% at kickoff rising through the evening, with gusts into the mid-20s later in the game.",
+      "interpretation": "A typical damp December night in Seattle. Rain and wind are worth knowing about, not a reason to re-price the game by themselves.",
+      "app_guidance": "Weather is a fact to know before kickoff, not a totals edge on its own.",
       "sources": [
         {
-          "label": "weather.com - Lumen Field hourly forecast",
-          "url": "https://weather.com/us/wa/city/seattle/hourbyhour"
+          "label": "DraftKings Network - Cowboys vs. Seahawks weather forecast",
+          "url": "https://dknetwork.draftkings.com/2026/12/07/cowboys-vs-seahawks-weather-forecast-mnf/"
         }
       ]
     },
     {
-      "evidence_id": "ev-week14",
+      "evidence_id": "ev-week14-pm",
       "category": "market",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "Week 14 DraftKings lines via ESPN's public scoreboard (shadow-tracked Monday morning, before the app board flips to Week 14): Minnesota -5.5 at New England (was -6.0 on Dec 3), Cleveland -3.5 vs Atlanta (was -1.5 on Dec 3), Washington +3.5 at home vs Houston, Pittsburgh -6.5 at Jacksonville, San Francisco -4.5 vs Los Angeles Rams, Seattle -7 vs New York Giants. Totals were captured for all 15 games.",
-      "interpretation": "Early Week 14 lines are already moving on the weekend's news: Cleveland lengthened after the Penix injury, Minnesota shortened a half-point.",
-      "app_guidance": "These are movement notes, not picks. When the board flips to Week 14, the market-watch section will compare openers to then-current lines.",
+      "fact": "Week 14 DraftKings lines via ESPN's public scoreboard (evening): Cleveland -4.5 vs Atlanta (was -3.5 in the morning shadow-track, -1.5 on Dec 3); Minnesota -5.5 at New England (unchanged from the morning, was -6.0 on Dec 3); Detroit -8.5 vs Tennessee; Houston -2.5 at Washington; Chicago -16.5 at Miami; Kansas City -2.5 at Cincinnati.",
+      "interpretation": "Cleveland lengthened another point during the day as the Penix news became final. Minnesota held steady. These are early Week 14 numbers, not picks.",
+      "app_guidance": "Early Week 14 movement is context for when the board flips — check the app's number before trusting an early price.",
       "sources": [
         {
           "label": "ESPN scoreboard - Week 14 odds",
