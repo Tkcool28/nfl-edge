@@ -1,0 +1,101 @@
+{
+  "builder_version": "prospective-card-tracking-v1",
+  "episodes": [
+    {
+      "best_line": null,
+      "best_price": -250,
+      "episode_id": "episode-f5a5bbca6f35a99063898d35",
+      "first_line": null,
+      "first_price": -250,
+      "first_publication_id": "publication-e1aa0e9ec6908466d5bd0aca",
+      "first_seen_at_utc": "2026-12-09T00:09:04.640559Z",
+      "game_id": "2026_14_NO_CAR",
+      "lane": "HIT_RATE",
+      "lane_key": "hit_rate",
+      "last_line": null,
+      "last_price": -250,
+      "last_publication_id": "publication-e1aa0e9ec6908466d5bd0aca",
+      "last_seen_at_utc": "2026-12-09T00:09:04.640559Z",
+      "logical_recommendation_id": "logical-95183411f57d19937b7b21c9",
+      "market": "MONEYLINE",
+      "normalized_selection": "CAR",
+      "normalized_side": "home",
+      "observations": [
+        {
+          "american_odds": -250,
+          "book": "FANDUEL",
+          "exact_offer_identity_id": "offer-5954fc2d3cf1c7b02e0564fa",
+          "line": null,
+          "play_through": {
+            "line": null,
+            "price_american": -259
+          },
+          "publication_id": "publication-e1aa0e9ec6908466d5bd0aca",
+          "published_at_utc": "2026-12-09T00:09:04.640559Z",
+          "recommended_units": 1.25,
+          "source_product_sha256": "e1aa0e9ec6908466d5bd0acab4ed39d28943779b88ea15a26f7dc66fe12e78af",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-483eda336951d1c162e653ff"
+        }
+      ],
+      "publication_count": 1,
+      "returned_after_gap": false,
+      "selection": "CAR",
+      "terminal_reason": "WEEK_HISTORY_END",
+      "worst_line": null,
+      "worst_price": -250
+    },
+    {
+      "best_line": -4.5,
+      "best_price": 100,
+      "episode_id": "episode-affc34af46ac48ca5231c777",
+      "first_line": -4.5,
+      "first_price": 100,
+      "first_publication_id": "publication-e1aa0e9ec6908466d5bd0aca",
+      "first_seen_at_utc": "2026-12-09T00:09:04.640559Z",
+      "game_id": "2026_14_ATL_CLE",
+      "lane": "BALANCED",
+      "lane_key": "balanced",
+      "last_line": -4.5,
+      "last_price": 100,
+      "last_publication_id": "publication-e1aa0e9ec6908466d5bd0aca",
+      "last_seen_at_utc": "2026-12-09T00:09:04.640559Z",
+      "logical_recommendation_id": "logical-512f361ab10c176afa96fd7a",
+      "market": "SPREAD",
+      "normalized_selection": "CLE",
+      "normalized_side": "home",
+      "observations": [
+        {
+          "american_odds": 100,
+          "book": "FANDUEL",
+          "exact_offer_identity_id": "offer-abccaa1dd3c777f28db88669",
+          "line": -4.5,
+          "play_through": {
+            "line": -4.5,
+            "price_american": -103
+          },
+          "publication_id": "publication-e1aa0e9ec6908466d5bd0aca",
+          "published_at_utc": "2026-12-09T00:09:04.640559Z",
+          "recommended_units": 0.75,
+          "source_product_sha256": "e1aa0e9ec6908466d5bd0acab4ed39d28943779b88ea15a26f7dc66fe12e78af",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-8b6290d3773c05f39b22c45e"
+        }
+      ],
+      "publication_count": 1,
+      "returned_after_gap": false,
+      "selection": "CLE",
+      "terminal_reason": "WEEK_HISTORY_END",
+      "worst_line": -4.5,
+      "worst_price": 100
+    }
+  ],
+  "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_EPISODES_V1",
+  "season": 2026,
+  "source_publication_ids": [
+    "publication-e1aa0e9ec6908466d5bd0aca"
+  ],
+  "week": 14
+}
