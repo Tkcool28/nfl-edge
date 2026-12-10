@@ -1,0 +1,253 @@
+{
+  "builder_version": "prospective-card-tracking-v1",
+  "capture_mode": "NATIVE_PROSPECTIVE",
+  "creation_provenance": {
+    "provider_calls": 0,
+    "source": "CANONICAL_PUBLISHED_PRODUCT",
+    "user_specific_data_included": false
+  },
+  "field_availability": {
+    "backend_user_overlay": "EXCLUDED_USER_SPECIFIC_DATA",
+    "evaluator_probability": "NOT_EXPOSED_BY_CANONICAL_PRODUCT_V1"
+  },
+  "lanes": {
+    "balanced": {
+      "american_odds": 100,
+      "away_team": "ATL",
+      "book": "FANDUEL",
+      "canonical_headline": {
+        "american_odds": 100,
+        "book": "FANDUEL",
+        "ev": -0.047815820543093246,
+        "game_id": "2026_14_ATL_CLE",
+        "lane": "BALANCED",
+        "line": -3.5,
+        "market": "SPREAD",
+        "market_probability": 0.48066174826738206,
+        "matchup": {
+          "away_team": "ATL",
+          "home_team": "CLE"
+        },
+        "model_probability": 0.5054777208930415,
+        "play_through": {
+          "line": -3.5,
+          "price_american": -103
+        },
+        "recommended_units": 0.75,
+        "reliability": "MEDIUM",
+        "selection": "CLE",
+        "state": "BET",
+        "support": "SUPPORTED",
+        "trust_probability": 0.5054777208930415,
+        "value_at": null,
+        "warnings": []
+      },
+      "ev": -0.047815820543093246,
+      "exact_offer_identity_id": "offer-57f81daf03bf1947af7c5557",
+      "game_id": "2026_14_ATL_CLE",
+      "home_team": "CLE",
+      "kickoff_at_utc": "2026-12-13T18:00:00Z",
+      "lane": "BALANCED",
+      "lane_key": "balanced",
+      "line": -3.5,
+      "logical_recommendation_id": "logical-512f361ab10c176afa96fd7a",
+      "market": "SPREAD",
+      "market_probability": 0.48066174826738206,
+      "model_probability": 0.5054777208930415,
+      "normalized_selection": "CLE",
+      "normalized_side": "home",
+      "play_through": {
+        "line": -3.5,
+        "price_american": -103
+      },
+      "portfolio_duplicate_of_lane": null,
+      "portfolio_stake_suppressed_reason": null,
+      "recommended_units": 0.75,
+      "reliability": "MEDIUM",
+      "roof_state": {
+        "status": "AVAILABLE",
+        "support": "SUPPORTED"
+      },
+      "selection": "CLE",
+      "selector_version": "balanced-price-bounded-v2",
+      "state": "BET",
+      "support": "SUPPORTED",
+      "trust_probability": 0.5054777208930415,
+      "value_at": null,
+      "wager_identity_id": "wager-4afcd5c20296959d866a5264",
+      "warnings": []
+    },
+    "hit_rate": {
+      "american_odds": -245,
+      "away_team": "NO",
+      "book": "FANDUEL",
+      "canonical_headline": {
+        "american_odds": -245,
+        "book": "FANDUEL",
+        "ev": -0.02285092432080227,
+        "game_id": "2026_14_NO_CAR",
+        "lane": "HIT_RATE",
+        "line": null,
+        "market": "MONEYLINE",
+        "market_probability": 0.6900202508260205,
+        "matchup": {
+          "away_team": "NO",
+          "home_team": "CAR"
+        },
+        "model_probability": 0.7485849801466449,
+        "play_through": {
+          "line": null,
+          "price_american": -253
+        },
+        "recommended_units": 1.25,
+        "reliability": "MEDIUM",
+        "selection": "CAR",
+        "state": "BET",
+        "support": "SUPPORTED",
+        "trust_probability": 0.7193026154863327,
+        "value_at": null,
+        "warnings": []
+      },
+      "ev": -0.02285092432080227,
+      "exact_offer_identity_id": "offer-c8ed8cfc798b8e0328f21460",
+      "game_id": "2026_14_NO_CAR",
+      "home_team": "CAR",
+      "kickoff_at_utc": "2026-12-13T18:00:00Z",
+      "lane": "HIT_RATE",
+      "lane_key": "hit_rate",
+      "line": null,
+      "logical_recommendation_id": "logical-95183411f57d19937b7b21c9",
+      "market": "MONEYLINE",
+      "market_probability": 0.6900202508260205,
+      "model_probability": 0.7485849801466449,
+      "normalized_selection": "CAR",
+      "normalized_side": "home",
+      "play_through": {
+        "line": null,
+        "price_american": -253
+      },
+      "portfolio_duplicate_of_lane": null,
+      "portfolio_stake_suppressed_reason": null,
+      "recommended_units": 1.25,
+      "reliability": "MEDIUM",
+      "roof_state": {
+        "status": "AVAILABLE",
+        "support": "SUPPORTED"
+      },
+      "selection": "CAR",
+      "selector_version": "v1",
+      "state": "BET",
+      "support": "SUPPORTED",
+      "trust_probability": 0.7193026154863327,
+      "value_at": null,
+      "wager_identity_id": "wager-483eda336951d1c162e653ff",
+      "warnings": []
+    },
+    "value": {
+      "american_odds": -108,
+      "away_team": "NYG",
+      "book": "DRAFTKINGS",
+      "canonical_headline": {
+        "american_odds": -108,
+        "book": "DRAFTKINGS",
+        "ev": 0.019627771767045887,
+        "game_id": "2026_14_NYG_SEA",
+        "lane": "VALUE",
+        "line": 7.0,
+        "market": "SPREAD",
+        "market_probability": 0.4603580562659846,
+        "matchup": {
+          "away_team": "NYG",
+          "home_team": "SEA"
+        },
+        "model_probability": 0.5043533843624319,
+        "play_through": {
+          "line": 7.0,
+          "price_american": -111
+        },
+        "recommended_units": 0.75,
+        "reliability": "MEDIUM",
+        "selection": "NYG",
+        "state": "BET",
+        "support": "SUPPORTED",
+        "trust_probability": 0.5043533843624319,
+        "value_at": null,
+        "warnings": []
+      },
+      "ev": 0.019627771767045887,
+      "exact_offer_identity_id": "offer-3a2246240563334733e6475c",
+      "game_id": "2026_14_NYG_SEA",
+      "home_team": "SEA",
+      "kickoff_at_utc": "2026-12-13T21:25:00Z",
+      "lane": "VALUE",
+      "lane_key": "value",
+      "line": 7.0,
+      "logical_recommendation_id": "logical-9ad2a9283993c738c47498d5",
+      "market": "SPREAD",
+      "market_probability": 0.4603580562659846,
+      "model_probability": 0.5043533843624319,
+      "normalized_selection": "NYG",
+      "normalized_side": "away",
+      "play_through": {
+        "line": 7.0,
+        "price_american": -111
+      },
+      "portfolio_duplicate_of_lane": null,
+      "portfolio_stake_suppressed_reason": null,
+      "recommended_units": 0.75,
+      "reliability": "MEDIUM",
+      "roof_state": {
+        "status": "AVAILABLE",
+        "support": "SUPPORTED"
+      },
+      "selection": "NYG",
+      "selector_version": "v1",
+      "state": "BET",
+      "support": "SUPPORTED",
+      "trust_probability": 0.5043533843624319,
+      "value_at": null,
+      "wager_identity_id": "wager-2d707d14720dc9f82ddfa115",
+      "warnings": []
+    }
+  },
+  "product_freshness": {
+    "age_seconds": 0.0,
+    "observed_at_utc": "2026-12-10T00:09:12Z",
+    "state": "FRESH",
+    "threshold_seconds": 43200.0
+  },
+  "product_generated_at_utc": "2026-12-10T00:09:12Z",
+  "product_stale": false,
+  "product_warnings": [],
+  "publication_id": "publication-33483dbce322565b310863ae",
+  "published_at_utc": "2026-12-10T00:09:12.820924Z",
+  "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_PUBLICATION_V1",
+  "season": 2026,
+  "source_commit_sha": null,
+  "source_product_sha256": "33483dbce322565b310863aea8b47979eca546734745fa773fc7b1102b18c942",
+  "source_product_version": "live-2026-week14-product-v1",
+  "source_provenance": {
+    "evaluator_versions": {
+      "moneyline": "ml_v4",
+      "spread": "spread_v3",
+      "total": "total_v3"
+    },
+    "football_data_version": "live-2026-state:2acc9546ea6fe3a7f3d2810c",
+    "market_snapshot_version": "live-market:d0d88c52eb3c01d6734abc54",
+    "model_versions": {
+      "expected_margin": "expected-margin-v1-stable",
+      "qb_elo": "qb-elo-v1.0.0",
+      "ridge_totals_r4": "ridge-totals-r4-binary-surface-v1-alpha100",
+      "xgboost_v2": "post-v5-v2-conservative-adaptive-tail"
+    },
+    "prediction_as_of_utc": "2026-12-10T00:05:05.200422Z",
+    "qb_snapshot_version": "sleeper-scheduled-20261210T000001Z-34138b45",
+    "selector_versions": {
+      "balanced": "balanced-price-bounded-v2",
+      "hit_rate": "v1",
+      "value": "v1"
+    }
+  },
+  "source_week_last_kickoff_at_utc": "2026-12-15T01:15:00Z",
+  "week": 14
+}
