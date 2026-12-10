@@ -1,30 +1,30 @@
 {
   "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
-  "submitted_at_utc": "2026-12-10T01:13:51Z",
-  "research_generated_at_utc": "2026-12-10T01:13:51Z",
+  "submitted_at_utc": "2026-12-10T13:19:30Z",
+  "research_generated_at_utc": "2026-12-10T13:19:30Z",
   "article": {
     "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-    "published_at_utc": "2026-12-10T01:13:51Z",
-    "edition": "Evening Brief",
-    "title": "NFL EDGE Wednesday Evening Brief",
-    "dek": "Value is back with a play, Balanced flips back to Cleveland, and Wednesday's practice reports settle two of the week's big injury questions.",
-    "research_generated_at_utc": "2026-12-10T01:13:51Z",
+    "published_at_utc": "2026-12-10T13:19:30Z",
+    "edition": "Morning Brief",
+    "title": "NFL EDGE Thursday Morning Brief",
+    "dek": "Balanced flips to Kansas City, the Value play is gone after Seattle moved, and Thursday night kicks off with a backup quarterback going for his third straight win.",
+    "research_generated_at_utc": "2026-12-10T13:19:30Z",
     "sections": [
       {
         "id": "what-matters",
-        "title": "What Matters Tonight",
+        "title": "What Matters Today",
         "icon": "📰",
         "items": [
           {
-            "headline": "Value has a play again — and Balanced flips back to Cleveland",
+            "headline": "Balanced flips to Kansas City — and the Value play is gone",
             "paragraphs": [
-              "The evening board has three live cards. The Value lane has its first play of the week: the Giants +7 at -108 on DraftKings against Seattle. The app's model gives the Giants about a 50% chance to cover, against about 46% implied by the price. The play-through is +7 at -111.",
-              "The Balanced card flips back to Cleveland: -3.5 at +100 on FanDuel against Atlanta. The model gives Cleveland about a 51% chance to cover, against about 48% implied. The play-through is -3.5 at -103. Las Vegas -3 is off the card.",
-              "Hit Rate is unchanged: Carolina moneyline -245 on FanDuel against New Orleans. The model gives Carolina about a 75% chance to win, against about 69% implied by the market price. The play-through is -253."
+              "The morning board has two live cards. Balanced is now Kansas City +2.5 at +100 on DraftKings against Cincinnati. The app's model gives the Chiefs about a 51% chance to cover, against about 48% implied by the price. The play-through is +2.5 at -103.",
+              "Hit Rate is unchanged: Carolina moneyline -245 on DraftKings against New Orleans. The model gives Carolina about a 75% chance to win, against about 69% implied by the price. The play-through is -253.",
+              "The Value lane is quiet this morning. The Giants were a Value play at +7 last night; the line has moved to +7.5 and the play is gone. That is the app doing its job: when the number moves past the price the model needs, the play disappears instead of chasing a worse number."
             ],
-            "takeaway": "Three live cards tonight: Carolina moneyline -245, Cleveland -3.5 at +100, and the Giants +7 at -108 — the first Value play of the week.",
+            "takeaway": "Two live cards this morning: Carolina moneyline -245 and Kansas City +2.5 at +100. The Value lane has no play.",
             "evidence_ids": [
-              "ev-board-pm"
+              "ev-board-am"
             ],
             "sources": [
               {
@@ -34,41 +34,56 @@
             ]
           },
           {
-            "headline": "Wednesday practice: Gibbs sits, Daniels and Higgins get limited work",
+            "headline": "Thursday night: DeVito goes for three in a row, Maye still out",
             "paragraphs": [
-              "Detroit's Jahmyr Gibbs sat out Wednesday's walkthrough with his low ankle sprain. Coach Dan Campbell said the ankle is still swollen and Gibbs felt better Tuesday, but he would not guess at the rest of the week. Gibbs is day-to-day for Sunday against Tennessee. If he can't go, Sione Vaki would lead the backfield, and the Lions could activate Isiah Pacheco from injured reserve.",
-              "Washington's Jayden Daniels was back on the practice field Wednesday, limited, with the ankle plus left hand and left elbow on the report. Coach Dan Quinn said the goal is full practices Thursday and Friday, and Daniels is on track to start Sunday against Houston. The app still lists Daniels as Washington's expected starter.",
-              "Cincinnati's Tee Higgins was limited Wednesday after missing two games with a hamstring injury. Coach Zac Taylor said Higgins has a shot to play Sunday against Kansas City.",
-              "Detroit also lost tackle Penei Sewell to injured reserve. Campbell said there is a chance Sewell returns in about six weeks."
+              "Tommy DeVito makes his third straight start for New England tonight against Minnesota, 8:15 p.m. ET kickoff. He is 2-0 as the starter, including a 26-24 win over Buffalo last week. Drake Maye is still out with a fractured fibula, and head coach Mike Vrabel said Wednesday that Maye is still “quite a ways away” from playing.",
+              "Minnesota is without linebacker Andrew Van Ginkel, its sack leader, for the rest of the season with a shoulder injury. Kirk Cousins starts for the Vikings, who are 9-3 after a 39-17 win over Carolina."
             ],
-            "takeaway": "Gibbs is the one to watch: he sat out Wednesday and is day-to-day. Daniels and Higgins both got limited work and are trending toward playing.",
+            "takeaway": "DeVito starts again tonight; Maye stays out. Minnesota is down its sack leader.",
             "evidence_ids": [
-              "ev-injury-pm"
+              "ev-injury-am"
             ],
             "sources": [
               {
-                "label": "Detroit Free Press - Lions hold Jahmyr Gibbs out of practice",
-                "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/09/detroit-lions-jahmyr-gibbs-injury-titans/93161386007/"
+                "label": "USA TODAY - Drake Maye injury update",
+                "url": "https://www.usatoday.com/story/sports/nfl/patriots/2026/12/10/drake-maye-injury-update-when-will-patriots-qb-return/93154177007/"
               },
               {
-                "label": "NBC Sports - Daniels limited on Wednesday",
-                "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-09/daniels-ankle-limited-on-wednesday"
-              },
-              {
-                "label": "Fantasy Guru - Higgins has a shot to play Sunday, limited Wednesday",
-                "url": "https://www.fantasyguru.com/commanders-jayden-daniels-believed-to-have-an-ankle-sprain-more-tests-monday"
+                "label": "Rotowire - Maye return not imminent",
+                "url": "https://www.rotowire.com/football/headlines/drake-maye-injury-return-to-game-action-not-imminent-652259"
               }
             ]
           },
           {
-            "headline": "Thursday night in Foxborough: cold, dry, light wind",
+            "headline": "Gibbs watch: Thursday's practice is the next answer",
             "paragraphs": [
-              "Thursday night's game kicks off at 8:15 p.m. ET at Gillette Stadium: Minnesota at New England. The National Weather Service forecast for Thursday night in Foxborough: mostly cloudy, around 31 degrees, north wind around 3 mph, chance of precipitation 3 percent.",
-              "That is colder and drier than this morning's forecast, which had the rain chance at 9 percent. Cold and dry is just weather. It is not a totals edge on its own."
+              "Jahmyr Gibbs sat out Wednesday's walkthrough with his low ankle sprain and is day-to-day for Sunday against Tennessee. Head coach Dan Campbell said he would know more Thursday. There is no new word this morning — Thursday's practice report is the one to watch.",
+              "If Gibbs cannot play, Sione Vaki would lead the Detroit backfield and the Lions could activate Isiah Pacheco from injured reserve. Detroit tackle Penei Sewell is headed to injured reserve.",
+              "Elsewhere: Jayden Daniels was limited Wednesday and is expected to practice fully Thursday and Friday, on track to start Sunday against Houston. Tee Higgins was limited Wednesday after missing two games with a hamstring injury and has a shot to play Sunday against Kansas City. Joe Burrow was limited Wednesday with ankle and rib injuries. Cleveland's Quinshon Judkins sat out Wednesday with a concussion, and the Rams' Kyren Williams sat out with a toe injury."
             ],
-            "takeaway": "Thursday night looks cold and dry at kickoff, with the rain chance down to 3 percent.",
+            "takeaway": "No new Gibbs news overnight. Thursday's practice report is the next real update; Daniels and Higgins are trending toward playing.",
             "evidence_ids": [
-              "ev-weather-pm"
+              "ev-injury-am"
+            ],
+            "sources": [
+              {
+                "label": "DraftKings Network - NFL Injury Report Week 14",
+                "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+              },
+              {
+                "label": "The Waiver Desk - Morning Brief Dec 10",
+                "url": "https://thewaiverdesk.com/brief/2026-12-10"
+              }
+            ]
+          },
+          {
+            "headline": "Thursday night in Foxborough: cold and dry",
+            "paragraphs": [
+              "The National Weather Service forecast for tonight in Foxborough: mostly cloudy, around 33 degrees at kickoff, a light northeast wind, and a 3 percent chance of precipitation. Cold and dry, same as last night's forecast."
+            ],
+            "takeaway": "Cold and dry tonight in Foxborough, with the rain chance at 3 percent.",
+            "evidence_ids": [
+              "ev-weather-am"
             ],
             "sources": [
               {
@@ -85,15 +100,15 @@
         "icon": "💡",
         "items": [
           {
-            "headline": "How to read tonight's three cards",
+            "headline": "How to read this morning's two cards",
             "paragraphs": [
-              "Hit Rate is the pick most likely to win. Carolina moneyline -245 means the app thinks Carolina wins about three times out of four. It forgoes value for win probability. That is the point of the card, not a flaw in it.",
-              "Balanced is the middle ground: Cleveland -3.5 at +100, a strong pick without paying too much. Value is always the model's plus-expected-value play: the Giants +7 at -108, where the model's number clears the price.",
-              "Three cards does not mean three bets. Check each one at your book's price before you bet. If your book's price is past the play-through, the card is no longer a bet at that price."
+              "Hit Rate is the pick most likely to win. Carolina at -245 means the model gives the Panthers about a 75% chance to beat New Orleans. That is the highest win probability on the board, not the best value — Hit Rate gives up value for win probability, and that is the point of the lane.",
+              "Balanced is the middle ground: a strong pick without paying too much. Kansas City +2.5 at +100 means the Chiefs can lose by 2 and still cover, and every $1 you risk wins $1 at that price. The model gives Kansas City about a 51% chance to cover.",
+              "Both cards are bets at the prices shown. If your book's price is different, tap Check, type in your book's line and price, and the app runs it back through the model and tells you whether it is still a bet at your price."
             ],
-            "takeaway": "Hit Rate picks the winner, Balanced picks the middle ground, and Value is the model's plus-expected-value play. Check your own book's price against the play-through before you bet.",
+            "takeaway": "Hit Rate picks the winner, Balanced picks the middle ground. Check your own book's price against the play-through before you bet.",
             "evidence_ids": [
-              "ev-board-pm"
+              "ev-board-am"
             ],
             "sources": [
               {
@@ -103,15 +118,15 @@
             ]
           },
           {
-            "headline": "The model still sees Thursday night closer than the market does",
+            "headline": "Thursday night: the model still sees it closer than the market",
             "paragraphs": [
-              "The app's model expects New England to lose by about 2.7 at home on Thursday night. The market has Minnesota -4.5. The betting splits lean Minnesota too: 77% of the handle and 61% of the bets on the Vikings.",
-              "The app has no card on the game. A gap between the model and the market is a question, not a bet. If you like the Patriots at +4.5, run it through Check at your book's price and let the app give you a verdict."
+              "Minnesota is -4.5 at New England, and the model has the game closer than that. The app has no card on the game. A gap like that is a question for Check, not a bet on its own.",
+              "The public is heavily on Minnesota tonight: 75% of the handle and 62% of the bets on the Vikings, and 79% of the handle on the Over. Tickets and handle agree, so there is no split to read into — just a popular favorite on the road."
             ],
-            "takeaway": "The model likes New England closer than the market does, and the app has no card on the game. A gap is a question for Check, not a bet.",
+            "takeaway": "No card on Thursday night. The model sees it closer than the market, and the public is all over Minnesota — that is context, not a pick.",
             "evidence_ids": [
-              "ev-board-pm",
-              "ev-vsin-pm"
+              "ev-board-am",
+              "ev-vsin-am"
             ],
             "sources": [
               {
@@ -133,13 +148,13 @@
         "mode": "learning",
         "items": [
           {
-            "headline": "Handle vs. bets: two different crowds",
+            "headline": "The play-through: the worst price a pick is still a bet at",
             "paragraphs": [
-              "\"Handle\" is the total dollars bet. \"Bets\" is the number of tickets. They measure two different crowds: dollars and people.",
-              "A clearly labeled hypothetical: say 100 tickets come in on a favorite, but they are mostly $10 bets, while 20 tickets on the underdog include a few $1,000 bets. The favorite would have most of the bets, but the underdog would have most of the handle.",
-              "When the two point in different directions, it is worth a closer look. It does not prove the sharper money is on one side, and it does not tell you to bet the other way. It is one more thing to weigh before you check your price."
+              "A “play-through” is the worst price a pick is still a bet at. The app works out the price where the pick stops making sense, and prints it next to the card.",
+              "A clearly labeled hypothetical: say the app likes a team at +3, and the play-through is +3 at -110. If your book offers +3 at -105, that is better than the play-through, so it is still a bet. If your book offers +3 at -130, that is worse than the play-through, so it is not a bet at that price — even though it is the same team and the same line.",
+              "The play-through is why two people can look at the same pick and get different answers. Same team, same line, different price — one is a bet and the other is not. That is what Check is for: type in your price and the app tells you which side of the line you are on."
             ],
-            "takeaway": "Handle is dollars, bets is tickets. When they disagree, look closer — but a split is a question, not a command to bet the other side.",
+            "takeaway": "The play-through is the worst price a pick is still a bet at. Better than that price, it is a bet. Worse, it is not — same team, same line, different answer.",
             "editorial_only": true,
             "evidence_ids": [],
             "sources": []
@@ -152,18 +167,17 @@
         "icon": "👀",
         "items": [
           {
-            "headline": "Detroit steamed two points while Gibbs sat out; three totals came down",
+            "headline": "Seattle moves to -7.5 and takes the Value play with it; three more lines shift",
             "paragraphs": [
-              "Detroit moved from -7.5 to -9.5 against Tennessee today, even as Gibbs sat out Wednesday's walkthrough. The app's model expects Detroit by about 6.3, well short of the market number. The line moved toward Detroit while its star back stayed sidelined — that is worth noticing, not chasing.",
-              "Chicago came back a point, from -16.5 to -15.5 at Miami. Kansas City stopped bouncing: it is -2.5 at Cincinnati on both DraftKings and FanDuel now, after sitting at -3 on DraftKings this morning.",
-              "Three totals moved down: Cleveland-Atlanta from 36.5 to 35.5, Miami-Chicago from 42.5 to 40.5, and Jacksonville-Pittsburgh from 39.5 to 38.5. Every other spread and total held.",
-              "The app's board already carries the new numbers. If your book is not DraftKings or FanDuel, tap Check, type in your book's line and price, and the app runs it back through the model and evaluator for a bet or no-bet verdict on your price."
+              "Seattle moved from -7 to -7.5 against the Giants overnight. That half point is what took the Value play off the board: the Giants were a play at +7, and at +7.5 the price no longer works. The board already carries the new number.",
+              "Cleveland moved from -3.5 to -3 on DraftKings against Atlanta, and Las Vegas moved from -3 to -2.5 against the Chargers. The Philadelphia-Indianapolis total ticked up from 41.5 to 42.5.",
+              "Everything else held: Minnesota -4.5 at New England, Detroit -9.5 against Tennessee, Chicago -15.5 at Miami, Denver -3 at the Jets, Houston -3 at Washington, Carolina -5.5 against New Orleans, Baltimore -2.5 against Tampa Bay, San Francisco -5.5 against the Rams, Kansas City -2.5 at Cincinnati, Buffalo -2.5 at Green Bay, and Jacksonville -6.5 against Pittsburgh.",
+              "If your book still shows the Giants at +7, do not wait for it to move — tap Check with your book's price now. A good number today beats a hoped-for number later, and waiting lets it drift the wrong way too."
             ],
-            "takeaway": "Detroit -7.5 to -9.5 is the day's big move, even with Gibbs sidelined. Three totals came down. The board already carries the new numbers.",
+            "takeaway": "Four overnight moves: Seattle -7 to -7.5, Cleveland -3.5 to -3, Las Vegas -3 to -2.5, and the Philadelphia-Indianapolis total up to 42.5. The board has the new numbers.",
             "evidence_ids": [
-              "ev-lines-pm",
-              "ev-board-pm",
-              "ev-injury-pm"
+              "ev-lines-am",
+              "ev-board-am"
             ],
             "sources": [
               {
@@ -173,10 +187,6 @@
               {
                 "label": "NFL EDGE board",
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              },
-              {
-                "label": "Detroit Free Press - Lions hold Jahmyr Gibbs out of practice",
-                "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/09/detroit-lions-jahmyr-gibbs-injury-titans/93161386007/"
               }
             ]
           }
@@ -188,14 +198,14 @@
         "icon": "✅",
         "items": [
           {
-            "headline": "Check the Value card's play-through before you bet it",
+            "headline": "Thursday game? Thursday check.",
             "paragraphs": [
-              "The Giants +7 at -108 is the first Value play of the week, and the play-through is +7 at -111. That is a thin margin. If your book has the Giants at +7 but worse than -111, or at +6.5, the card is no longer a bet at that price.",
-              "Same rule for the other two cards: Carolina moneyline past -253, or Cleveland -3.5 worse than -103, and the app says no at that price. Check first, then bet. A good number now beats a hoped-for number later."
+              "If your book's Thursday night line is not Minnesota -4.5, do not guess whether it is still a good number. Tap Check, type in your book's line and price, and the app runs it back through the model and the evaluator and gives you a bet or no-bet verdict on your price.",
+              "Same for the two live cards: Balanced is a bet at Kansas City +2.5 at -103 or better, and Hit Rate is a bet at Carolina moneyline -253 or better. If your book is worse than the play-through, the app will tell you to pass — and passing is the right call."
             ],
-            "takeaway": "Value's margin is thin: Giants +7 is a bet at -108, not past -111. Check your price against the play-through before you bet any of tonight's three cards.",
+            "takeaway": "Check your own book's price against the play-through before you bet anything today. Thursday game? Thursday check.",
             "evidence_ids": [
-              "ev-board-pm"
+              "ev-board-am"
             ],
             "sources": [
               {
@@ -210,10 +220,10 @@
   },
   "evidence": [
     {
-      "evidence_id": "ev-board-pm",
+      "evidence_id": "ev-board-am",
       "category": "board",
       "verification": "INTERNAL_CANONICAL",
-      "fact": "NFL EDGE board served at 2026-12-10T00:09:12Z, Week 14, FRESH, slate UPCOMING. Hit Rate card: Carolina moneyline -245 on FanDuel (-253 on DraftKings) against New Orleans, model probability 74.9%, market implied about 69.0%, play-through -253, reliability MEDIUM, 1.25 units, state BET. Balanced card CHANGED again since the morning: now Cleveland -3.5 at +100 on FanDuel (-104 on DraftKings) against Atlanta, model probability 50.5%, market implied about 48.1%, play-through -3.5 at -103, reliability MEDIUM, 0.75 units, state BET. Las Vegas -3 is off the Balanced card. Value lane HAS A PLAY for the first time this week: NY Giants +7 at -108 on DraftKings against Seattle, model probability 50.4%, market implied about 46.0%, play-through +7 at -111, reliability MEDIUM, 0.75 units, state BET, EV about +0.0196. Model expected margins: Cleveland by about 6.2 at home, Las Vegas by about 5.7 at home, New England by about 2.7 at home against Minnesota, Detroit by about 6.3 at home against Tennessee, Seattle by about 6.9 at home against the Giants. Quarterbacks on the board: Jayden Daniels is Washington's expected starter; Tommy DeVito for New England; Kirk Cousins for Minnesota; Cam Ward for Tennessee.",
+      "fact": "NFL EDGE board served at 2026-12-10T12:09:24Z, Week 14, FRESH, slate UPCOMING. Hit Rate card: Carolina moneyline -245 on DraftKings against New Orleans, model probability 74.9%, market implied about 69.1%, play-through -253, reliability MEDIUM, 1.25 units, state BET. Balanced card CHANGED since the evening edition: now Kansas City +2.5 at +100 on DraftKings against Cincinnati, model probability 50.5%, market implied about 47.8%, play-through +2.5 at -103, reliability MEDIUM, 0.75 units, state BET. Cleveland -3.5 at +100 on FanDuel is off the Balanced card. Value lane: NO PLAY this morning (was NY Giants +7 at -108 on DraftKings last night). No card on Minnesota at New England; the model expected margin has the game closer than the market's Minnesota -4.5.",
       "sources": [
         {
           "label": "NFL EDGE board",
@@ -222,30 +232,38 @@
       ]
     },
     {
-      "evidence_id": "ev-injury-pm",
+      "evidence_id": "ev-injury-am",
       "category": "injury",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "Detroit running back Jahmyr Gibbs sat out Wednesday's walkthrough with his low ankle sprain; the ankle is still swollen, head coach Dan Campbell said Gibbs felt better Tuesday but would not guess at the rest of the week, and Gibbs is day-to-day for Sunday against Tennessee. If Gibbs cannot play, Sione Vaki would lead the Detroit backfield and the Lions could activate Isiah Pacheco from injured reserve. Detroit tackle Penei Sewell is headed to injured reserve, with Campbell saying there is a chance he returns in about six weeks. Washington quarterback Jayden Daniels was back on the practice field Wednesday as a limited participant (ankle, left hand, left elbow); head coach Dan Quinn said the goal is full practices Thursday and Friday and Daniels is on track to start Sunday against Houston. Cincinnati receiver Tee Higgins was limited Wednesday after missing two games with a hamstring injury; head coach Zac Taylor said Higgins has a shot to play Sunday against Kansas City.",
+      "fact": "Thursday night, Minnesota at New England: Drake Maye is out with a fractured fibula and head coach Mike Vrabel said Wednesday that Maye remains 'quite a ways away' from playing; Tommy DeVito, who practiced fully and has no designation, makes his third straight start and is 2-0 as the starter, including a 26-24 win over Buffalo. Minnesota linebacker Andrew Van Ginkel, the team's sack leader, is out for the season with a shoulder injury. Detroit running back Jahmyr Gibbs sat out Wednesday's walkthrough with his low ankle sprain and is day-to-day for Sunday against Tennessee; head coach Dan Campbell said he would know more Thursday, and there is no new word this morning. If Gibbs cannot play, Sione Vaki would lead the Detroit backfield and the Lions could activate Isiah Pacheco from injured reserve. Detroit tackle Penei Sewell is headed to injured reserve. Washington quarterback Jayden Daniels was limited Wednesday and is expected to practice fully Thursday and Friday, on track to start Sunday against Houston. Cincinnati receiver Tee Higgins was limited Wednesday after missing two games with a hamstring injury and has a shot to play Sunday against Kansas City. Cincinnati quarterback Joe Burrow was limited Wednesday with ankle and rib injuries. Cleveland running back Quinshon Judkins sat out Wednesday with a concussion, and Rams running back Kyren Williams sat out Wednesday with a toe injury.",
       "sources": [
         {
-          "label": "Detroit Free Press - Lions hold Jahmyr Gibbs out of practice",
-          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/09/detroit-lions-jahmyr-gibbs-injury-titans/93161386007/"
+          "label": "DraftKings Network - NFL Injury Report Week 14",
+          "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
         },
         {
-          "label": "NBC Sports - Daniels limited on Wednesday",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-09/daniels-ankle-limited-on-wednesday"
+          "label": "USA TODAY - Drake Maye injury update",
+          "url": "https://www.usatoday.com/story/sports/nfl/patriots/2026/12/10/drake-maye-injury-update-when-will-patriots-qb-return/93154177007/"
         },
         {
-          "label": "Fantasy Guru - Higgins has a shot to play Sunday, limited Wednesday",
-          "url": "https://www.fantasyguru.com/commanders-jayden-daniels-believed-to-have-an-ankle-sprain-more-tests-monday"
+          "label": "Rotowire - Maye return not imminent",
+          "url": "https://www.rotowire.com/football/headlines/drake-maye-injury-return-to-game-action-not-imminent-652259"
+        },
+        {
+          "label": "The Waiver Desk - Morning Brief Dec 10",
+          "url": "https://thewaiverdesk.com/brief/2026-12-10"
+        },
+        {
+          "label": "USA TODAY - Week 14 fantasy injury report",
+          "url": "https://www.usatoday.com/story/sports/fantasy/football/2026/12/09/fantasy-football-week-14-injury-report-jahmyr-gibbs-jayden-daniels/93158206007/"
         }
       ]
     },
     {
-      "evidence_id": "ev-weather-pm",
+      "evidence_id": "ev-weather-am",
       "category": "weather",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "The next game is Thursday night, Minnesota at New England, 8:15 p.m. ET kickoff at Gillette Stadium in Foxborough. The National Weather Service forecast for Thursday night there: mostly cloudy, around 31 degrees, north wind around 3 mph, chance of precipitation 3 percent. That is colder and drier than the morning forecast, which had the rain chance at 9 percent.",
+      "fact": "Thursday night, Minnesota at New England, 8:15 p.m. ET kickoff at Gillette Stadium in Foxborough. The National Weather Service forecast for Thursday night there: mostly cloudy, around 33 degrees, northeast wind 2 to 6 mph, chance of precipitation 3 percent. Cold and dry, essentially unchanged from the evening forecast.",
       "sources": [
         {
           "label": "National Weather Service - Foxborough forecast",
@@ -254,26 +272,22 @@
       ]
     },
     {
-      "evidence_id": "ev-lines-pm",
+      "evidence_id": "ev-lines-am",
       "category": "market",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "DraftKings Week 14 lines this evening via ESPN's public scoreboard, against this morning: Detroit moved from -7.5 to -9.5 against Tennessee (total 54.5, unchanged); Chicago moved from -16.5 to -15.5 at Miami (total 40.5, down from 42.5); Kansas City is -2.5 at Cincinnati on both DraftKings and FanDuel in the app board, after sitting at -3 on DraftKings this morning. Three totals moved down: Cleveland-Atlanta from 36.5 to 35.5, Miami-Chicago from 42.5 to 40.5, Jacksonville-Pittsburgh from 39.5 to 38.5. All other Week 14 spreads and totals held: Minnesota -4.5 at New England (39.5), Cleveland -3.5 against Atlanta, Houston -3 at Washington (44.5), Philadelphia -2.5 against Indianapolis (41.5), Carolina -5.5 against New Orleans (45.5), Baltimore -2.5 against Tampa Bay (43.5), Las Vegas -3 against the Chargers (43.5), San Francisco -5.5 against the Rams (46.5), Seattle -7 against the Giants (40.5), Buffalo -2.5 at Green Bay (49.5).",
+      "fact": "DraftKings Week 14 lines this morning via ESPN's public scoreboard, against last night's evening edition: Seattle moved from -7 to -7.5 against the Giants (total 40.5, unchanged); Cleveland moved from -3.5 to -3 on DraftKings against Atlanta (FanDuel still -3.5; total 35.5, unchanged); Las Vegas moved from -3 to -2.5 against the Chargers (total 43.5, unchanged); the Philadelphia-Indianapolis total ticked up from 41.5 to 42.5 (Philadelphia -2.5, unchanged). All other Week 14 spreads and totals held: Minnesota -4.5 at New England (39.5), Detroit -9.5 against Tennessee (54.5), Chicago -15.5 at Miami (40.5), Denver -3 at the Jets (42.5), Houston -3 at Washington (44.5), Carolina -5.5 against New Orleans (45.5), Baltimore -2.5 against Tampa Bay (43.5), San Francisco -5.5 against the Rams (46.5), Kansas City -2.5 at Cincinnati, Buffalo -2.5 at Green Bay (49.5), Jacksonville -6.5 against Pittsburgh (38.5).",
       "sources": [
         {
           "label": "ESPN scoreboard - Week 14 odds",
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?week=14&seasontype=2"
-        },
-        {
-          "label": "NFL EDGE board",
-          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
         }
       ]
     },
     {
-      "evidence_id": "ev-vsin-pm",
+      "evidence_id": "ev-vsin-am",
       "category": "market",
       "verification": "EXTERNAL_VERIFIED",
-      "fact": "VSiN's free NFL betting-splits row for Thursday's Minnesota at New England game, DraftKings, read in the live browser at 2026-12-10T00:58Z: spread Minnesota -4.5 with 77% of handle and 61% of bets on Minnesota (this morning: 84% of handle, 62% of bets); total 39.5 with 86% of handle and 74% of bets on the first-listed side (this morning: 87% of handle, 78% of bets on the Over); moneyline Minnesota -230 with 72% of handle and 75% of bets on Minnesota. Tickets and handle agree on Minnesota in all three markets. The full board is VSiN Pro only.",
+      "fact": "VSiN's free NFL betting-splits row for Thursday's Minnesota at New England game, DraftKings, read in the live browser at 2026-12-10T13:16Z: spread Minnesota -4.5 with 75% of handle and 62% of bets on Minnesota; total 39.5 with 79% of handle and 73% of bets on the Over; moneyline Minnesota -240 with 70% of handle and 75% of bets on Minnesota. Tickets and handle agree on Minnesota in all three markets. The full board is VSiN Pro only.",
       "sources": [
         {
           "label": "VSiN - NFL betting splits (DraftKings)",
