@@ -14,8 +14,8 @@
       "lane_key": "hit_rate",
       "last_line": null,
       "last_price": -245,
-      "last_publication_id": "publication-33483dbce322565b310863ae",
-      "last_seen_at_utc": "2026-12-10T00:09:12.820924Z",
+      "last_publication_id": "publication-6bb9ee9245d2846a9ff0e360",
+      "last_seen_at_utc": "2026-12-10T12:09:24.957966Z",
       "logical_recommendation_id": "logical-95183411f57d19937b7b21c9",
       "market": "MONEYLINE",
       "normalized_selection": "CAR",
@@ -71,9 +71,26 @@
           "state": "BET",
           "value_at": null,
           "wager_identity_id": "wager-483eda336951d1c162e653ff"
+        },
+        {
+          "american_odds": -245,
+          "book": "DRAFTKINGS",
+          "exact_offer_identity_id": "offer-95cba47184e00e0e927cd037",
+          "line": null,
+          "play_through": {
+            "line": null,
+            "price_american": -253
+          },
+          "publication_id": "publication-6bb9ee9245d2846a9ff0e360",
+          "published_at_utc": "2026-12-10T12:09:24.957966Z",
+          "recommended_units": 1.25,
+          "source_product_sha256": "6bb9ee9245d2846a9ff0e3605c1039628372e04641d32d87e17f03039a6ef649",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-483eda336951d1c162e653ff"
         }
       ],
-      "publication_count": 3,
+      "publication_count": 4,
       "returned_after_gap": false,
       "selection": "CAR",
       "terminal_reason": "WEEK_HISTORY_END",
@@ -211,7 +228,7 @@
       "publication_count": 1,
       "returned_after_gap": true,
       "selection": "CLE",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "REPLACED",
       "worst_line": -3.5,
       "worst_price": 100
     },
@@ -256,9 +273,54 @@
       "publication_count": 1,
       "returned_after_gap": false,
       "selection": "NYG",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "DISAPPEARED",
       "worst_line": 7.0,
       "worst_price": -108
+    },
+    {
+      "best_line": 2.5,
+      "best_price": 100,
+      "episode_id": "episode-3144f2d3e4523ce6800e1bda",
+      "first_line": 2.5,
+      "first_price": 100,
+      "first_publication_id": "publication-6bb9ee9245d2846a9ff0e360",
+      "first_seen_at_utc": "2026-12-10T12:09:24.957966Z",
+      "game_id": "2026_14_KC_CIN",
+      "lane": "BALANCED",
+      "lane_key": "balanced",
+      "last_line": 2.5,
+      "last_price": 100,
+      "last_publication_id": "publication-6bb9ee9245d2846a9ff0e360",
+      "last_seen_at_utc": "2026-12-10T12:09:24.957966Z",
+      "logical_recommendation_id": "logical-3dd1413aea7d657a7835411a",
+      "market": "SPREAD",
+      "normalized_selection": "CIN",
+      "normalized_side": "home",
+      "observations": [
+        {
+          "american_odds": 100,
+          "book": "DRAFTKINGS",
+          "exact_offer_identity_id": "offer-dba69c3aba1956ca19927a03",
+          "line": 2.5,
+          "play_through": {
+            "line": 2.5,
+            "price_american": -103
+          },
+          "publication_id": "publication-6bb9ee9245d2846a9ff0e360",
+          "published_at_utc": "2026-12-10T12:09:24.957966Z",
+          "recommended_units": 0.75,
+          "source_product_sha256": "6bb9ee9245d2846a9ff0e3605c1039628372e04641d32d87e17f03039a6ef649",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-6b2507f3766b5b4b27fb735b"
+        }
+      ],
+      "publication_count": 1,
+      "returned_after_gap": false,
+      "selection": "CIN",
+      "terminal_reason": "WEEK_HISTORY_END",
+      "worst_line": 2.5,
+      "worst_price": 100
     }
   ],
   "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_EPISODES_V1",
@@ -266,7 +328,8 @@
   "source_publication_ids": [
     "publication-e1aa0e9ec6908466d5bd0aca",
     "publication-902a5fbe0addbb7501d99e8e",
-    "publication-33483dbce322565b310863ae"
+    "publication-33483dbce322565b310863ae",
+    "publication-6bb9ee9245d2846a9ff0e360"
   ],
   "week": 14
 }
