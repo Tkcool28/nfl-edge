@@ -1,30 +1,30 @@
 {
  "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
- "submitted_at_utc": "2026-12-14T01:10:10Z",
- "research_generated_at_utc": "2026-12-14T01:10:10Z",
+ "submitted_at_utc": "2026-12-14T13:15:59Z",
+ "research_generated_at_utc": "2026-12-14T13:15:59Z",
  "article": {
   "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-  "edition": "Evening Brief",
-  "title": "NFL EDGE Sunday Evening Brief",
-  "dek": "Both morning cards cashed, Jacksonville is the lone Hit Rate card for Monday night, and thunderstorms are in the Jacksonville forecast.",
-  "published_at_utc": "2026-12-14T01:10:10Z",
-  "research_generated_at_utc": "2026-12-14T01:10:10Z",
+  "edition": "Morning Brief",
+  "title": "NFL EDGE Monday Morning Brief",
+  "dek": "Buffalo stunned Green Bay on Sunday night, Jacksonville is the lone card for Monday night, and heavy rain is forecast in Jacksonville.",
+  "published_at_utc": "2026-12-14T13:15:59Z",
+  "research_generated_at_utc": "2026-12-14T13:15:59Z",
   "sections": [
    {
     "id": "what-matters",
     "title": "What Matters Today",
-    "icon": "📰",
+    "icon": "\ud83d\udcf0",
     "items": [
      {
-      "headline": "Morning cards cash; Jacksonville alone on the evening board",
+      "headline": "Buffalo steals Sunday night; Jacksonville is the last card of the week",
       "paragraphs": [
-       "Sunday's cards both got home. Tennessee +9.5 covered in a 31-24 loss at Detroit — the Lions won by seven, inside the number. Carolina won outright, 52-35 over New Orleans, so the Hit Rate moneyline cashed too.",
-       "The evening board has one card left, and it is for Monday night. Jacksonville is the Hit Rate pick, on the moneyline at -284 on DraftKings against Pittsburgh, kickoff 8:15 p.m. ET Monday. The app gives the Jaguars about a 63 percent chance to win, with a play-through of -294. Balanced and Value are both empty tonight: no supported pick on the remaining games clears either bar. Buffalo at Green Bay kicks off tonight at 8:20 p.m. ET, but the app has no card on it."
+       "Sunday night delivered a classic. Buffalo beat Green Bay 40-37, erasing a 17-point second-half deficit, with Josh Allen scoring the winning touchdown on a sneak with 21 seconds left. Buffalo is 11-2 and Green Bay drops to 7-6. The app had no card on that game, so nothing to settle there.",
+       "One game is left in Week 14: Pittsburgh at Jacksonville tonight, 8:15 p.m. ET, both teams 8-4. Jacksonville is the Hit Rate pick, on the moneyline at -279 on DraftKings. The app gives the Jaguars about a 63 percent chance to win, with a play-through of -289. Balanced and Value are both empty: no supported pick on this game clears either bar."
       ],
-      "takeaway": "Tennessee covered and Carolina won. Jacksonville -284 is the only card left; Balanced and Value are empty.",
+      "takeaway": "Buffalo won 40-37 on Sunday night. Jacksonville -279 is the only card left; Balanced and Value are empty.",
       "evidence_ids": [
-       "ev-cards-2026-12-13-pm",
-       "ev-results-2026-12-13-pm"
+       "ev-cards-2026-12-14-am",
+       "ev-result-2026-12-14-am"
       ],
       "sources": [
        {
@@ -32,59 +32,54 @@
         "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
        },
        {
-        "label": "Reuters",
-        "url": "https://www.reuters.com/sports/nfl-roundup-bengals-force-3-mahomes-turnovers-knock-off-chiefs--flm-2026-12-14/"
+        "label": "Green Bay Packers",
+        "url": "https://www.packers.com/news/in-game-updates-week-14-bills-2026"
        },
-       {
-        "label": "Tennessee Titans",
-        "url": "https://www.tennesseetitans.com/news/titans-can-t-sustain-momentum-in-detroit-lose-31-24-to-the-lions"
-       }
-      ]
-     },
-     {
-      "headline": "Injuries: Jacobs active tonight, Rousseau out; Monday lists still to come",
-      "paragraphs": [
-       "For tonight's Buffalo at Green Bay game, the inactive lists are in. Green Bay running back Josh Jacobs, questionable with finger and ankle injuries, is active. Packers center Sean Rhyan is also active after being questionable with an ankle injury. Green Bay guard Aaron Banks is inactive. Buffalo's big absence is pass rusher Greg Rousseau, out with a knee injury. The app's expected starters are Josh Allen for Buffalo and Jordan Love for Green Bay.",
-       "Earlier today, Detroit running back Jahmyr Gibbs was inactive against Tennessee with his ankle injury, as the morning reports expected. Sione Vaki, Isiah Pacheco and Jacob Saylors handled the Lions' backfield.",
-       "For Monday night, Pittsburgh at Jacksonville, Jacksonville receiver Parker Washington is out with a shoulder injury and running back Bhayshul Tuten is questionable with ankle and foot injuries. Pittsburgh running back Rico Dowdle is questionable with a concussion and illness, and cornerbacks Brandin Echols and Donte Kent and linebacker Jack Sawyer are out. The app's expected starters are Mason Rudolph for Pittsburgh and Trevor Lawrence for Jacksonville. Monday's inactive lists land about 90 minutes before kickoff."
-      ],
-      "takeaway": "Jacobs and Rhyan are active tonight and Rousseau is out. Monday's final word is the inactive list about 90 minutes before kickoff.",
-      "evidence_ids": [
-       "ev-injuries-2026-12-13-pm"
-      ],
-      "sources": [
        {
         "label": "NBC Sports",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-packers-c-sean-rhyan-is-active-for-tonights-game-vs-bills"
-       },
-       {
-        "label": "SportsBookWire",
-        "url": "https://sportsbookwire.usatoday.com/story/sports/nfl/2026/12/13/steelers-at-jaguars-odds-picks-and-predictions/93220198007/"
-       },
-       {
-        "label": "Detroit Lions",
-        "url": "https://www.detroitlions.com/news/inactives-lions-vs-titans-moore-gibbs-wagner"
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-bills-storm-back-to-defeat-packers-40-37"
        }
       ]
      },
      {
-      "headline": "Weather: cold and calm in Green Bay, storms forecast for Jacksonville",
+      "headline": "Injuries: Washington out, both backfields waiting on the inactive list",
       "paragraphs": [
-       "The National Weather Service has Green Bay partly cloudy tonight, low around 21 degrees, southwest wind 0 to 6 mph, and no precipitation expected for the 8:20 p.m. ET kickoff between Buffalo and Green Bay.",
-       "Jacksonville on Monday night is a different story. The National Weather Service forecast calls for showers and thunderstorms, a 100 percent chance of precipitation, a low around 64 degrees, and southwest wind 7 to 12 mph with gusts as high as 20 mph. That covers the 8:15 p.m. ET kickoff between Pittsburgh and Jacksonville. Forecasts can change between now and Monday night, so treat this as the current picture, not the final one."
+       "Jacksonville receiver Parker Washington is out with a shoulder injury. Running back Bhayshul Tuten is questionable with ankle and foot injuries. For Pittsburgh, running back Rico Dowdle is questionable with a concussion and illness, and cornerbacks Brandin Echols and Donte Kent and linebacker Jack Sawyer are out.",
+       "The app's expected starters are Mason Rudolph for Pittsburgh and Trevor Lawrence for Jacksonville, and nothing overnight changed that. The final word on Tuten and Dowdle comes with the inactive lists, about 90 minutes before kickoff. That list is the one thing worth checking before you bet this game."
       ],
-      "takeaway": "Green Bay tonight is cold, calm and dry. Jacksonville Monday night has thunderstorms and a 100 percent chance of rain in the forecast.",
+      "takeaway": "Washington is out and Tuten and Dowdle are questionable. The inactive list, about 90 minutes before kickoff, settles both backfields.",
       "evidence_ids": [
-       "ev-weather-gb-2026-12-13-pm",
-       "ev-weather-jax-2026-12-13-pm"
+       "ev-injuries-2026-12-14-am",
+       "ev-cards-2026-12-14-am"
       ],
       "sources": [
        {
-        "label": "National Weather Service — Green Bay",
-        "url": "https://api.weather.gov/gridpoints/GRB/78,31/forecast"
+        "label": "Pittsburgh Steelers",
+        "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"
        },
        {
-        "label": "National Weather Service — Jacksonville",
+        "label": "Steelers Wire",
+        "url": "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/14/steelers-jaguars-week-14-how-to-watch-today-monday-night-football/93226586007/"
+       },
+       {
+        "label": "NFL EDGE app",
+        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       }
+      ]
+     },
+     {
+      "headline": "Weather: thunderstorms and heavy rain forecast for Jacksonville",
+      "paragraphs": [
+       "The National Weather Service forecast for Jacksonville tonight calls for showers and thunderstorms, with some storms possibly severe and producing heavy rain. Low around 62 degrees, southwest wind 9 to 13 mph with gusts as high as 20 mph, and a 100 percent chance of precipitation. Rainfall of 2 to 3 inches is possible.",
+       "That is the forecast for the 8:15 p.m. ET kickoff, and it can still change during the day. Treat it as the current picture, and glance at the updated forecast when the inactive lists land."
+      ],
+      "takeaway": "Jacksonville tonight: thunderstorms, heavy rain possible, 100 percent chance of precipitation in the forecast.",
+      "evidence_ids": [
+       "ev-weather-2026-12-14-am"
+      ],
+      "sources": [
+       {
+        "label": "National Weather Service",
         "url": "https://api.weather.gov/gridpoints/JAX/66,64/forecast"
        }
       ]
@@ -94,17 +89,17 @@
    {
     "id": "what-it-means",
     "title": "What It Means for NFL EDGE",
-    "icon": "💡",
+    "icon": "\ud83d\udca1",
     "items": [
      {
-      "headline": "One card, two empty lanes: that is the board talking",
+      "headline": "Hit Rate means most likely to win, and tonight that is Jacksonville",
       "paragraphs": [
-       "Hit Rate is the supported pick most likely to win. Jacksonville at -284 means every $2.84 you risk wins $1, and the app gives the Jaguars about a 63 percent chance to beat Pittsburgh. That is the highest win probability left on the board. It is not a value claim — Hit Rate gives up value for win probability, and the app's own tutorial says Hit Rate is not the same as profit rate. Its play-through is -294: pay more than that and the card no longer counts.",
-       "Balanced is the middle ground, a strong pick without paying too much, and a good starting point if you are new to this. Value is the app's plus-expected-value play. Both lanes are empty tonight, and empty is an answer, not a gap to fill. There is no supported Balanced or Value pick on tonight's game or Monday's, so do not force a bet on Buffalo at Green Bay just because it is the game on television. If you play the Hit Rate card, bet it once, at the stake the app gives you from your bankroll and staking settings."
+       "Hit Rate is the supported pick most likely to win. Jacksonville at -279 means every $2.79 you risk wins $1, and the app gives the Jaguars about a 63 percent chance to beat Pittsburgh. That is the highest win probability on the board. Hit Rate gives up value for win probability \u2014 the app's own tutorial says Hit Rate is not the same as profit rate \u2014 so judge this card on how often it wins, not on the payout.",
+       "Balanced is the middle ground, a strong pick without paying too much, and a good starting point if you are new to this. Value is the app's plus-expected-value play. Both are empty tonight, and empty is an answer, not a gap to fill. If you play the Hit Rate card, bet it once, at the stake the app gives you from your bankroll and staking settings."
       ],
-      "takeaway": "Jacksonville -284 is Hit Rate, the most likely winner. Empty Balanced and Value lanes mean no supported pick clears those bars.",
+      "takeaway": "Jacksonville -279 is Hit Rate, the most likely winner. Empty Balanced and Value lanes mean no supported pick clears those bars.",
       "evidence_ids": [
-       "ev-cards-2026-12-13-pm"
+       "ev-cards-2026-12-14-am"
       ],
       "sources": [
        {
@@ -116,14 +111,13 @@
      {
       "headline": "Monday game? Monday check.",
       "paragraphs": [
-       "Two real pieces of news are still pending on the Jacksonville card: Monday's inactive lists, about 90 minutes before the 8:15 p.m. ET kickoff, and a thunderstorm forecast that can still change. Those are named information events with a time they resolve, and they sit right on top of this game.",
-       "So there is no rush to bet a Monday game on Sunday night. Recheck Monday: the inactives, the updated forecast, and your book's price against the -294 play-through. If your book is inside the play-through and Check says bet, bet then, with the full picture in front of you."
+       "Two named pieces of news resolve tonight: the inactive lists about 90 minutes before the 8:15 p.m. ET kickoff, which settle Tuten and Dowdle, and the final storm forecast. Both sit right on top of this game, so the last check belongs tonight, not this morning.",
+       "When those land, compare your book's price with the -289 play-through. If your book is inside the play-through and Check says bet, bet then \u2014 do not wait around hoping for a better number that may never come. If your book is past the play-through, tap Check, type in your book's line and price, and the app runs it back through the model and evaluator and returns a bet or no-bet verdict on your price."
       ],
-      "takeaway": "Monday inactives and the storm forecast are still pending. Recheck the Jacksonville price on Monday before you bet.",
+      "takeaway": "Inactives and the final forecast resolve tonight. If your price is inside -289 and Check says bet, bet then.",
       "evidence_ids": [
-       "ev-cards-2026-12-13-pm",
-       "ev-injuries-2026-12-13-pm",
-       "ev-weather-jax-2026-12-13-pm"
+       "ev-cards-2026-12-14-am",
+       "ev-injuries-2026-12-14-am"
       ],
       "sources": [
        {
@@ -131,12 +125,8 @@
         "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
        },
        {
-        "label": "SportsBookWire",
-        "url": "https://sportsbookwire.usatoday.com/story/sports/nfl/2026/12/13/steelers-at-jaguars-odds-picks-and-predictions/93220198007/"
-       },
-       {
-        "label": "National Weather Service — Jacksonville",
-        "url": "https://api.weather.gov/gridpoints/JAX/66,64/forecast"
+        "label": "Pittsburgh Steelers",
+        "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"
        }
       ]
      }
@@ -145,37 +135,36 @@
    {
     "id": "fade",
     "title": "Learn the Game",
-    "icon": "⚖️",
+    "icon": "\u2696\ufe0f",
     "mode": "learning",
     "items": [
      {
-      "headline": "Closing line: the last price before kickoff",
+      "headline": "The hook: why half a point matters",
       "paragraphs": [
-       "The closing line is the final price a book offers right before a game starts. It is the market's last word, after a week of injury news, weather updates and money arriving on both sides.",
-       "A clearly labeled hypothetical: say you bet a team at -3 early in the week, and by kickoff every book is at -4. You beat the closing line — you got a better number than the last one available. That does not guarantee a win, and the reverse does not guarantee a loss. It is a measuring stick: over many bets, consistently getting a better price than the close is a sign your timing and price shopping are working."
+       "The hook is the half point in a spread, like -3.5 instead of -3. It exists so the bet cannot push \u2014 somebody wins and somebody loses. Around key numbers, that half point is worth real money.",
+       "A clearly labeled hypothetical: say a team is favored by 3.5 points and wins by exactly 3, the most common margin in football. At -3.5 your bet loses. At -3 it pushes and your stake comes back. Same game, same winner, different result \u2014 that is the hook doing its work. When you shop prices, a half point around 3 or 7 is worth more than a half point almost anywhere else."
       ],
-      "takeaway": "The closing line is the market's last price. Beating it over time means your timing and shopping are working.",
-      "editorial_only": true,
+      "takeaway": "The hook is the half point that kills the push. Around 3 and 7, that half point is worth the most.",
       "evidence_ids": [],
-      "sources": []
+      "sources": [],
+      "editorial_only": true
      }
     ]
    },
    {
     "id": "market-watch",
     "title": "Line Movement",
-    "icon": "👀",
+    "icon": "\ud83d\udc40",
     "items": [
      {
-      "headline": "Sunday moves: Buffalo steamed a little, Jacksonville eased",
+      "headline": "Jacksonville eased a little overnight; the total has not budged",
       "paragraphs": [
-       "Tonight's game moved toward Buffalo during the day. DraftKings went from Buffalo -145 to -152 on the moneyline, with the spread holding at Buffalo -2.5. The total rose from 50.5 to 51.5 at both DraftKings and FanDuel.",
-       "Monday's game moved the other way. Jacksonville's moneyline eased from -302 to -284 at DraftKings and from -320 to -300 at FanDuel, which is why the Hit Rate card shows DraftKings at -284. The spread held at Jacksonville -6.5 and the total held at 37.5 at both books. The evening board caught both moves.",
-       "The board refreshes every morning and evening, so a price can move between refreshes — and Monday's inactives and weather can move one after this brief. If your book shows a different number than the card, or your book is not DraftKings or FanDuel, tap Check, type in your book's line and price, and the app runs it back through the model and the evaluator and returns a bet or no-bet verdict on your price."
+       "The Monday night price drifted toward Pittsburgh overnight. Jacksonville's moneyline eased from -284 to -279 at DraftKings and from -300 to -290 at FanDuel. The DraftKings spread moved from Jacksonville -6.5 to -6, while FanDuel held -6.5. The total held at 37.5 at both books, even with the storm forecast.",
+       "The morning board caught all of it, which is why the Hit Rate card now shows -279 with a -289 play-through. The board refreshes every morning and evening, so a price can still move between refreshes \u2014 tonight's inactives and weather are exactly the kind of news that moves one. If your book shows a different number, or your book is not DraftKings or FanDuel, tap Check, type in your book's line and price, and the app runs it back through the model and evaluator and returns a bet or no-bet verdict on your price."
       ],
-      "takeaway": "Buffalo steamed to -152 and tonight's total rose to 51.5. Jacksonville eased to -284. Check your own price before you bet.",
+      "takeaway": "Jacksonville eased to -279 at DraftKings and the total held at 37.5. Check your own price before you bet tonight.",
       "evidence_ids": [
-       "ev-market-2026-12-13-pm"
+       "ev-market-2026-12-14-am"
       ],
       "sources": [
        {
@@ -189,18 +178,18 @@
    {
     "id": "today-tip",
     "title": "Today's Tip",
-    "icon": "✅",
+    "icon": "\u2705",
     "items": [
      {
-      "headline": "Settle Sunday, then let Monday wait until Monday",
+      "headline": "One game, one check, one decision",
       "paragraphs": [
-       "Sunday's cards are final: Tennessee covered and Carolina won. Log the results in the app while they are fresh. Settlement is manual and there is no auto-settle, so the tracker only works if you are honest with yourself — log the losers on the weeks they happen, too.",
-       "And if you are eyeing tonight's game without a card, run your book's exact price through Check first. No card does not mean the app has no opinion; it means no supported pick cleared the bar at the board's prices. Your price could be different, and Check will tell you what the app thinks of it."
+       "Tonight is as simple as the board gets: one game, one card, two empty lanes. Do the Monday check when the inactive lists land, about 90 minutes before kickoff \u2014 Tuten, Dowdle, the updated forecast, and your book's price against the -289 play-through.",
+       "Then make the decision once. If Check says bet at your price, place it at the stake the app gives you and enjoy the game. If it says no bet, that is the app doing its job too. A one-game night is where boredom bets are born, and the empty Balanced and Value lanes are the app telling you not to invent one."
       ],
-      "takeaway": "Log Sunday's results now, win or lose. For tonight's game, let Check judge your exact price before you bet.",
+      "takeaway": "Check inactives, weather and your price tonight, decide once, and do not invent a bet the board did not offer.",
       "evidence_ids": [
-       "ev-cards-2026-12-13-pm",
-       "ev-results-2026-12-13-pm"
+       "ev-cards-2026-12-14-am",
+       "ev-injuries-2026-12-14-am"
       ],
       "sources": [
        {
@@ -208,8 +197,8 @@
         "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
        },
        {
-        "label": "Reuters",
-        "url": "https://www.reuters.com/sports/nfl-roundup-bengals-force-3-mahomes-turnovers-knock-off-chiefs--flm-2026-12-14/"
+        "label": "Steelers Wire",
+        "url": "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/14/steelers-jaguars-week-14-how-to-watch-today-monday-night-football/93226586007/"
        }
       ]
      }
@@ -219,11 +208,11 @@
  },
  "evidence": [
   {
-   "evidence_id": "ev-cards-2026-12-13-pm",
+   "evidence_id": "ev-cards-2026-12-14-am",
    "category": "app_cards",
    "verification": "INTERNAL_CANONICAL",
-   "fact": "Evening board (generated 2026-12-14T00:09:23Z, Week 14): Hit Rate is Jacksonville moneyline -284 on DraftKings vs Pittsburgh on Monday (model about 63% to win, play-through -294, heavily juiced warning). Balanced and Value are both NO_PLAY: no offer satisfies either lane contract. Expected starters: Josh Allen (Buffalo) at Jordan Love (Green Bay) tonight; Mason Rudolph (Pittsburgh) at Trevor Lawrence (Jacksonville) Monday.",
-   "interpretation": "Only the Hit Rate lane has a supported pick on the remaining games; the empty lanes are the board's answer, not a gap to fill.",
+   "fact": "Morning board (generated 2026-12-14T12:09:13Z, Week 14): Hit Rate is Jacksonville moneyline -279 on DraftKings vs Pittsburgh tonight, kickoff 8:15 p.m. ET (model about 63% to win, play-through -289, heavily juiced warning). Balanced and Value are both NO_PLAY. Expected starters Mason Rudolph (Pittsburgh) and Trevor Lawrence (Jacksonville). Board: DraftKings Jacksonville -6 (-112), total 37.5; FanDuel Jacksonville -290 moneyline, -6.5 (-105), total 37.5; Pinnacle Jacksonville -260 moneyline, -6.5 (+100), total 37.",
+   "interpretation": "Only the Hit Rate lane has a supported pick on the last game of the week; the empty lanes are the board's answer.",
    "sources": [
     {
      "label": "NFL EDGE app",
@@ -232,75 +221,58 @@
    ]
   },
   {
-   "evidence_id": "ev-results-2026-12-13-pm",
+   "evidence_id": "ev-result-2026-12-14-am",
    "category": "result",
    "verification": "REPORTED",
-   "fact": "Sunday finals: Detroit 31, Tennessee 24 (Tennessee +9.5 covered) and Carolina 52, New Orleans 35 (Carolina moneyline won).",
-   "interpretation": "Both morning cards cashed: Balanced/Value Tennessee +9.5 and Hit Rate Carolina moneyline.",
+   "fact": "Sunday night final: Buffalo 40, Green Bay 37. Josh Allen scored the winning touchdown on a 1-yard sneak with 21 seconds left as Buffalo erased a 17-point second-half deficit. Buffalo improved to 11-2; Green Bay fell to 7-6. The app had no card on that game.",
+   "interpretation": "The Sunday night shootout is settled history; the week's last decision is Monday night.",
    "sources": [
     {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/nfl-roundup-bengals-force-3-mahomes-turnovers-knock-off-chiefs--flm-2026-12-14/"
+     "label": "Green Bay Packers",
+     "url": "https://www.packers.com/news/in-game-updates-week-14-bills-2026"
     },
-    {
-     "label": "Tennessee Titans",
-     "url": "https://www.tennesseetitans.com/news/titans-can-t-sustain-momentum-in-detroit-lose-31-24-to-the-lions"
-    }
-   ]
-  },
-  {
-   "evidence_id": "ev-injuries-2026-12-13-pm",
-   "category": "injury",
-   "verification": "REPORTED",
-   "fact": "Sunday night inactives: Green Bay RB Josh Jacobs (finger/ankle, questionable) is active vs Buffalo; Packers C Sean Rhyan (ankle, questionable) is active; Packers G Aaron Banks is inactive. Buffalo pass rusher Greg Rousseau (knee) is inactive. Detroit RB Jahmyr Gibbs (ankle) was inactive vs Tennessee, with Sione Vaki, Isiah Pacheco and Jacob Saylors handling the backfield. Monday Pittsburgh at Jacksonville: Jaguars WR Parker Washington (shoulder) out, RB Bhayshul Tuten (ankle/foot) questionable; Steelers RB Rico Dowdle (concussion/illness) questionable, CB Brandin Echols (quadricep), CB Donte Kent (knee) and LB Jack Sawyer (knee) out.",
-   "interpretation": "Tonight's injury picture is settled by the inactive lists; Monday's questionable players resolve with the inactive lists about 90 minutes before kickoff.",
-   "sources": [
     {
      "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-packers-c-sean-rhyan-is-active-for-tonights-game-vs-bills"
-    },
-    {
-     "label": "SportsBookWire",
-     "url": "https://sportsbookwire.usatoday.com/story/sports/nfl/2026/12/13/steelers-at-jaguars-odds-picks-and-predictions/93220198007/"
-    },
-    {
-     "label": "Detroit Lions",
-     "url": "https://www.detroitlions.com/news/inactives-lions-vs-titans-moore-gibbs-wagner"
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-bills-storm-back-to-defeat-packers-40-37"
     }
    ]
   },
   {
-   "evidence_id": "ev-weather-gb-2026-12-13-pm",
-   "category": "weather",
+   "evidence_id": "ev-injuries-2026-12-14-am",
+   "category": "injury",
    "verification": "REPORTED",
-   "fact": "National Weather Service forecast for Green Bay tonight: partly cloudy, low around 21 degrees, southwest wind 0 to 6 mph, no precipitation expected.",
-   "interpretation": "Cold, calm and dry for the Buffalo at Green Bay kickoff window.",
+   "fact": "Pittsburgh at Jacksonville tonight: Jacksonville WR Parker Washington (shoulder) is out; RB Bhayshul Tuten (ankle/foot) is questionable. Pittsburgh RB Rico Dowdle (concussion/illness) is questionable; CB Brandin Echols (quad), CB Donte Kent (knee) and LB Jack Sawyer (knee) are out. Both teams are 8-4. Inactive lists post about 90 minutes before the 8:15 p.m. ET kickoff. App expected starters: Mason Rudolph and Trevor Lawrence.",
+   "interpretation": "The questionable running backs on both sides are the final availability question before kickoff.",
    "sources": [
     {
-     "label": "National Weather Service — Green Bay",
-     "url": "https://api.weather.gov/gridpoints/GRB/78,31/forecast"
+     "label": "Pittsburgh Steelers",
+     "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"
+    },
+    {
+     "label": "Steelers Wire",
+     "url": "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/14/steelers-jaguars-week-14-how-to-watch-today-monday-night-football/93226586007/"
     }
    ]
   },
   {
-   "evidence_id": "ev-weather-jax-2026-12-13-pm",
+   "evidence_id": "ev-weather-2026-12-14-am",
    "category": "weather",
    "verification": "REPORTED",
-   "fact": "National Weather Service forecast for Jacksonville Monday night: showers and thunderstorms, low around 64 degrees, southwest wind 7 to 12 mph with gusts as high as 20 mph, chance of precipitation 100 percent.",
-   "interpretation": "A wet, stormy forecast for the Pittsburgh at Jacksonville kickoff window, still subject to change before Monday night.",
+   "fact": "National Weather Service forecast for Jacksonville tonight: showers and thunderstorms, some storms could be severe and produce heavy rain, low around 62 degrees rising to around 63 overnight, southwest wind 9 to 13 mph with gusts as high as 20 mph, chance of precipitation 100 percent, new rainfall amounts between 2 and 3 inches possible.",
+   "interpretation": "A wet, stormy night is forecast for the 8:15 p.m. ET kickoff; the forecast can still change during the day.",
    "sources": [
     {
-     "label": "National Weather Service — Jacksonville",
+     "label": "National Weather Service",
      "url": "https://api.weather.gov/gridpoints/JAX/66,64/forecast"
     }
    ]
   },
   {
-   "evidence_id": "ev-market-2026-12-13-pm",
+   "evidence_id": "ev-market-2026-12-14-am",
    "category": "market",
    "verification": "INTERNAL_CANONICAL",
-   "fact": "Comparing the Sunday-morning board (generated 2026-12-13T12:09:16Z) with the evening board (generated 2026-12-14T00:09:23Z): Buffalo moneyline moved -145 to -152 at DraftKings, spread held Buffalo -2.5, and the Buffalo at Green Bay total rose 50.5 to 51.5 at DraftKings and FanDuel. Jacksonville moneyline eased -302 to -284 at DraftKings and -320 to -300 at FanDuel; Jacksonville spread held -6.5 and the Pittsburgh at Jacksonville total held 37.5 at both books.",
-   "interpretation": "Tonight's game steamed slightly toward Buffalo with a higher total; Monday's favorite eased on the moneyline while spread and total held.",
+   "fact": "Comparing the evening board (2026-12-14T00:09:23Z) with the morning board (2026-12-14T12:09:13Z): Jacksonville moneyline eased from -284 to -279 at DraftKings and from -300 to -290 at FanDuel; DraftKings spread moved from Jacksonville -6.5 to -6 (-112) while FanDuel held -6.5 (-105); total held at 37.5 at both books. Pinnacle shows Jacksonville -260 and -6.5 (+100). Hit Rate play-through moved from -294 to -289.",
+   "interpretation": "The price on the Hit Rate card got a little cheaper overnight, and the morning board caught the move.",
    "sources": [
     {
      "label": "NFL EDGE app",
