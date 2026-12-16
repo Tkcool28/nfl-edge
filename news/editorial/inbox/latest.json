@@ -1,14 +1,14 @@
 {
  "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
- "submitted_at_utc": "2026-12-15T13:17:12Z",
- "research_generated_at_utc": "2026-12-15T13:17:12Z",
+ "submitted_at_utc": "2026-12-16T01:10:08Z",
+ "research_generated_at_utc": "2026-12-16T01:10:08Z",
  "article": {
   "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-  "edition": "Morning Brief",
-  "title": "NFL EDGE Tuesday Morning Brief",
-  "dek": "Jacksonville closed Week 14 with a rout, Trevor Lawrence landed in the concussion protocol after it, and the board has not flipped to Week 15 yet.",
-  "published_at_utc": "2026-12-15T13:17:12Z",
-  "research_generated_at_utc": "2026-12-15T13:17:12Z",
+  "edition": "Evening Brief",
+  "title": "NFL EDGE Tuesday Evening Brief",
+  "dek": "The board has flipped to Week 15 with Denver and Indianapolis on the cards, while Trevor Lawrence's concussion timeline stays tight and the app still lists him as Jacksonville's starter.",
+  "published_at_utc": "2026-12-16T01:10:08Z",
+  "research_generated_at_utc": "2026-12-16T01:10:08Z",
   "sections": [
    {
     "id": "what-matters",
@@ -16,50 +16,101 @@
     "icon": "📰",
     "items": [
      {
-      "headline": "Jacksonville 27, Pittsburgh 9: Week 14 is closed, and the lone card cashed",
+      "headline": "Week 15 is on the board: Thursday night first, then two Saturday games",
       "paragraphs": [
-       "Jacksonville beat Pittsburgh 27-9 on Monday night to close Week 14. Bhayshul Tuten scored in his return, J.K. Dobbins scored in his Jacksonville debut, and Trevor Lawrence threw a late touchdown. The Jaguars are 9-4. The Steelers are 8-5.",
-       "That result cashes Monday's only card: Jacksonville on the moneyline was the Hit Rate pick. Balanced and Value were empty, and empty was fine. There is no game today. Week 15 opens Thursday night, San Francisco at the Los Angeles Chargers, 8:15 p.m. ET."
+       "There is no game tonight. The app board has flipped to Week 15, and the week opens Thursday night with San Francisco at the Los Angeles Chargers, 8:15 p.m. ET. Saturday brings Seattle at Philadelphia at 5:00 p.m. ET and Chicago at Buffalo at 8:20 p.m. ET.",
+       "That flip matters because this morning there was no Week 15 card at all. Tonight all three lanes have a supported pick. The names and prices are in the next section. First, the injury news, because one quarterback question is still open."
       ],
-      "takeaway": "Jacksonville won 27-9 to close Week 14, cashing the lone Hit Rate card. Week 15 opens Thursday night.",
+      "takeaway": "The Week 15 board is live. San Francisco at the Chargers opens it Thursday night, with two Saturday games after that.",
       "evidence_ids": [
-       "ev-result-2026-12-15-am",
-       "ev-schedule-2026-12-15-am"
+       "ev-schedule-2026-12-15-pm",
+       "ev-board-2026-12-15-pm"
       ],
       "sources": [
        {
-        "label": "Jacksonville Jaguars",
-        "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9"
-       },
-       {
-        "label": "SiriusXM",
-        "url": "https://www.siriusxm.com/blog/thursday-night-football-schedule-how-to-listen"
-       }
-      ]
-     },
-     {
-      "headline": "Injury news: Trevor Lawrence is in the concussion protocol",
-      "paragraphs": [
-       "The big news came after the game. Jacksonville quarterback Trevor Lawrence self-reported concussion symptoms after the win and is in the NFL's concussion protocol. He played the whole game, and it is not clear when he got hurt.",
-       "Jacksonville plays at Houston on Sunday, with a division title in reach. If Lawrence does not clear the protocol, Quinn Ewers would likely start. The app has not updated for this yet: its board still shows the Week 14 slate, with Lawrence as Jacksonville's expected starter for the game just played. When the Week 15 board lands, check the expected starter on that Houston game before you trust any price on it."
-      ],
-      "takeaway": "Lawrence is in the concussion protocol for Sunday at Houston. Ewers is next if he cannot clear it, and the app has not updated yet.",
-      "evidence_ids": [
-       "ev-lawrence-2026-12-15-am",
-       "ev-board-2026-12-15-am"
-      ],
-      "sources": [
-       {
-        "label": "NBC Sports",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win"
-       },
-       {
-        "label": "Reuters",
-        "url": "https://www.reuters.com/sports/jaguars-qb-trevor-lawrence-enters-concussion-protocol-postgame--flm-2026-12-15/"
+        "label": "DraftKings Network",
+        "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
        },
        {
         "label": "NFL EDGE app",
         "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       }
+      ]
+     },
+     {
+      "headline": "Injury news: Lawrence's timeline is tight, and the app still lists him",
+      "paragraphs": [
+       "Jacksonville quarterback Trevor Lawrence is in the concussion protocol after Monday night's win over Pittsburgh, and coach Liam Coen said Tuesday the timeline to clear it for Sunday at Houston will be tight. Lawrence has to pass through the protocol's five phases. If he cannot, Quinn Ewers starts. Jacksonville can clinch the division with a win.",
+       "Here is the app part, plainly: the board still lists Trevor Lawrence as Jacksonville's expected starter at Houston. It has not updated for the protocol news. So do not treat that game's price as settled. Check the expected starter in the app as the week goes on, and if your book's line differs from the board, tap Check and enter your line and price for a verdict on your number."
+      ],
+      "takeaway": "Coen called Lawrence's timeline tight for Sunday at Houston. The app still lists Lawrence, so that starter check comes before any price.",
+      "evidence_ids": [
+       "ev-lawrence-2026-12-15-pm",
+       "ev-board-2026-12-15-pm"
+      ],
+      "sources": [
+       {
+        "label": "Florida Times-Union",
+        "url": "https://www.jacksonville.com/story/sports/nfl/jaguars/2026/12/15/jacksonville-jaguars-trevor-lawrence-nfl-monday-night-football-pittsburgh-steelers/93244339007/"
+       },
+       {
+        "label": "NFL EDGE app",
+        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       }
+      ]
+     },
+     {
+      "headline": "Injury news: Thursday and Saturday reports, plus the Monday quarterbacks",
+      "paragraphs": [
+       "For Thursday night, San Francisco wide receivers Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder) were limited Tuesday, and cornerback Deommodore Lenoir (knee) did not practice, though coach Kyle Shanahan said Lenoir has a chance to play. For the Chargers, safety Derwin James Jr. (hamstring) had his practice window opened and was estimated as limited Monday, while linebacker Daiyan Henley (knee) and running back Kimani Vidal (knee) were estimated as non-participants. Official Thursday designations come Wednesday.",
+       "For Saturday, Philadelphia placed outside linebackers Jonathan Greenard (ankle) and Jalyx Hunt (hand) on injured reserve Tuesday and re-signed A.J. Epenesa, ahead of Seattle's visit. And for Monday night, New England quarterback Tommy DeVito (ribs) did not practice Tuesday, with rookie Behren Morton next if DeVito cannot play at Kansas City, while Chiefs quarterback Patrick Mahomes (hamstring) is listed as to be determined after saying he expects to be ready. The board lists DeVito and Mahomes as the expected starters."
+      ],
+      "takeaway": "Evans and Samuel were limited Tuesday, Philadelphia lost two edge rushers to injured reserve, and DeVito sat out Tuesday practice.",
+      "evidence_ids": [
+       "ev-injuries-2026-12-15-pm",
+       "ev-board-2026-12-15-pm"
+      ],
+      "sources": [
+       {
+        "label": "NBC Sports Bay Area",
+        "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/deommodore-lenoir-knee-injury-update/1988877/"
+       },
+       {
+        "label": "Los Angeles Chargers",
+        "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+       },
+       {
+        "label": "Philadelphia Eagles",
+        "url": "https://www.philadelphiaeagles.com/news/eagles-sign-olb-a-j-epenesa-place-olb-jonathan-greenard-and-olb-jalyx-hunt-on-injured-reserve"
+       },
+       {
+        "label": "DraftKings Network",
+        "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+       },
+       {
+        "label": "NFL EDGE app",
+        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       }
+      ]
+     },
+     {
+      "headline": "Saturday weather: cold and calm in Philadelphia and Buffalo",
+      "paragraphs": [
+       "The National Weather Service hourly forecast for Saturday's 5:00 p.m. ET kickoff in Philadelphia calls for about 41 degrees, mostly sunny, calm wind and no precipitation chance. For Chicago at Buffalo at 8:20 p.m. ET, it calls for about 31 degrees, mostly cloudy, wind around 2 mph and a small precipitation chance.",
+       "That is the forecast, not a betting angle. It is early enough that it can change, so look again closer to Saturday. Inactive lists land about 90 minutes before kickoff."
+      ],
+      "takeaway": "Saturday looks cold and calm in both Philadelphia and Buffalo. Recheck the forecast and the inactives closer to kickoff.",
+      "evidence_ids": [
+       "ev-weather-2026-12-15-pm"
+      ],
+      "sources": [
+       {
+        "label": "National Weather Service, Philadelphia",
+        "url": "https://api.weather.gov/gridpoints/PHI/50,76/forecast/hourly"
+       },
+       {
+        "label": "National Weather Service, Buffalo",
+        "url": "https://api.weather.gov/gridpoints/BUF/39,42/forecast/hourly"
        }
       ]
      }
@@ -71,14 +122,15 @@
     "icon": "💡",
     "items": [
      {
-      "headline": "The board has not flipped yet, and all three lanes are empty",
+      "headline": "Tonight's cards: Denver for Hit Rate, Indianapolis twice",
       "paragraphs": [
-       "Plainly: the app is still showing Week 14 this morning. Hit Rate, Balanced and Value all read no play, and there is no Week 15 market on the board yet. That is the between-weeks gap, not a hidden pick.",
-       "Remember what the lanes are for when the new board lands. Hit Rate is the supported pick most likely to win; it gives up value for win probability, and the app's own tutorial says Hit Rate is not the same as profit rate. Balanced is the middle ground, a strong pick without paying too much, and a good starting point if you are new to this. Value is the app's plus-expected-value play. Today, none of them has anything to sell you, and that is an answer."
+       "Hit Rate is Denver on the moneyline at Las Vegas, -260 on FanDuel, playable through -269. Hit Rate is the supported pick most likely to win; it gives up value for win probability, and the app's own tutorial says Hit Rate is not the same as profit rate. The price mechanics: -260 means every $2.60 you risk wins $1. Your actual stake comes from the app, based on your bankroll and staking settings.",
+       "Balanced is Indianapolis on the moneyline at Tennessee, -104 on DraftKings, playable through -107. Balanced is the middle ground, a strong pick without paying too much, and a good starting point if you are new to this. Value is the same game a different way: Indianapolis +1.5 at -120 on FanDuel, playable through +1.5 at -123. Value is the app's plus-expected-value play. NFL EDGE's model has Indianapolis by about 1.1 points, with Anthony Richardson Sr. the expected starter against Cam Ward for Tennessee.",
+       "Notice Balanced and Value are the same team in the same game. That is one football opinion expressed two ways, not two separate opinions. Pick the lane that fits what you want. Do not stack both just because both lanes lit up."
       ],
-      "takeaway": "The board still shows Week 14 with all three lanes empty. No card today is the correct card.",
+      "takeaway": "Denver -260 is the Hit Rate card. Indianapolis is both Balanced at -104 and Value at +1.5, so choose one expression, not both.",
       "evidence_ids": [
-       "ev-board-2026-12-15-am"
+       "ev-board-2026-12-15-pm"
       ],
       "sources": [
        {
@@ -88,24 +140,24 @@
       ]
      },
      {
-      "headline": "One game has a real reason to wait, and it is Jacksonville at Houston",
+      "headline": "Use the play-through price, and Check your own book",
       "paragraphs": [
-       "Most weeks, sitting on a good price just lets it drift away from you. This Jacksonville game is the exception, because there is a named question still open: does Lawrence clear the concussion protocol, and what do the practice reports say as the week goes on?",
-       "So treat that one game differently. When the Week 15 board lands, look at the expected starter first. If your book's line or price differs from the board, tap Check, type in your book's line and price, and let the app run it back through NFL EDGE's model and evaluator for a bet or no-bet verdict on your price. That is a full re-evaluation, not a blind override."
+       "Each card carries a play-through price, the worst price at which the app still supports the bet. Denver through -269, Indianapolis moneyline through -107, Indianapolis +1.5 through -123. If your book is inside those numbers, you are looking at the bet the app graded. If your book is worse, or your book is not DraftKings or FanDuel, tap Check, type in your book's line and price, and the app runs it back through NFL EDGE's model and evaluator for a bet or no-bet verdict on your price. That is a full re-evaluation, not a blind override.",
+       "The one game with a named reason for patience is Jacksonville at Houston, because Lawrence's protocol status is still unresolved and the board still lists him as the starter. That question resolves through the practice reports and final designations this week. The cards above have no such pending event attached to them."
       ],
-      "takeaway": "Wait only on Jacksonville-Houston, where Lawrence's protocol status is the pending event. Use Check on your own book's price.",
+      "takeaway": "Stay inside the play-through prices or run your book's number through Check. Jacksonville-Houston is the one game waiting on news.",
       "evidence_ids": [
-       "ev-lawrence-2026-12-15-am",
-       "ev-board-2026-12-15-am"
+       "ev-board-2026-12-15-pm",
+       "ev-lawrence-2026-12-15-pm"
       ],
       "sources": [
        {
-        "label": "NBC Sports",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win"
-       },
-       {
         "label": "NFL EDGE app",
         "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       },
+       {
+        "label": "Florida Times-Union",
+        "url": "https://www.jacksonville.com/story/sports/nfl/jaguars/2026/12/15/jacksonville-jaguars-trevor-lawrence-nfl-monday-night-football-pittsburgh-steelers/93244339007/"
        }
       ]
      }
@@ -118,12 +170,12 @@
     "mode": "learning",
     "items": [
      {
-      "headline": "When a line flips through pick'em",
+      "headline": "What a play-through price means",
       "paragraphs": [
-       "Pick'em means neither team is favored: the spread is zero. A line flips through pick'em when the favorite changes sides entirely, which is a bigger statement than a line just getting shorter or longer.",
-       "A clearly labeled hypothetical: say Team A opens favored by 2 points and later Team B is favored by 1. The market did not just cool on Team A. It changed its mind about who should win. That kind of move usually has news behind it, so the right response is to find the news before you bet either side."
+       "A play-through price is the worst price at which a bet still makes sense on the numbers behind it. The team did not change. The price did, and price is half the bet.",
+       "A clearly labeled hypothetical: say a pick is supported at -110 and its play-through price is -115. At -112, you are still inside the supported range. At -120, the same team is now too expensive, and passing is the correct play even if you still like the team to win."
       ],
-      "takeaway": "A flip through pick'em means the market changed favorites. Find the news behind it before betting either side.",
+      "takeaway": "A play-through price is your walk-away line: inside it the bet holds up, past it the same team costs too much.",
       "evidence_ids": [],
       "sources": [],
       "editorial_only": true
@@ -136,15 +188,15 @@
     "icon": "👀",
     "items": [
      {
-      "headline": "Jacksonville-Houston flipped favorites overnight; Thursday's line eased",
+      "headline": "Houston keeps steaming, Thursday's favorite keeps easing",
       "paragraphs": [
-       "All of the movement is in one place, here. On DraftKings, Jacksonville at Houston was Jacksonville -3 on Monday morning. This morning it is Houston -1.5, and the total has dropped from 47.5 to 45.5. The favorite flipped after Monday night's game and the Lawrence protocol news. The app has not caught up to any of this, because its board is still on Week 14.",
-       "Thursday's opener moved the other way: San Francisco at the Los Angeles Chargers was San Francisco -13.5 over the weekend and -12.5 on Monday morning, and it is -11.5 this morning, with the total up to 49.5. None of this is a pick. When the Week 15 board lands, compare your book's number with the board, and if they differ, tap Check and enter your line and price for a verdict on the price you can actually bet."
+       "All of the movement is in one place, here. Jacksonville at Houston opened the week at Jacksonville -3 on Monday morning, flipped to Houston -1.5 this morning after the Lawrence news, and is Houston -3.5 tonight on DraftKings, with the total down from 47.5 to 42.5. The board has caught up to that number: it shows Houston -3.5. What it has not caught up to is the starter, since it still lists Lawrence for Jacksonville.",
+       "Thursday night moved the other way. San Francisco at the Los Angeles Chargers was San Francisco -13.5 over the weekend, -11.5 this morning, and -10.5 tonight, with the total up to 50.5. The board shows that -10.5 on both DraftKings and FanDuel. None of this movement is a pick by itself. If your book's number differs from the board, tap Check and enter your line and price for a verdict on the price you can actually bet."
       ],
-      "takeaway": "Jacksonville-Houston flipped from Jacksonville -3 to Houston -1.5. San Francisco eased to -11.5 for Thursday. The app board has not caught up yet.",
+      "takeaway": "Houston went from -1.5 this morning to -3.5 tonight. San Francisco eased to -10.5. The board has the prices, not yet the Lawrence update.",
       "evidence_ids": [
-       "ev-market-2026-12-15-am",
-       "ev-board-2026-12-15-am"
+       "ev-market-2026-12-15-pm",
+       "ev-board-2026-12-15-pm"
       ],
       "sources": [
        {
@@ -165,19 +217,24 @@
     "icon": "✅",
     "items": [
      {
-      "headline": "Settle Monday, then let Tuesday be Tuesday",
+      "headline": "Read the expected starter before you read the price",
       "paragraphs": [
-       "No game today means no decision today. Use the quiet day for housekeeping: if you played Jacksonville on Monday, log the result in the app. Settlement is manual, with no auto-settle, and the tracker only works if you are honest with yourself, losers included.",
-       "Then check back when the board flips to Week 15, every morning and evening. Thursday night comes first, and the Lawrence question hangs over Sunday. A good number at your book plus a Check verdict that says bet is a bet. An empty lane is not a dare."
+       "Tonight is a good night to build the habit: on any game with injury news, open the game in the app and read the expected starters first, then the price. Lawrence still listed for Jacksonville is exactly why. A price built on the wrong quarterback is not a bargain or a trap. It is just a price for a different game than the one that may be played.",
+       "The board refreshes every morning and evening, so that starter line can change. Wednesday brings the official designations for Thursday night, and inactive lists land about 90 minutes before each kickoff. Check the starter, check your price against the play-through, then decide."
       ],
-      "takeaway": "Log Monday's result honestly, then wait for the Week 15 board. Empty lanes are not a dare.",
+      "takeaway": "Expected starter first, price second. That order protects you on every injury game this week.",
       "evidence_ids": [
-       "ev-board-2026-12-15-am"
+       "ev-board-2026-12-15-pm",
+       "ev-injuries-2026-12-15-pm"
       ],
       "sources": [
        {
         "label": "NFL EDGE app",
         "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       },
+       {
+        "label": "DraftKings Network",
+        "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
        }
       ]
      }
@@ -187,54 +244,79 @@
  },
  "evidence": [
   {
-   "evidence_id": "ev-result-2026-12-15-am",
-   "category": "result",
-   "verification": "REPORTED",
-   "fact": "Jacksonville beat Pittsburgh 27-9 on Monday night to close Week 14; Tuten and Dobbins ran for touchdowns, Lawrence threw a late touchdown, Jacksonville is 9-4 and Pittsburgh 8-5. Monday's lone Hit Rate card was Jacksonville moneyline.",
-   "interpretation": "The Week 14 slate is complete and the lone card cashed.",
-   "sources": [
-    {
-     "label": "Jacksonville Jaguars",
-     "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9"
-    }
-   ]
-  },
-  {
-   "evidence_id": "ev-schedule-2026-12-15-am",
+   "evidence_id": "ev-schedule-2026-12-15-pm",
    "category": "schedule",
    "verification": "REPORTED",
-   "fact": "Week 15 opens Thursday, December 17: San Francisco 49ers at Los Angeles Chargers, 8:15 p.m. ET.",
-   "interpretation": "No game Tuesday; Thursday night is next.",
+   "fact": "Week 15 opens Thursday, December 17 with San Francisco at the Los Angeles Chargers, 8:15 p.m. ET, followed Saturday by Seattle at Philadelphia at 5:00 p.m. ET and Chicago at Buffalo at 8:20 p.m. ET. Official Thursday designations come Wednesday.",
+   "interpretation": "No game Tuesday; Thursday night is next, then two Saturday games.",
    "sources": [
     {
-     "label": "SiriusXM",
-     "url": "https://www.siriusxm.com/blog/thursday-night-football-schedule-how-to-listen"
+     "label": "DraftKings Network",
+     "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
     }
    ]
   },
   {
-   "evidence_id": "ev-lawrence-2026-12-15-am",
+   "evidence_id": "ev-lawrence-2026-12-15-pm",
    "category": "injury",
    "verification": "REPORTED",
-   "fact": "Jacksonville QB Trevor Lawrence self-reported concussion symptoms after Monday's 27-9 win and entered the concussion protocol; he played the whole game and the timing of the injury is unclear. Jacksonville plays at Houston Sunday; Quinn Ewers would likely start if Lawrence does not clear.",
-   "interpretation": "The Jacksonville-Houston price cannot be trusted until the starter question resolves.",
+   "fact": "Jacksonville coach Liam Coen said Tuesday, December 15 that the timeline will be tight for QB Trevor Lawrence to clear the concussion protocol for Sunday, December 20 at Houston; Lawrence must pass five phases, Quinn Ewers would start if he cannot, and Jacksonville can clinch the AFC South with a win.",
+   "interpretation": "The Jacksonville-Houston starter is unresolved, so that game's price is not settled.",
    "sources": [
     {
-     "label": "NBC Sports",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win"
-    },
-    {
-     "label": "Reuters",
-     "url": "https://www.reuters.com/sports/jaguars-qb-trevor-lawrence-enters-concussion-protocol-postgame--flm-2026-12-15/"
+     "label": "Florida Times-Union",
+     "url": "https://www.jacksonville.com/story/sports/nfl/jaguars/2026/12/15/jacksonville-jaguars-trevor-lawrence-nfl-monday-night-football-pittsburgh-steelers/93244339007/"
     }
    ]
   },
   {
-   "evidence_id": "ev-board-2026-12-15-am",
+   "evidence_id": "ev-injuries-2026-12-15-pm",
+   "category": "injury",
+   "verification": "REPORTED",
+   "fact": "Tuesday reports: San Francisco WR Mike Evans (Achilles) and WR Deebo Samuel Sr. (shoulder) limited, CB Deommodore Lenoir (knee) did not practice with a chance to play Thursday; Chargers S Derwin James Jr. (hamstring) practice window opened and estimated limited Monday, LB Daiyan Henley (knee) and RB Kimani Vidal (knee) estimated non-participants. Philadelphia placed OLB Jonathan Greenard (ankle) and OLB Jalyx Hunt (hand) on injured reserve Tuesday and signed A.J. Epenesa. New England QB Tommy DeVito (ribs) did not practice Tuesday with Behren Morton next if he cannot play Monday at Kansas City; Kansas City QB Patrick Mahomes (left hamstring) is to be determined after saying he expects to be ready.",
+   "interpretation": "Thursday designations Wednesday and practice reports will settle most of these; the Monday QB picture is DeVito's ribs against Mahomes's hamstring.",
+   "sources": [
+    {
+     "label": "NBC Sports Bay Area",
+     "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/deommodore-lenoir-knee-injury-update/1988877/"
+    },
+    {
+     "label": "Los Angeles Chargers",
+     "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+    },
+    {
+     "label": "Philadelphia Eagles",
+     "url": "https://www.philadelphiaeagles.com/news/eagles-sign-olb-a-j-epenesa-place-olb-jonathan-greenard-and-olb-jalyx-hunt-on-injured-reserve"
+    },
+    {
+     "label": "DraftKings Network",
+     "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+    }
+   ]
+  },
+  {
+   "evidence_id": "ev-weather-2026-12-15-pm",
+   "category": "weather",
+   "verification": "OFFICIAL",
+   "fact": "NWS hourly forecast read Tuesday evening: Philadelphia Saturday 5:00 p.m. ET about 41F, mostly sunny, calm wind, 0% precipitation; Buffalo Saturday 8:00 p.m. ET about 31F, mostly cloudy, wind 2 mph, 6% precipitation chance.",
+   "interpretation": "Cold and calm for both Saturday outdoor games on the current forecast; recheck closer to kickoff.",
+   "sources": [
+    {
+     "label": "National Weather Service, Philadelphia",
+     "url": "https://api.weather.gov/gridpoints/PHI/50,76/forecast/hourly"
+    },
+    {
+     "label": "National Weather Service, Buffalo",
+     "url": "https://api.weather.gov/gridpoints/BUF/39,42/forecast/hourly"
+    }
+   ]
+  },
+  {
+   "evidence_id": "ev-board-2026-12-15-pm",
    "category": "app_cards",
    "verification": "INTERNAL_CANONICAL",
-   "fact": "Live app checked twice this morning (observed 2026-12-15T12:09:22Z): board still Week 14, all 15 games lack a provider event/market board, Hit Rate/Balanced/Value all NO_PLAY with no selection, price or play-through. Week 14 expected starters still listed, including Trevor Lawrence for Jacksonville.",
-   "interpretation": "The board has not flipped to Week 15; there are no cards today and the Lawrence news is not reflected yet.",
+   "fact": "Live app read after the evening refresh (generated 2026-12-16T00:09:27Z): board flipped to Week 15, 16 games, FRESH. Hit Rate: Denver moneyline -260 FanDuel at Las Vegas, play-through -269, BET. Balanced: Indianapolis moneyline -104 DraftKings at Tennessee, play-through -107, BET. Value: Indianapolis +1.5 at -120 FanDuel, play-through +1.5 at -123, BET. Model expected margin Indianapolis by about 1.1 at Tennessee. Expected starters include Trevor Lawrence for Jacksonville at Houston (not updated for protocol news), Brock Purdy/Justin Herbert Thursday, Sam Darnold/Joe Milton Saturday in Philadelphia, Anthony Richardson Sr./Cam Ward in Tennessee, Tommy DeVito/Patrick Mahomes Monday. Board market: Houston -3.5, San Francisco -10.5 on DraftKings and FanDuel.",
+   "interpretation": "All three lanes have supported picks tonight; Balanced and Value are the same Indianapolis opinion two ways; the Lawrence starter listing lags the news.",
    "sources": [
     {
      "label": "NFL EDGE app",
@@ -243,11 +325,11 @@
    ]
   },
   {
-   "evidence_id": "ev-market-2026-12-15-am",
+   "evidence_id": "ev-market-2026-12-15-pm",
    "category": "market",
    "verification": "REPORTED",
-   "fact": "DraftKings lines via ESPN scoreboard, shadow-tracked daily: Jacksonville at Houston was Jacksonville -3, total 47.5 on Monday morning (2026-12-14 snapshot) and is Houston -1.5, total 45.5 this morning. San Francisco at Los Angeles Chargers was SF -13.5 over the weekend, -12.5 Monday morning, and is SF -11.5, total 49.5 this morning.",
-   "interpretation": "The Jacksonville-Houston favorite flipped after Monday night; Thursday's favorite eased. Movement context only, not picks; the app board has not caught up.",
+   "fact": "DraftKings lines via ESPN scoreboard, shadow-tracked: Jacksonville at Houston was Jacksonville -3, total 47.5 Monday morning; Houston -1.5, total 45.5 Tuesday morning; Houston -3.5, total 42.5 Tuesday evening. San Francisco at Los Angeles Chargers was SF -13.5 over the weekend, -11.5 Tuesday morning, -10.5 Tuesday evening, total 50.5.",
+   "interpretation": "Houston steamed through the Lawrence news while Thursday's favorite eased; movement context only, not picks.",
    "sources": [
     {
      "label": "ESPN scoreboard (DraftKings lines)",
