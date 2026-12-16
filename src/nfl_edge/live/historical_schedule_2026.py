@@ -13,17 +13,24 @@ from collections.abc import Callable
 from functools import cache
 from pathlib import Path
 
+from .binary_totals_v1 import surface_class
 from .nflverse_2026_identity import (
-    NFLVerse2026IdentityError, canonical_game_id, canonical_schedule_game_id,
+    NFLVerse2026IdentityError,
+    canonical_game_id,
+    canonical_schedule_game_id,
 )
 from .schedule_materializer_2026 import (
-    NFLVERSE_GAMES_URL, ScheduleMaterializationError, _kickoff_utc, _required, _roof, _utc,
+    NFLVERSE_GAMES_URL,
+    ScheduleMaterializationError,
+    _kickoff_utc,
+    _required,
+    _roof,
+    _utc,
     build_week_schedule,
 )
 from .schedule_verification_2026 import ScheduleVerificationError, historical_kickoff_evidence
 from .surface_authority_2026 import game_context
 from .surface_evidence_2026 import KNOWN_SURFACES
-from .binary_totals_v1 import surface_class
 
 SURFACE_RECOVERY_SCHEMA = 'NFL_EDGE_EXACT_GAME_CHECKPOINT_SURFACE_V1'
 SCHEMA = 'NFL_EDGE_HISTORICAL_SCHEDULE_CHECKPOINT_V1'
@@ -45,13 +52,34 @@ def sha(payload):
 
 def source_rows(rows, week, *, binary=False):
     fields = FIELDS + BINARY_CONTEXT_FIELDS if binary else FIELDS
-    return [{k: r.get(k) for k in fields} for r in rows
+    # Preserve a supplied independent event binding even on legacy (non-binary)
+    # checkpoints. Rows without the column keep their historical byte contract.
+    return [{**{k: r.get(k) for k in fields}, **({'espn': r['espn']} if not binary and 'espn' in r else {})}
+            for r in rows
             if str(r.get('season')) == '2026' and str(r.get('week')) == str(week) and r.get('game_type') == 'REG']
 
 
+def _require_settled_schedule(payload):
+    from .schedule_2026 import LiveScheduleError, validate_schedule
+    fields = ("scheduled_start_utc", "surface", "away_rest", "home_rest", "roof_structure")
+    if payload.get('input_failures') or any(
+        game.get(field) is None for game in payload.get('games', []) for field in fields
+    ) or any(game.get('roof_type') is None and game.get('roof_structure') != 'RETRACTABLE'
+             for game in payload.get('games', [])):
+        # Unknown actual position is valid for a known retractable structure;
+        # it is not degraded roof identity and retains the frozen scenario path.
+        raise HistoricalScheduleError('degraded schedule cannot become settled historical evidence')
+    try:
+        validate_schedule(payload)
+    except LiveScheduleError as exc:
+        raise HistoricalScheduleError(f'invalid historical schedule: {exc}') from exc
+
+
 def checkpoint(rows, payload):
+    _require_settled_schedule(payload)
     return {'schema_version': SCHEMA, 'source_url': NFLVERSE_GAMES_URL,
-            'source_rows': source_rows(rows, payload['week'], binary='surface_authority' in payload), 'schedule': payload}
+            'source_rows': source_rows(rows, payload['week'], binary='surface_authority' in payload),
+            'schedule': payload}
 
 
 def _load_bundle(directory, ref, week):
@@ -61,6 +89,7 @@ def _load_bundle(directory, ref, week):
     if sha(bundle) != ref or bundle.get('schema_version') != SCHEMA or bundle.get('source_url') != NFLVERSE_GAMES_URL:
         raise HistoricalScheduleError(f'Week {week}: checkpoint integrity/provenance mismatch')
     payload = bundle['schedule']
+    _require_settled_schedule(payload)
     if payload.get('season') != 2026 or payload.get('week') != week:
         raise HistoricalScheduleError(f'Week {week}: checkpoint identity mismatch')
     origin = bundle.get('archive_provenance')
@@ -148,6 +177,7 @@ def _checkpoint_surface(bundle, ref, row, game_id, observed, reviewed):
 
 def _replay(root, bundle):
     payload = bundle['schedule']
+    _require_settled_schedule(payload)
     week = payload['week']
     observed = payload['verified_at_utc']
     refs = {}
@@ -272,6 +302,8 @@ def reuse(
         directory = REVIEWED_ROOT
     bundle = _load_bundle(directory, ref, week)
     payload = bundle['schedule']
+    if payload.get('input_failures'):
+        raise HistoricalScheduleError(f'Week {week}: quarantined context is not settled evidence')
     archived = bundle['source_rows']
     binary_records = payload.get('surface_authority')
     current = source_rows(rows, week, binary=binary_records is not None)

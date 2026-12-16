@@ -720,7 +720,10 @@ def test_partial_gap_audit_matches_production_and_offline_preprovider(
         monkeypatch.setattr(caller, "load_overrides", lambda path: {})
         monkeypatch.setattr(caller, "SleeperExpectedQBResolver", lambda *args, **kwargs: object())
         monkeypatch.setattr(caller, "score_week", lambda **kwargs: football)
-        monkeypatch.setattr(caller, "load_entering_2026_product_state", lambda path: {"value_state": ValueSelectorState()})
+        monkeypatch.setattr(
+            caller, "load_entering_2026_product_state", lambda path: {"value_state": ValueSelectorState()}
+        )
+    monkeypatch.setattr(refresh, "prepare_week", lambda **kw: {"state": advanced})
     monkeypatch.setattr(refresh, "_validate_sleeper", lambda config: sleeper)
     monkeypatch.setattr(refresh, "_validate_football", lambda path: football)
     monkeypatch.setattr(preprovider, "SleeperQBSource", SimpleNamespace(load=lambda *args, **kwargs: sleeper))

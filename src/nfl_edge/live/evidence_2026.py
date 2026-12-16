@@ -437,7 +437,8 @@ def _materialize_settled_evidence(
 
     surface_recoveries = []
     schedules = {}
-    bundles = {active_week: checkpoint(rows, active)}
+    # Degraded active context is display-only, never reusable historical evidence.
+    bundles = {} if active.get("input_failures") else {active_week: checkpoint(rows, active)}
     decisions = []
     # One bounded request per distinct disputed historical week per materialization.
     acquire_espn = lru_cache(maxsize=17)(acquire_espn_evidence) if verify_historical_kickoffs else None

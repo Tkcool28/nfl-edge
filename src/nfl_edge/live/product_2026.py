@@ -718,9 +718,9 @@ def build_product_snapshot(
                 "week": week,
                 "home_team": str(source["home_team"]),
                 "away_team": str(source["away_team"]),
-                "kickoff_at_utc": str(source["kickoff_at_utc"]),
+                "kickoff_at_utc": source["kickoff_at_utc"],
                 "game_status": (
-                    "PREGAME"
+                    "KICKOFF_UNCERTAIN" if source["kickoff_at_utc"] is None else "PREGAME"
                     if _parse_utc(generated) < _parse_utc(str(source["kickoff_at_utc"]))
                     else "IN_PROGRESS"
                 ),
@@ -732,7 +732,9 @@ def build_product_snapshot(
                 "football_outputs": outputs,
                 "warnings": (
                     ["Already-started game excluded from pregame market processing."]
-                    if gid in excluded else _game_warnings(board_for_game, xgb)
+                    if gid in excluded else _game_warnings(board_for_game, xgb) + [
+                        warning for output in source["football_outputs"].values()
+                        if output.get("status") == "QUARANTINED" for warning in output["warnings"]]
                 ),
             }
         )

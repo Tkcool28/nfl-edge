@@ -66,7 +66,10 @@ def _canonical_team(row: Mapping[str, Any], field: str) -> str:
 def _integer(row: Mapping[str, Any], field: str) -> int:
     value = _required(row, field)
     try:
-        return int(float(value))
+        number = float(value)
+        if not number.is_integer():
+            raise ValueError("not an integral value")
+        return int(number)
     except ValueError as exc:
         raise ScheduleMaterializationError(f"invalid integer {field}={value!r}") from exc
 
@@ -117,6 +120,7 @@ def build_week_schedule(
     observed_at_utc: str,
     resolve_surface: SurfaceResolver | None = None,
     resolve_binary_surface: BinarySurfaceResolver | None = None,
+    isolate_game_inputs: bool = False,
 ) -> dict[str, Any]:
     _utc(observed_at_utc)
     selected = [
@@ -132,18 +136,56 @@ def build_week_schedule(
     games: list[dict[str, Any]] = []
     surface_recoveries: list[dict[str, Any]] = []
     binary_records: dict[str, Any] = {}
+    input_failures: dict[str, Any] = {}
+    source_gamedays = {}
+    source_contexts = {}
+    from .input_isolation_2026 import failure
     for row in selected:
         away = _canonical_team(row, "away_team")
         home = _canonical_team(row, "home_team")
         game_id = f"{season}_{week:02d}_{away}_{home}"
-        if resolve_binary_surface is not None:
-            from .surface_authority_2026 import SurfaceAuthorityError
+        if "game_id" in row:
+            from .nflverse_2026_identity import canonical_game_id
             try:
+                source_id = canonical_game_id(row["game_id"])
+            except NFLVerse2026IdentityError as exc:
+                raise ScheduleMaterializationError(f"source matchup identity mismatch: {exc}") from exc
+            if source_id != game_id:
+                raise ScheduleMaterializationError("source matchup identity mismatch")
+        location = _required(row, "location").lower()
+        if location not in {"home", "neutral"}:
+            raise ScheduleMaterializationError(f"{game_id}: unknown site configuration {location!r}")
+        kickoff = None
+        if isolate_game_inputs:
+            try:
+                kickoff = _kickoff_utc(row)
+            except ScheduleMaterializationError as exc:
+                kickoff = None
+                input_failures.setdefault(game_id, []).append(failure(
+                    "KICKOFF_UNCERTAIN", detail=str(exc),
+                    source_value={k: row.get(k) for k in ("gameday", "gametime")}))
+                try:
+                    source_gamedays[game_id] = datetime.strptime(str(row.get("gameday")), "%Y-%m-%d").date().isoformat()
+                except ValueError:
+                    source_gamedays[game_id] = None
+        if resolve_binary_surface is not None:
+            from .surface_authority_2026 import SurfaceGameInputError
+            try:
+                if game_id in source_gamedays and source_gamedays[game_id] is None:
+                    raise SurfaceGameInputError(f"{game_id}: surface effective date unresolved")
                 decision = resolve_binary_surface(row, game_id)
-            except (SurfaceAuthorityError, NFLVerse2026IdentityError, KeyError, TypeError, ValueError) as exc:
-                raise ScheduleMaterializationError(str(exc)) from exc
-            binary_records[game_id] = decision
-            surface = decision["surface_class"]
+            except SurfaceGameInputError as exc:
+                if not isolate_game_inputs:
+                    raise ScheduleMaterializationError(str(exc)) from exc
+                input_failures.setdefault(game_id, []).append(failure(
+                    "SURFACE_AUTHORITY_UNRESOLVED", detail=str(exc), source_value=row.get("surface")))
+                from .active_input_recovery_2026 import source_context
+                source_contexts[game_id] = source_context(
+                    {**row, "game_id": row.get("game_id", game_id)}, observed_at_utc)
+                surface = None
+            else:
+                binary_records[game_id] = decision
+                surface = decision["surface_class"]
         else:
             try:
                 recovered = recover_missing_surface(row, canonical_game_id=game_id)
@@ -156,26 +198,49 @@ def build_week_schedule(
             else:
                 surface, provenance = recovered
                 surface_recoveries.append(provenance)
-        roof_type, roof_structure = _roof(row)
-        location = str(row.get("location") or "").strip().lower()
+        if not isolate_game_inputs:
+            kickoff = _kickoff_utc(row)
+        rest = {}
+        for field in ("away_rest", "home_rest"):
+            try:
+                value = _integer(row, field)
+                if value < 0:
+                    raise ScheduleMaterializationError(f"invalid {field}")
+                rest[field] = value
+            except ScheduleMaterializationError:
+                if not isolate_game_inputs:
+                    raise
+                rest[field] = None
+        if any(value is None for value in rest.values()):
+            input_failures.setdefault(game_id, []).append(failure(
+                "REST_INPUT_INVALID", detail="Missing or invalid pregame rest",
+                source_value={field: row.get(field) for field in rest}))
+        try:
+            roof_type, roof_structure = _roof(row)
+        except ScheduleMaterializationError as exc:
+            if not isolate_game_inputs:
+                raise
+            roof_type, roof_structure = None, None
+            input_failures.setdefault(game_id, []).append(failure(
+                "ROOF_INPUT_INVALID", detail=str(exc), source_value=row.get("roof")))
         games.append(
             {
                 "game_id": game_id,
                 "away_team": away,
                 "home_team": home,
-                "scheduled_start_utc": _kickoff_utc(row),
+                "scheduled_start_utc": kickoff,
                 "neutral_site": location == "neutral",
                 "venue": _required(row, "stadium"),
                 "venue_id": _required(row, "stadium_id"),
-                "away_rest": _integer(row, "away_rest"),
-                "home_rest": _integer(row, "home_rest"),
+                "away_rest": rest["away_rest"],
+                "home_rest": rest["home_rest"],
                 "surface": surface,
                 "roof_type": roof_type,
                 "roof_structure": roof_structure,
                 "context_source_at_utc": observed_at_utc,
             }
         )
-    games.sort(key=lambda game: (game["scheduled_start_utc"], game["game_id"]))
+    games.sort(key=lambda game: (game["scheduled_start_utc"] or "9999", game["game_id"]))
 
     payload = {
         "schema_version": "nfl-edge-live-schedule-v1",
@@ -193,10 +258,16 @@ def build_week_schedule(
         "market_fields_consumed": [],
         "games": games,
     }
+    if source_gamedays:
+        payload["source_gamedays"] = source_gamedays
     if surface_recoveries:
         payload["surface_recovery"] = surface_recoveries
-    if binary_records:
+    if resolve_binary_surface is not None:
         payload["surface_authority"] = binary_records
+    if input_failures:
+        payload["input_failures"] = input_failures
+    if source_contexts:
+        payload["source_context"] = source_contexts
     try:
         return validate_schedule(payload)
     except LiveScheduleError as exc:
@@ -237,8 +308,17 @@ def choose_active_schedule(
     for week, week_rows in by_week.items():
         # Only kickoff coordinates are needed to locate the Tuesday boundary.
         # Surface, rest, roof and venue are validated for the selected week.
-        first_kickoff = min(_utc(_kickoff_utc(row)) for row in week_rows)
-        local = first_kickoff.astimezone(DENVER)
+        # Date-level source coordinates establish the shared weekly boundary;
+        # they are never substituted for an unknown kickoff timestamp.
+        days = []
+        for row in week_rows:
+            try:
+                days.append(datetime.strptime(str(row.get("gameday")), "%Y-%m-%d").date())
+            except ValueError:
+                continue
+        if not days:
+            raise ScheduleMaterializationError(f"Week {week}: cannot establish shared active-week boundary")
+        local = datetime.combine(min(days), ROLLOVER_LOCAL_TIME, tzinfo=DENVER)
         days_since_tuesday = (local.weekday() - 1) % 7
         rollover_date = (local - timedelta(days=days_since_tuesday)).date()
         rollover = datetime.combine(
@@ -260,6 +340,7 @@ def choose_active_schedule(
         observed_at_utc=observed_at_utc,
         resolve_surface=resolve_surface,
         resolve_binary_surface=resolve_binary_surface,
+        isolate_game_inputs=True,
     )
 
 def fetch_nflverse_rows(*, session: requests.Session | None = None) -> list[dict[str, str]]:

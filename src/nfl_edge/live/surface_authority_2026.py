@@ -19,6 +19,10 @@ class SurfaceAuthorityError(ValueError):
     """A surface decision cannot be made for the supplied game/configuration."""
 
 
+class SurfaceGameInputError(SurfaceAuthorityError):
+    """Identified game's unresolved venue/configuration; not shared registry corruption."""
+
+
 def _name(value):
     return " ".join(str(value or "").casefold().split())
 
@@ -87,7 +91,7 @@ class SurfaceAuthority:
     def _applicable(self, row, context):
         gid, gameday = context["game_id"], context["gameday"]
         if not self.data["season_from"] <= gameday <= self.data["season_through"]:
-            raise SurfaceAuthorityError(f"{gid}: outside verified regular-season scope")
+            raise SurfaceGameInputError(f"{gid}: outside verified regular-season scope")
         vid, name = context["venue_id"], _name(context["venue_name"])
         known = self.games.get(gid)
         if known:
@@ -95,10 +99,11 @@ class SurfaceAuthority:
             venue = self.venues[key]
             observed_pair = vid == known["venue_id"] and name == _name(known["venue_name"])
             alias_pair = vid in venue["nflverse_ids"] and name in map(_name, venue["aliases"])
+            if row.get("espn") and str(row["espn"]) != known["espn_event_id"]:
+                raise SurfaceAuthorityError(f"{gid}: source event identity mismatch")
             if (known["gameday"] != gameday or known["neutral"] != context["neutral"]
-                    or not (observed_pair or alias_pair)
-                    or (row.get("espn") and str(row["espn"]) != known["espn_event_id"])):
-                raise SurfaceAuthorityError(f"{gid}: changed date, venue, event, or site configuration")
+                    or not (observed_pair or alias_pair)):
+                raise SurfaceGameInputError(f"{gid}: changed date, venue, event, or site configuration")
         else:
             matches = [(key, venue) for key, venue in self.venues.items()
                        if vid in venue["nflverse_ids"] and name in map(_name, venue["aliases"])]
@@ -107,23 +112,23 @@ class SurfaceAuthority:
                 # ambiguous, even if the upstream surface field is populated.
                 if any(vid in v["nflverse_ids"] or name in map(_name, v["aliases"])
                        for v in self.venues.values()):
-                    raise SurfaceAuthorityError(f"{gid}: mismatched physical stadium alias or source ID")
+                    raise SurfaceGameInputError(f"{gid}: mismatched physical stadium alias or source ID")
                 return None, None, known
             if len(matches) != 1:
-                raise SurfaceAuthorityError(f"{gid}: ambiguous physical stadium")
+                raise SurfaceGameInputError(f"{gid}: ambiguous physical stadium")
             key, venue = matches[0]
         if any(str(row.get("espn_venue_id") or "") == str(v["espn_venue_id"])
                for v in self.data["inactive_venues"]):
-            raise SurfaceAuthorityError(f"{gid}: inactive physical stadium ID")
+            raise SurfaceGameInputError(f"{gid}: inactive physical stadium ID")
         if key == "nfl-venue-highmark-stadium-new-2026" and not known:
             if name != "new highmark stadium" and str(row.get("espn_venue_id")) != venue["espn_venue_id"]:
-                raise SurfaceAuthorityError(f"{gid}: old/new Buffalo stadium requires an exact identity")
+                raise SurfaceGameInputError(f"{gid}: old/new Buffalo stadium requires an exact identity")
         if ((venue["effective_from"] and gameday < venue["effective_from"])
                 or (venue["effective_until"] and gameday >= venue["effective_until"])
                 or (context["configuration"] and context["configuration"] != venue["configuration"])):
-            raise SurfaceAuthorityError(f"{gid}: changed or out-of-scope NFL configuration")
+            raise SurfaceGameInputError(f"{gid}: changed or out-of-scope NFL configuration")
         if (venue["scope"] == "exact_only" or context["neutral"]) and not (known and known["exact_sources"]):
-            raise SurfaceAuthorityError(f"{gid}: special or neutral-site game requires exact configuration evidence")
+            raise SurfaceGameInputError(f"{gid}: special or neutral-site game requires exact configuration evidence")
         return key, venue, known
 
     def resolve(self, row, game_id, observed_at_utc, *, checkpoint=None):
@@ -144,7 +149,7 @@ class SurfaceAuthority:
         elif season_default and venue["scope"] == "domestic_regular" and not context["neutral"]:
             resolved, basis, refs = venue["surface_class"], "season_venue", season_default
         elif venue and (venue["scope"] == "exact_only" or context["neutral"]):
-            raise SurfaceAuthorityError(f"{game_id}: exact NFL configuration evidence unavailable as of capture")
+            raise SurfaceGameInputError(f"{game_id}: exact NFL configuration evidence unavailable as of capture")
         else:
             saved = checkpoint(row, game_id) if checkpoint else None
             if saved is not None:
@@ -153,7 +158,7 @@ class SurfaceAuthority:
                 resolved, basis, refs = upstream, "nflverse", []
             else:
                 status = "missing" if not str(original or "").strip() else "unrecognized"
-                raise SurfaceAuthorityError(
+                raise SurfaceGameInputError(
                     f"{game_id}: unresolved venue or {status} surface; independent verification required"
                 )
             if resolved is None:

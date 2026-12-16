@@ -406,7 +406,7 @@ def reconcile_market_kickoffs(
     for game in revised["games"]:
         if game["game_id"] in kickoffs:
             game["scheduled_start_utc"] = kickoffs[game["game_id"]]
-    revised["games"].sort(key=lambda game: (_parse_utc(game["scheduled_start_utc"]), game["game_id"]))
+    revised["games"].sort(key=lambda game: (game["scheduled_start_utc"] or "9999", game["game_id"]))
     if rollover_at_utc(revised) != rollover_at_utc(schedule):
         return schedule, {**report, "status": "ACTIVE_WEEK_BOUNDARY_CHANGED"}
     slate = [(game["game_id"], game["scheduled_start_utc"]) for game in revised["games"]]
@@ -431,3 +431,9 @@ def reconcile_market_kickoffs(
                 raise ScheduleVerificationError(f"missing persisted active kickoff evidence for {gid}")
             row["verification_record_sha256"] = stored[1]
     return revised, {**report, "status": "KICKOFF_CONFIRMED"}
+
+
+def reconcile_live_game_inputs(schedule, events, **kwargs):
+    """Active-only recovery; historical reconciliation remains strict."""
+    from .active_input_recovery_2026 import reconcile_active_kickoffs
+    return reconcile_active_kickoffs(schedule, events, **kwargs)
