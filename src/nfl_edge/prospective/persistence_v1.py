@@ -338,6 +338,18 @@ def finalize_ready_weeks(
         if not publications:
             continue
         season, week = int(publications[0]["season"]), int(publications[0]["week"])
+        latest = max(publications, key=lambda row: (
+            parse_utc(row["product_generated_at_utc"]), parse_utc(row["published_at_utc"])
+        ))
+        if latest.get("creation_provenance", {}).get("kickoff_boundary_status") == "INCOMPLETE_KICKOFF_UNCERTAIN":
+            pending.append({
+                "season": season,
+                "week": week,
+                "week_last_kickoff_at_utc": None,
+                "reason": "INCOMPLETE_KICKOFF_UNCERTAIN",
+                "unknown_kickoff_game_ids": latest["creation_provenance"]["unknown_kickoff_game_ids"],
+            })
+            continue
         boundaries = [
             str(row["source_week_last_kickoff_at_utc"])
             for row in publications

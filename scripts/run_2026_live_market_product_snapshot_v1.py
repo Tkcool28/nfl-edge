@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Acquire/replay an active 2026 week and materialize NFL_EDGE_PRODUCT_API_V1.
+"""Acquire/replay an active 2026 week and materialize NFL_EDGE_PRODUCT_API_V2.
 
 Ordinary invocation is replay-only. A billable The Odds API request is possible
 only with the explicit --live flag and is exactly one bounded HTTP attempt.
@@ -115,7 +115,7 @@ def main() -> int:
     if first_proof != second_proof:
         raise RuntimeError("deterministic product replay failed: proof objects differ")
 
-    product_path = args.output_dir / "NFL_EDGE_PRODUCT_API_V1.json"
+    product_path = args.output_dir / "NFL_EDGE_PRODUCT_API_V2.json"
     product_path.write_bytes(first_bytes)
     proof = {
         **first_proof,

@@ -1,4 +1,4 @@
-"""Atomic publication utility for NFL_EDGE_PRODUCT_API_V1 snapshots.
+"""Atomic publication utility for explicitly versioned product snapshots.
 
 Publication is fail-closed: validate first, persist an immutable snapshot, fsync,
 then atomically replace the latest pointer.  A failed candidate never replaces

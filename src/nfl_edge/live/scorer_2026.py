@@ -10,7 +10,8 @@ from typing import Any, Mapping
 
 import polars as pl
 
-from nfl_edge.contracts.common_v1 import MODEL_OUTPUT_STATUSES, SUPPORT_STATES
+from nfl_edge.contracts.common_v1 import MODEL_OUTPUT_STATUSES as V1_MODEL_OUTPUT_STATUSES
+from nfl_edge.contracts.common_v1 import SUPPORT_STATES
 from nfl_edge.contracts.runtime_interfaces_v1 import LiveScorerRequest
 from nfl_edge.features.pipeline import FeatureInputs
 from nfl_edge.live.binary_totals_v1 import BINARY_TOTALS_VERSION
@@ -35,6 +36,7 @@ from nfl_edge.live.sleeper_qb import SleeperExpectedQBResolver
 from nfl_edge.live.state_2026 import Entering2026FootballState, bootstrap_entering_2026_state
 from nfl_edge.live.totals_features import materialize_live_totals_feature_block
 
+MODEL_OUTPUT_STATUSES = V1_MODEL_OUTPUT_STATUSES | {"QUARANTINED"}
 SNAPSHOT_SCHEMA = "NFL_EDGE_LIVE_FOOTBALL_SNAPSHOT_V1"
 MODEL_VERSIONS = {
     "qb_elo": "qb-elo-v1.0.0",

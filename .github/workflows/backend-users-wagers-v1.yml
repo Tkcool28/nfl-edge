@@ -110,7 +110,8 @@ jobs:
             tests/backend \
             tests/news \
             tests/contracts/test_live_product_backend_contract_v1.py \
-            tests/contracts/test_live_product_backend_contract_v1_final_review.py
+            tests/contracts/test_live_product_backend_contract_v1_final_review.py \
+            tests/contracts/test_product_api_version_migration.py
 
       - name: Re-run live product fixture gates at zero credits
         run: |

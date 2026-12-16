@@ -166,8 +166,6 @@ def _validate_model_output(value: Any, path: str) -> None:
     has_roof_fields = bool(set(obj) & _ROOF_SCENARIO_OUTPUT_FIELDS)
     is_pending_roof = status_value == "AVAILABLE_WITH_ROOF_SCENARIOS"
     is_resolved_roof = status_value == "AVAILABLE" and has_roof_fields
-    if status_value == "QUARANTINED":
-        fields |= {"reason_codes", "input_dependencies"}
     if is_pending_roof:
         required_keys = fields | _ROOF_SCENARIO_OUTPUT_FIELDS
     elif is_resolved_roof:
@@ -184,15 +182,6 @@ def _validate_model_output(value: Any, path: str) -> None:
         raise ContractValidationError(f"{path}.prediction is required when status=AVAILABLE")
     if obj["prediction"] is not None:
         require_number(obj["prediction"], f"{path}.prediction")
-    if status == "QUARANTINED":
-        from nfl_edge.live.input_isolation_2026 import DEPENDENCIES
-        codes = obj["reason_codes"]
-        if (obj["prediction"] is not None or obj["support"] != "UNSUPPORTED"
-                or not isinstance(codes, list) or not codes
-                or any(code not in DEPENDENCIES for code in codes)
-                or codes != sorted(set(codes))
-                or obj["input_dependencies"] != sorted({DEPENDENCIES[code][0] for code in codes})):
-            raise ContractValidationError(f"{path} invalid quarantine state")
     if is_pending_roof:
         if obj["prediction"] is not None or obj["support"] != "PARTIAL":
             raise ContractValidationError(
@@ -217,9 +206,7 @@ def _validate_model_output(value: Any, path: str) -> None:
         if selected != expected_selected:
             raise ContractValidationError(f"{path}.roof_selected_scenario must match resolved roof status")
         open_probability = validate_probability(obj["xgboost_open_probability"], f"{path}.xgboost_open_probability")
-        closed_probability = validate_probability(
-            obj["xgboost_closed_probability"], f"{path}.xgboost_closed_probability"
-        )
+        closed_probability = validate_probability(obj["xgboost_closed_probability"], f"{path}.xgboost_closed_probability")
         selected_probability = open_probability if selected == "open" else closed_probability
         if obj["prediction"] != selected_probability:
             raise ContractValidationError(f"{path}.prediction must equal the selected resolved roof scenario")
@@ -239,14 +226,7 @@ def validate_game(value: Any, path: str = "game") -> None:
         raise ContractValidationError(f"{path}.week must be a positive integer")
     require_string(obj["home_team"], f"{path}.home_team")
     require_string(obj["away_team"], f"{path}.away_team")
-    if obj["kickoff_at_utc"] is None:
-        if (obj["game_status"] != "KICKOFF_UNCERTAIN" or any(
-            output.get("status") != "QUARANTINED" or "KICKOFF_UNCERTAIN" not in output.get("reason_codes", [])
-            for model, output in obj["football_outputs"].items()
-            if model in {"qb_elo", "xgboost_v2", "expected_margin", "ridge_totals_r4"})):
-            raise ContractValidationError(f"{path}: null kickoff requires quarantined models")
-    else:
-        validate_utc_timestamp(obj["kickoff_at_utc"], f"{path}.kickoff_at_utc")
+    validate_utc_timestamp(obj["kickoff_at_utc"], f"{path}.kickoff_at_utc")
     validate_utc_timestamp(obj["updated_at_utc"], f"{path}.updated_at_utc")
     require_enum(obj["game_status"], GAME_STATUSES, f"{path}.game_status")
     if obj["venue"] is not None:

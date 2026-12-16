@@ -57,7 +57,22 @@ def require_prospective_kickoff_compatibility(
             raise ProspectiveCardError("prospective publication season or week differs from active schedule")
         for lane_key, lane in publication["lanes"].items():
             game_id = lane.get("game_id")
-            if game_id is None or game_id in unknown:
+            if game_id is None:
+                continue
+            if lane.get("kickoff_at_utc", "MISSING") is None:
+                provenance = publication.get("creation_provenance", {})
+                if (
+                    provenance.get("kickoff_boundary_status") != "INCOMPLETE_KICKOFF_UNCERTAIN"
+                    or game_id not in provenance.get("unknown_kickoff_game_ids", [])
+                    or lane.get("state") == "BET"
+                    or lane.get("recommended_units") != 0
+                    or game_id not in set(game_ids)
+                ):
+                    raise ProspectiveCardError("invalid null kickoff in immutable prospective lane")
+                # Non-actionable unknown-time evidence is not a known kickoff
+                # assertion and must never become pregame coverage after recovery.
+                continue
+            if game_id in unknown:
                 continue
             if game_id not in kickoffs or parse_utc(lane["kickoff_at_utc"]) != kickoffs[game_id]:
                 raise ProspectiveCardError(

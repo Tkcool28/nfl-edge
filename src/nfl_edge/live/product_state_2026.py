@@ -845,6 +845,7 @@ def _final_pregame_selector_rows(
 
         seen_games: set[str] = set()
         valid_games = True
+        proof_candidates: dict[str, tuple[datetime, str, list[dict[str, Any]]]] = {}
         for game in games:
             if not isinstance(game, Mapping):
                 valid_games = False
@@ -856,6 +857,19 @@ def _final_pregame_selector_rows(
             seen_games.add(gid)
             if week == 9 and gid not in required_game_ids:
                 raise Entering2026ProductStateError(f"Week 9 selector game mismatch: {proof_path}")
+            if game.get("kickoff_at_utc", "MISSING") is None:
+                # This proof cannot establish pregame causality for this game.
+                # Never infer exclusion from a missing row or a parsing error.
+                if game.get("kickoff_exclusion_reason") != "KICKOFF_UNCERTAIN" or any(
+                    row.get("supported") is not False or row.get("raw_model_output") is not None
+                    for row in rows_by_game.get(gid, [])
+                ):
+                    valid_games = False
+                    break
+                continue
+            if game.get("kickoff_exclusion_reason") is not None:
+                valid_games = False
+                break
             try:
                 kickoff = _parse_utc(game["kickoff_at_utc"])
             except (KeyError, TypeError, ValueError, Entering2026ProductStateError):
@@ -866,15 +880,17 @@ def _final_pregame_selector_rows(
             if gid in cutoffs and captured >= cutoffs[gid]:
                 rejected.setdefault(gid, set()).add(proof_path.parents[1].name)
                 continue
-            candidate = (captured, str(proof_path), rows_by_game.get(gid, []))
-            previous = latest_by_game.get(gid)
-            if previous is None or candidate[:2] > previous[:2]:
-                latest_by_game[gid] = candidate
+            proof_candidates[gid] = (captured, str(proof_path), rows_by_game.get(gid, []))
 
-        if not valid_games:
+        if not valid_games or not rows_by_game.keys() <= seen_games:
             if week == 9:
                 raise Entering2026ProductStateError(f"Week 9 selector game identity is invalid: {proof_path}")
             continue
+        # Validate the entire proof before accepting any prefix of its board.
+        for gid, candidate in proof_candidates.items():
+            previous = latest_by_game.get(gid)
+            if previous is None or candidate[:2] > previous[:2]:
+                latest_by_game[gid] = candidate
 
     missing = sorted(required_game_ids.difference(latest_by_game))
     if missing:

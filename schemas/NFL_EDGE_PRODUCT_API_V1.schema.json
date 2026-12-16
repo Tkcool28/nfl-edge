@@ -57,9 +57,9 @@
           "type": "object"
         },
         "game_id": {"minLength": 1, "type": "string"},
-        "game_status": {"enum": ["SCHEDULED", "PREGAME", "IN_PROGRESS", "FINAL", "POSTPONED", "CANCELLED", "KICKOFF_UNCERTAIN"]},
+        "game_status": {"enum": ["SCHEDULED", "PREGAME", "IN_PROGRESS", "FINAL", "POSTPONED", "CANCELLED"]},
         "home_team": {"minLength": 1, "type": "string"},
-        "kickoff_at_utc": {"format": "date-time", "pattern": "Z$", "type": ["string", "null"]},
+        "kickoff_at_utc": {"format": "date-time", "pattern": "Z$", "type": "string"},
         "market_board": {
           "additionalProperties": false,
           "properties": {
@@ -157,27 +157,9 @@
     "model_output": {
       "oneOf": [
         {"$ref": "#/$defs/ordinary_model_output"},
-        {"$ref": "#/$defs/quarantined_model_output"},
         {"$ref": "#/$defs/pending_roof_model_output"},
         {"$ref": "#/$defs/resolved_roof_model_output"}
       ]
-    },
-    "quarantined_model_output": {
-      "additionalProperties": false,
-      "properties": {
-        "artifact_version": {"minLength": 1, "type": "string"},
-        "input_identity": {"minLength": 1, "type": "string"},
-        "prediction": {"const": null},
-        "status": {"const": "QUARANTINED"},
-        "support": {"const": "UNSUPPORTED"},
-        "warnings": {"items": {"type": "string"}, "type": "array"},
-        "reason_codes": {"type": "array", "minItems": 1, "uniqueItems": true,
-          "items": {"enum": ["SURFACE_AUTHORITY_UNRESOLVED", "REST_INPUT_INVALID", "ROOF_INPUT_INVALID", "KICKOFF_UNCERTAIN"]}},
-        "input_dependencies": {"type": "array", "minItems": 1, "uniqueItems": true,
-          "items": {"enum": ["surface", "rest", "roof", "kickoff"]}}
-      },
-      "required": ["status", "prediction", "support", "input_identity", "artifact_version", "warnings", "reason_codes", "input_dependencies"],
-      "type": "object"
     },
     "ordinary_model_output": {
       "additionalProperties": false,

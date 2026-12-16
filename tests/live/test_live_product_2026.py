@@ -7,7 +7,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
-from nfl_edge.contracts.product_api_v1 import validate_product_snapshot
+from nfl_edge.contracts.product_api import validate_product_snapshot
 from nfl_edge.live.markets_2026 import normalize_market_snapshot
 from nfl_edge.live.product_2026 import build_product_snapshot, product_snapshot_bytes
 from nfl_edge.live.product_state_2026 import (
@@ -19,7 +19,7 @@ from tests.live.odds_api_week1_fixture import build_synthetic_week1_response
 
 ROOT = Path(__file__).resolve().parents[2]
 SCHEDULE = ROOT / "data/live/2026/week1_schedule_v1.json"
-SCHEMA = ROOT / "schemas/NFL_EDGE_PRODUCT_API_V1.schema.json"
+SCHEMA = ROOT / "schemas/NFL_EDGE_PRODUCT_API_V2.schema.json"
 PREDICTION_AT = "2026-09-03T17:55:00Z"
 ACQUIRED_AT = "2026-09-03T18:00:00Z"
 
@@ -251,7 +251,8 @@ def test_week2_product_uses_week2_identity_and_preserves_pending_roof(tmp_path):
 
     assert product["season"] == 2026
     assert product["week"] == 2
-    assert product["product_version"] == "live-2026-week2-product-v1"
+    assert product["schema_version"] == "NFL_EDGE_PRODUCT_API_V2"
+    assert product["product_version"] == "live-2026-week2-product-v2"
     assert proof["selector_evidence"]["week"] == 2
     assert {row["week"] for row in proof["selector_evidence"]["rows"]} == {2}
     pending = [

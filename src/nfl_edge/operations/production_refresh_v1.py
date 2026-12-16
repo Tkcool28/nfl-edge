@@ -527,7 +527,7 @@ def run_refresh(config: RefreshConfig) -> tuple[RefreshOutcome, dict[str, Any]]:
                 if product_bytes != product_snapshot_bytes(replay) or proof != replay_proof:
                     raise RuntimeError("deterministic product replay failed")
                 validate_product_snapshot(product)
-                candidate_path = run_dir / "product" / "NFL_EDGE_PRODUCT_API_V1.json"
+                candidate_path = run_dir / "product" / "NFL_EDGE_PRODUCT_API_V2.json"
                 candidate_path.parent.mkdir(parents=True, exist_ok=True)
                 candidate_path.write_bytes(product_bytes)
                 proof_payload = {

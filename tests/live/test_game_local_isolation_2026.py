@@ -471,7 +471,7 @@ def test_product_selector_api_contract_deny_quarantined_models(code, all_games):
         root=ROOT, football_snapshot=football, market_snapshot=market, decision_state=state
     )
     assert product_snapshot_bytes(first) == product_snapshot_bytes(second)
-    Draft202012Validator(json.loads((ROOT / "schemas/NFL_EDGE_PRODUCT_API_V1.schema.json").read_text())).validate(first)
+    Draft202012Validator(json.loads((ROOT / "schemas/NFL_EDGE_PRODUCT_API_V2.schema.json").read_text())).validate(first)
     assert len(first["games"]) == 16
     for game in first["games"]:
         if game["game_id"] in affected_ids:
@@ -513,6 +513,7 @@ def test_http_evaluator_uses_published_quarantine_not_caller_predictions(
     assert before.status_code == 200, before.text
     degraded = deepcopy(baseline)
     degraded["product_version"] = "quarantined-test-v2"
+    degraded["schema_version"] = "NFL_EDGE_PRODUCT_API_V2"
     for model in DEPENDENCIES[code][1]:
         game = degraded["games"][0]
         game["football_outputs"][model] = quarantine_output(

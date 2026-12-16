@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable, Mapping
 
-from nfl_edge.contracts.product_api_v1 import validate_product_snapshot
+from nfl_edge.contracts.product_api import PRODUCT_SCHEMA_V2, validate_product_snapshot
 from nfl_edge.live.roof_scenarios import compare_moneyline_roof_scenarios, missing_roof_scenario_evaluation
 from nfl_edge.market_edge import candidates as task05e_candidates
 from nfl_edge.recommendation.final_selectors_v1 import (
@@ -31,11 +31,11 @@ from nfl_edge.value.wager_economics import Settlement
 
 from .markets_2026 import BOOK_MAP
 
-PRODUCT_VERSION = "live-2026-week1-product-v1"  # backward-compatible Week 1 identity
+PRODUCT_VERSION = "live-2026-week1-product-v2"  # explicit quarantine-capable producer identity
 
 
 def product_version_for_week(season: int, week: int) -> str:
-    return f"live-{season}-week{week}-product-v1"
+    return f"live-{season}-week{week}-product-v2"
 PRODUCT_FRESHNESS_THRESHOLD_SECONDS = 12 * 60 * 60
 SELECTOR_VERSIONS = {
     "hit_rate": "v1",
@@ -749,7 +749,7 @@ def build_product_snapshot(
         )
 
     snapshot = {
-        "schema_version": "NFL_EDGE_PRODUCT_API_V1",
+        "schema_version": PRODUCT_SCHEMA_V2,
         "product_version": product_version_for_week(season, week),
         "generated_at_utc": generated,
         "prediction_as_of_utc": prediction_as_of,
@@ -785,7 +785,12 @@ def build_product_snapshot(
             "week": week,
             "captured_at_utc": generated,
             "games": [
-                {"game_id": gid, "kickoff_at_utc": str(football_games[gid]["kickoff_at_utc"])}
+                {
+                    "game_id": gid,
+                    "kickoff_at_utc": football_games[gid]["kickoff_at_utc"],
+                    **({"kickoff_exclusion_reason": "KICKOFF_UNCERTAIN"}
+                       if football_games[gid]["kickoff_at_utc"] is None else {}),
+                }
                 for gid in sorted(current_games)
             ],
             "rows": [{**row, "week": week} for row in board],
