@@ -59,7 +59,7 @@
       "publication_count": 2,
       "returned_after_gap": false,
       "selection": "DEN",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "REPLACED",
       "worst_line": null,
       "worst_price": -260
     },
@@ -75,9 +75,9 @@
       "lane": "BALANCED",
       "lane_key": "balanced",
       "last_line": null,
-      "last_price": -104,
-      "last_publication_id": "publication-ed72eda3e41a5333e597bf66",
-      "last_seen_at_utc": "2026-12-16T12:09:56.305975Z",
+      "last_price": -110,
+      "last_publication_id": "publication-ead415b06a49a534de903034",
+      "last_seen_at_utc": "2026-12-17T00:09:31.866647Z",
       "logical_recommendation_id": "logical-3d757bf68171f72f32450fb2",
       "market": "MONEYLINE",
       "normalized_selection": "IND",
@@ -116,14 +116,31 @@
           "state": "BET",
           "value_at": null,
           "wager_identity_id": "wager-2c70f128a8722ef9a3c378b5"
+        },
+        {
+          "american_odds": -110,
+          "book": "FANDUEL",
+          "exact_offer_identity_id": "offer-efb1c3648f16cd7c33c99a18",
+          "line": null,
+          "play_through": {
+            "line": null,
+            "price_american": -113
+          },
+          "publication_id": "publication-ead415b06a49a534de903034",
+          "published_at_utc": "2026-12-17T00:09:31.866647Z",
+          "recommended_units": 0.75,
+          "source_product_sha256": "ead415b06a49a534de90303479555311d193ad4a15b036e77ce3be65f9dd0f63",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-2c70f128a8722ef9a3c378b5"
         }
       ],
-      "publication_count": 2,
+      "publication_count": 3,
       "returned_after_gap": false,
       "selection": "IND",
       "terminal_reason": "WEEK_HISTORY_END",
       "worst_line": null,
-      "worst_price": -104
+      "worst_price": -110
     },
     {
       "best_line": 1.5,
@@ -208,16 +225,62 @@
       "publication_count": 1,
       "returned_after_gap": false,
       "selection": "JAX",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "DISAPPEARED",
       "worst_line": 3.5,
       "worst_price": -112
+    },
+    {
+      "best_line": null,
+      "best_price": -295,
+      "episode_id": "episode-9f0ee79a35281152446586bb",
+      "first_line": null,
+      "first_price": -295,
+      "first_publication_id": "publication-ead415b06a49a534de903034",
+      "first_seen_at_utc": "2026-12-17T00:09:31.866647Z",
+      "game_id": "2026_15_NO_TB",
+      "lane": "HIT_RATE",
+      "lane_key": "hit_rate",
+      "last_line": null,
+      "last_price": -295,
+      "last_publication_id": "publication-ead415b06a49a534de903034",
+      "last_seen_at_utc": "2026-12-17T00:09:31.866647Z",
+      "logical_recommendation_id": "logical-e403a966b56ad1166e01511d",
+      "market": "MONEYLINE",
+      "normalized_selection": "TB",
+      "normalized_side": "home",
+      "observations": [
+        {
+          "american_odds": -295,
+          "book": "FANDUEL",
+          "exact_offer_identity_id": "offer-28302b1fe6ff610619729e03",
+          "line": null,
+          "play_through": {
+            "line": null,
+            "price_american": -306
+          },
+          "publication_id": "publication-ead415b06a49a534de903034",
+          "published_at_utc": "2026-12-17T00:09:31.866647Z",
+          "recommended_units": 1.25,
+          "source_product_sha256": "ead415b06a49a534de90303479555311d193ad4a15b036e77ce3be65f9dd0f63",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-856d8408259a876173990b3f"
+        }
+      ],
+      "publication_count": 1,
+      "returned_after_gap": false,
+      "selection": "TB",
+      "terminal_reason": "WEEK_HISTORY_END",
+      "worst_line": null,
+      "worst_price": -295
     }
   ],
   "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_EPISODES_V1",
   "season": 2026,
   "source_publication_ids": [
     "publication-02d90528f48acbb44f0c2d8e",
-    "publication-ed72eda3e41a5333e597bf66"
+    "publication-ed72eda3e41a5333e597bf66",
+    "publication-ead415b06a49a534de903034"
   ],
   "week": 15
 }
