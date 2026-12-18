@@ -76,8 +76,8 @@
       "lane_key": "balanced",
       "last_line": null,
       "last_price": -116,
-      "last_publication_id": "publication-afeec5c63be830f40e6e6665",
-      "last_seen_at_utc": "2026-12-18T00:09:29.759346Z",
+      "last_publication_id": "publication-983d822ba19596a0d40d69d0",
+      "last_seen_at_utc": "2026-12-18T12:09:28.607322Z",
       "logical_recommendation_id": "logical-3d757bf68171f72f32450fb2",
       "market": "MONEYLINE",
       "normalized_selection": "IND",
@@ -167,9 +167,26 @@
           "state": "BET",
           "value_at": null,
           "wager_identity_id": "wager-2c70f128a8722ef9a3c378b5"
+        },
+        {
+          "american_odds": -116,
+          "book": "DRAFTKINGS",
+          "exact_offer_identity_id": "offer-e58cf13f357181990bcb558e",
+          "line": null,
+          "play_through": {
+            "line": null,
+            "price_american": -119
+          },
+          "publication_id": "publication-983d822ba19596a0d40d69d0",
+          "published_at_utc": "2026-12-18T12:09:28.607322Z",
+          "recommended_units": 0.75,
+          "source_product_sha256": "983d822ba19596a0d40d69d02734d5ef6e26ee5137e04c25be73e776487288ab",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-2c70f128a8722ef9a3c378b5"
         }
       ],
-      "publication_count": 5,
+      "publication_count": 6,
       "returned_after_gap": false,
       "selection": "IND",
       "terminal_reason": "WEEK_HISTORY_END",
@@ -276,8 +293,8 @@
       "lane_key": "hit_rate",
       "last_line": null,
       "last_price": -300,
-      "last_publication_id": "publication-afeec5c63be830f40e6e6665",
-      "last_seen_at_utc": "2026-12-18T00:09:29.759346Z",
+      "last_publication_id": "publication-983d822ba19596a0d40d69d0",
+      "last_seen_at_utc": "2026-12-18T12:09:28.607322Z",
       "logical_recommendation_id": "logical-e403a966b56ad1166e01511d",
       "market": "MONEYLINE",
       "normalized_selection": "TB",
@@ -333,9 +350,26 @@
           "state": "BET",
           "value_at": null,
           "wager_identity_id": "wager-856d8408259a876173990b3f"
+        },
+        {
+          "american_odds": -300,
+          "book": "FANDUEL",
+          "exact_offer_identity_id": "offer-3cd735e3b11cf7f4a614d073",
+          "line": null,
+          "play_through": {
+            "line": null,
+            "price_american": -311
+          },
+          "publication_id": "publication-983d822ba19596a0d40d69d0",
+          "published_at_utc": "2026-12-18T12:09:28.607322Z",
+          "recommended_units": 1.25,
+          "source_product_sha256": "983d822ba19596a0d40d69d02734d5ef6e26ee5137e04c25be73e776487288ab",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-856d8408259a876173990b3f"
         }
       ],
-      "publication_count": 3,
+      "publication_count": 4,
       "returned_after_gap": false,
       "selection": "TB",
       "terminal_reason": "WEEK_HISTORY_END",
@@ -350,7 +384,8 @@
     "publication-ed72eda3e41a5333e597bf66",
     "publication-ead415b06a49a534de903034",
     "publication-ca63292eb3d4c338876d677a",
-    "publication-afeec5c63be830f40e6e6665"
+    "publication-afeec5c63be830f40e6e6665",
+    "publication-983d822ba19596a0d40d69d0"
   ],
   "week": 15
 }
