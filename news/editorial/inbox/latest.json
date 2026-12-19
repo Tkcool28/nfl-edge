@@ -1,36 +1,67 @@
 {
   "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
-  "submitted_at_utc": "2026-12-18T13:17:55Z",
-  "research_generated_at_utc": "2026-12-18T13:17:55Z",
+  "submitted_at_utc": "2026-12-19T01:10:24Z",
+  "research_generated_at_utc": "2026-12-19T01:10:24Z",
   "article": {
     "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-    "edition": "Morning Brief",
-    "title": "NFL EDGE Friday Morning Brief",
-    "dek": "Saturday's designations are set with Dallas Goedert out, Bucky Irving and Trevor Lawrence still sit, Patrick Mahomes expects to play Monday, and the cards hold at Tampa Bay and Indianapolis with no Value play.",
-    "published_at_utc": "2026-12-18T13:17:55Z",
-    "research_generated_at_utc": "2026-12-18T13:17:55Z",
+    "edition": "Evening Brief",
+    "title": "NFL EDGE Friday Evening Brief",
+    "dek": "Trevor Lawrence and Bucky Irving are ruled out, Patrick Mahomes practiced in full, and the cards sit at Tampa Bay and Indianapolis with no Value play.",
+    "published_at_utc": "2026-12-19T01:10:24Z",
+    "research_generated_at_utc": "2026-12-19T01:10:24Z",
     "sections": [
       {
         "id": "what-matters",
         "title": "What Matters Today",
-        "icon": "\ud83d\udcf0",
+        "icon": "📰",
         "items": [
           {
-            "headline": "Saturday first: Goedert out, Shaheed and Swift cleared",
+            "headline": "Friday answers: Lawrence and Irving are out",
             "paragraphs": [
-              "No game today, so Saturday is the next action. Seattle at Philadelphia, 5:00 p.m. ET: Eagles tight end Dallas Goedert (shoulder) is out after three limited practices, and receiver Darius Cooper (knee) is out too. Seattle receiver Rashid Shaheed (ankle) carries no designation and will play. Chicago at Buffalo, 8:20 p.m. ET: Bears running back D'Andre Swift (knee) carries no designation and will play. The app lists Sam Darnold against Joe Milton in Philadelphia and Caleb Williams against Josh Allen in Buffalo. Inactives land about 90 minutes before each kickoff, and that list is your final check.",
-              "Weather, from the National Weather Service: Philadelphia at kickoff about 39 degrees, mostly sunny, wind around 5 mph, no precipitation chance. Buffalo about 30 degrees, cloudy, wind around 5 mph, and a 12 percent precipitation chance. Cold and mostly dry in both places. That is the forecast, not a betting angle."
+              "The two Sunday questions from this morning are settled. Jacksonville quarterback Trevor Lawrence (concussion) was ruled out Friday for Sunday at Houston, 1:00 p.m. ET. He did not practice all week. Quinn Ewers will start. The app has caught up: tonight's board lists Ewers as Jacksonville's expected starter opposite C.J. Stroud, so the price you see there is an Ewers price, not a Lawrence price.",
+              "Tampa Bay running back Bucky Irving (ankle/personal) was also ruled out Friday for Sunday against New Orleans after missing practice all week. Coach Todd Bowles said Irving's safety and well-being are the top priority. Sean Tucker and Josh Williams handle that backfield. Tampa Bay also ruled out safety Antoine Winfield Jr. (ankle) and tackle Justin Skule (calf). New Orleans ruled out quarterback Tyler Shough (right shoulder), receiver Barion Brown (knee), linebacker Pete Werner (hamstring), and cornerback Martin Emerson (shin). That game holds the Hit Rate card, so read this before you act on it."
             ],
-            "takeaway": "Goedert is out Saturday while Shaheed and Swift are cleared. Philadelphia looks sunny and cold, Buffalo cloudy with a low precipitation chance.",
+            "takeaway": "Lawrence and Irving are both out Sunday. Ewers starts for Jacksonville, and Tucker and Williams carry it for Tampa Bay.",
             "evidence_ids": [
-              "ev-saturday-2026-12-18-am",
-              "ev-weather-2026-12-18-am",
-              "ev-board-2026-12-18-am"
+              "ev-lawrence-2026-12-18-pm",
+              "ev-irving-2026-12-18-pm"
+            ],
+            "sources": [
+              {
+                "label": "Jacksonville Jaguars",
+                "url": "https://www.jaguars.com/news/friday-news-lawrence-out-sunday"
+              },
+              {
+                "label": "Tampa Bay Buccaneers",
+                "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026"
+              },
+              {
+                "label": "NFL EDGE app",
+                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+              }
+            ]
+          },
+          {
+            "headline": "Saturday first, then the rest of Sunday's designations",
+            "paragraphs": [
+              "Saturday is the next action. Seattle at Philadelphia, 5:00 p.m. ET: Eagles tight end Dallas Goedert (shoulder) and receiver Darius Cooper (knee) are out. Seattle receiver Rashid Shaheed (ankle) carries no designation and will play; running back Zach Charbonnet (knee) is questionable but expected to play, and linebacker DeMarcus Lawrence (shoulder) is out. Chicago at Buffalo, 8:20 p.m. ET: Bears running back D'Andre Swift (knee) will play, tight end Colston Loveland (knee) and safety Cam Lewis (ankle) are out, and Bills defensive end Greg Rousseau (knee) is questionable. The app lists Sam Darnold against Joe Milton in Philadelphia and Caleb Williams against Josh Allen in Buffalo. Inactives land about 90 minutes before each kickoff, and that list is your final check on Charbonnet and Rousseau.",
+              "Elsewhere Sunday: Cincinnati quarterback Joe Burrow (ribs) carries no designation against Carolina, and Detroit running back Jahmyr Gibbs (ankle) carries no designation Sunday night at Minnesota, though Isiah Pacheco (ankle) and Sione Vaki (concussion) are out behind him. Baltimore outside linebacker Trey Hendrickson (elbow) is headed to season-ending injured reserve and sits Sunday at Pittsburgh. Cleveland running back Quinshon Judkins (concussion) is out Sunday at the Giants. Sunday inactives land about 90 minutes before kickoff.",
+              "Weather, from the National Weather Service: Philadelphia at kickoff about 38 degrees, partly sunny, wind around 5 mph, no precipitation chance. Buffalo about 29 degrees, mostly cloudy, wind around 5 mph, and a 13 percent precipitation chance. Cold and mostly dry in both places. That is the forecast, not a betting angle."
+            ],
+            "takeaway": "Goedert, Loveland, Hendrickson, and Judkins sit; Burrow, Gibbs, Shaheed, and Swift are cleared. Saturday looks cold and mostly dry.",
+            "evidence_ids": [
+              "ev-saturday-2026-12-18-pm",
+              "ev-sunday-2026-12-18-pm",
+              "ev-weather-2026-12-18-pm"
             ],
             "sources": [
               {
                 "label": "Sports Injury Central",
                 "url": "https://sicscore.com/news/2026-nfl-week-15-injury-report"
+              },
+              {
+                "label": "The Sporting Base",
+                "url": "https://thesportingbase.com/nfl-week-15-injury-report-2026/"
               },
               {
                 "label": "National Weather Service, Philadelphia",
@@ -47,52 +78,22 @@
             ]
           },
           {
-            "headline": "Injury news: Irving and Lawrence still sit, Mahomes expects to play",
+            "headline": "Monday: Mahomes full again on Friday",
             "paragraphs": [
-              "Two Sunday questions have not improved. Tampa Bay running back Bucky Irving (ankle/personal) missed practice again Thursday, his second straight absence, amid social-media posts raising retirement questions. He has not formally announced anything and has not been ruled out, but he is not expected to play Sunday against New Orleans. Plan on Sean Tucker leading that backfield. That game holds the Hit Rate card, so read this before you act on it. Friday's practice report and designations are the next word.",
-              "Jacksonville quarterback Trevor Lawrence (concussion) did not practice Thursday either and remains in the protocol ahead of Sunday at Houston. Quinn Ewers would start if Lawrence cannot clear. Plainly on the app: this morning's board still lists Lawrence as Jacksonville's expected starter, questionable, opposite C.J. Stroud. It has not switched to Ewers, so check the starter news before you trust any price in that game.",
-              "Better news for Monday: Kansas City quarterback Patrick Mahomes (left hamstring) said Thursday he expects to play Monday night against New England, 8:15 p.m. ET, with no anticipated mobility limits, and his coach backed that up. The app lists Mahomes as the expected starter, with Tommy DeVito, listed questionable, for New England. Availability looks settled there; how well Mahomes moves is the only question."
+              "Kansas City quarterback Patrick Mahomes (knee/hamstring) was a full participant again Friday, in the week's most intense practice, ahead of Monday night against New England, 8:15 p.m. ET. New England's Tommy DeVito (chest) was limited, with Drake Maye still sidelined. The app lists Mahomes as the expected starter, with DeVito, listed questionable, for New England. Availability looks settled there; how well Mahomes moves is the only question, and Monday game, Monday check."
             ],
-            "takeaway": "Irving and Lawrence missed practice again and trend toward sitting Sunday. Mahomes expects to play Monday night.",
+            "takeaway": "Mahomes practiced in full Friday and looks set for Monday night. DeVito remains questionable for New England.",
             "evidence_ids": [
-              "ev-irving-2026-12-18-am",
-              "ev-lawrence-2026-12-18-am",
-              "ev-mahomes-2026-12-18-am",
-              "ev-board-2026-12-18-am"
+              "ev-mahomes-2026-12-18-pm"
             ],
             "sources": [
               {
-                "label": "Sports Injury Central",
-                "url": "https://sicscore.com/news/2026-nfl-week-15-injury-report"
-              },
-              {
-                "label": "Reuters",
-                "url": "https://www.reuters.com/sports/chiefs-qb-patrick-mahomes-expects-play-with-achy-left-hamstring--flm-2026-12-17/"
+                "label": "Arrowhead Pride",
+                "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/219721/chiefs-patriots-week-15-friday-injury-report-jaylon-moore-limited"
               },
               {
                 "label": "NFL EDGE app",
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              }
-            ]
-          },
-          {
-            "headline": "Thursday night: 49ers roll, but Evans and Samuel exit",
-            "paragraphs": [
-              "San Francisco beat the Los Angeles Chargers 31-21 Thursday night, Brock Purdy throwing for 327 yards and three touchdowns. The 49ers are 13-1. The cost: receiver Mike Evans, five catches for 106 yards, left in the third quarter with a left Achilles injury, the other leg from the right Achilles issue he has managed all season, and did not return. Receiver Deebo Samuel Sr. aggravated his shoulder in the fourth quarter and did not return either. Severity on both was unknown this morning.",
-              "Nothing to bet on that today. San Francisco does not play again until Dec. 27 at Kansas City. File it away: when that board arrives, check Evans and Samuel first, then the expected starters, then the price."
-            ],
-            "takeaway": "San Francisco won 31-21 Thursday, but Evans hurt his other Achilles and Samuel aggravated his shoulder. Severity unknown.",
-            "evidence_ids": [
-              "ev-thursday-2026-12-18-am"
-            ],
-            "sources": [
-              {
-                "label": "San Francisco 49ers",
-                "url": "https://www.49ers.com/news/49ers-extend-winning-streak-to-seven-on-thursday-night-football-takeaways-from-sfvslac"
-              },
-              {
-                "label": "TSN",
-                "url": "https://www.tsn.ca/nfl/article/evans-injures-achilles-in-other-leg-during-49ers-win-over-chargers/"
               }
             ]
           }
@@ -101,20 +102,19 @@
       {
         "id": "what-it-means",
         "title": "What It Means for NFL EDGE",
-        "icon": "\ud83d\udca1",
+        "icon": "💡",
         "items": [
           {
-            "headline": "The cards hold: Tampa Bay, Indianapolis, and no Value play",
+            "headline": "The cards tonight: Tampa Bay, Indianapolis, and no Value play",
             "paragraphs": [
-              "Hit Rate is Tampa Bay on the moneyline at home against New Orleans, -300 on FanDuel, playable through -311, unchanged overnight. Hit Rate is the supported pick most likely to win; it gives up value for win probability, and the app's own tutorial says Hit Rate is not the same as profit rate. The price mechanics: -300 means every $3 you risk wins $1. Your actual stake comes from the app, based on your bankroll and staking settings. Spencer Rattler is the expected starter against Baker Mayfield, and NFL EDGE's model has Tampa Bay by about 6.3 points. The Irving news above is real and unresolved, so read that item before you act on this card.",
-              "Balanced is Indianapolis on the moneyline at Tennessee, -116 on DraftKings, playable through -119, also unchanged. Balanced is the middle ground, a strong pick without paying too much, and a good starting point if you are new to this. Anthony Richardson Sr. is the expected starter against Cam Ward, and NFL EDGE's model has Indianapolis by about 1.1 points.",
-              "Value is a no-play again this morning. The app says no offer satisfies the Value lane. That is the app passing, not a missing card, and with Irving and Lawrence unresolved it is a pass worth respecting."
+              "Hit Rate is Tampa Bay on the moneyline at home against New Orleans, -299 on DraftKings, playable through -310. This morning it was -300 on FanDuel, playable through -311, so the card barely moved even with Irving ruled out. Hit Rate is the supported pick most likely to win; it gives up value for win probability, and the app's own tutorial says Hit Rate is not the same as profit rate. The price mechanics: -299 means every $2.99 you risk wins $1. Your actual stake comes from the app, based on your bankroll and staking settings. Spencer Rattler is the expected starter against Baker Mayfield, and NFL EDGE's model has Tampa Bay by about 6.3 points.",
+              "Balanced is Indianapolis on the moneyline at Tennessee, -116 on DraftKings, playable through -119, unchanged from this morning. Balanced is the middle ground, a strong pick without paying too much, and a good starting point if you are new to this. Anthony Richardson Sr. is the expected starter against Cam Ward, and NFL EDGE's model has Indianapolis by about 1.1 points.",
+              "Value is a no-play again tonight. The app says no offer satisfies the Value lane. That is the app passing, not a missing card, and it is a pass worth respecting on a Friday night when the designations just landed."
             ],
-            "takeaway": "Tampa Bay -300 is Hit Rate and Indianapolis -116 is Balanced, both unchanged. Value is a no-play, and that pass is the app doing its job.",
+            "takeaway": "Tampa Bay -299 is Hit Rate and Indianapolis -116 is Balanced. Value is a no-play, and that pass is the app doing its job.",
             "evidence_ids": [
-              "ev-board-2026-12-18-am",
-              "ev-irving-2026-12-18-am",
-              "ev-lawrence-2026-12-18-am"
+              "ev-board-2026-12-18-pm",
+              "ev-irving-2026-12-18-pm"
             ],
             "sources": [
               {
@@ -122,22 +122,22 @@
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
               },
               {
-                "label": "Sports Injury Central",
-                "url": "https://sicscore.com/news/2026-nfl-week-15-injury-report"
+                "label": "Tampa Bay Buccaneers",
+                "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026"
               }
             ]
           },
           {
-            "headline": "One named news event today, and Check for your actual price",
+            "headline": "The news event resolved, so a good number is a bet now",
             "paragraphs": [
-              "Friday practice reports and final designations are a specific pending information event for the Irving and Lawrence games, resolving later today. Patience on those two is grounded, because the answer changes the bet itself. Everywhere else, do not default to waiting. If your book has a good number right now, inside the play-through price, and Check says bet, bet now. A good number today beats a hoped-for number Sunday, because waiting lets the number drift the wrong way too.",
+              "This morning, waiting on the Irving and Lawrence games was grounded, because Friday designations were a specific pending information event. That event has resolved. Both are out, the app has switched Jacksonville to Ewers, and there is no named news event left hanging over the two card games. So do not default to waiting now. If your book has a good number right now, inside the play-through price, and Check says bet, bet now. A good number today beats a hoped-for number Sunday, because waiting lets the number drift the wrong way too.",
               "And if your book is not DraftKings or FanDuel, or its line differs from the board, tap Check, type in your book's line and price, and the app runs it back through NFL EDGE's model and evaluator for a bet or no-bet verdict on your price. That is a full re-evaluation, not a blind override."
             ],
-            "takeaway": "Wait only on the Irving and Lawrence games until Friday designations land. On a good number inside the play-through, a Check verdict means bet now.",
+            "takeaway": "Friday designations resolved the two open questions. On a good number inside the play-through, a Check verdict means bet now.",
             "evidence_ids": [
-              "ev-board-2026-12-18-am",
-              "ev-irving-2026-12-18-am",
-              "ev-lawrence-2026-12-18-am"
+              "ev-board-2026-12-18-pm",
+              "ev-lawrence-2026-12-18-pm",
+              "ev-irving-2026-12-18-pm"
             ],
             "sources": [
               {
@@ -145,8 +145,12 @@
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
               },
               {
-                "label": "Sports Injury Central",
-                "url": "https://sicscore.com/news/2026-nfl-week-15-injury-report"
+                "label": "Jacksonville Jaguars",
+                "url": "https://www.jaguars.com/news/friday-news-lawrence-out-sunday"
+              },
+              {
+                "label": "Tampa Bay Buccaneers",
+                "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026"
               }
             ]
           }
@@ -155,16 +159,16 @@
       {
         "id": "fade",
         "title": "Learn the Game",
-        "icon": "\u2696\ufe0f",
+        "icon": "⚖️",
         "mode": "learning",
         "items": [
           {
-            "headline": "Handle vs. tickets: two different crowds",
+            "headline": "Reverse line movement: when the line walks the other way",
             "paragraphs": [
-              "Betting splits come in two flavors. Tickets, sometimes labeled BET, count how many bets were placed on each side. Handle, sometimes labeled HND, counts how much money was bet on each side. They measure different crowds: many small bets move the ticket count, a few large bets move the handle.",
-              "A clearly labeled hypothetical: say 80 percent of tickets are on a favorite, but only 40 percent of the handle is. Most bettors picked the favorite, yet most of the money sits on the underdog, which means the average underdog bet was much larger. That disagreement is worth noticing. When tickets and handle agree, both heavily on the same side, there is no disagreement to learn from, no matter how lopsided the percentages look."
+              "Reverse line movement is when a line moves against the side taking most of the bets. The name sounds fancy. The idea is simple: the crowd is leaning one way, and the price is walking the other way anyway.",
+              "A clearly labeled hypothetical: say 75 percent of tickets are on a favorite at -3, yet the line moves to -2.5. Most bettors picked the favorite, but the favorite got cheaper, not more expensive. That can mean larger or more respected money is on the underdog, or the book is protecting itself for another reason. It does not prove anything by itself. It is a reason to slow down, check the injury news, and compare the price in front of you with the price the app says is playable."
             ],
-            "takeaway": "Tickets count bets, handle counts money. A split only gets interesting when the two disagree with each other.",
+            "takeaway": "When the line moves against the popular side, slow down and check the news and your price before you follow the crowd.",
             "evidence_ids": [],
             "sources": [],
             "editorial_only": true
@@ -174,19 +178,20 @@
       {
         "id": "market-watch",
         "title": "Line Movement",
-        "icon": "\ud83d\udc40",
+        "icon": "👀",
         "items": [
           {
-            "headline": "Overnight: every spread and total held",
+            "headline": "Friday: Houston moved on Lawrence, the card games held",
             "paragraphs": [
-              "All of the movement is in one place, here, and overnight there was barely any. Every Week 15 spread and total held from Thursday evening to this morning: Seattle -11.5 at Philadelphia with a 38.5 total, Buffalo -3 over Chicago at 56.5, Tampa Bay -6.5 over New Orleans at 42.5, Indianapolis -1.5 at Tennessee at 48.5, and Houston -3 over Jacksonville at 41.5, even with Lawrence still out of practice. The board has all of it.",
-              "The only ticks were small moneyline moves: Tampa Bay -327 to -328 on DraftKings, Houston -171 to -168, Minnesota -215 to -205. The card prices did not move at all: Tampa Bay -300 on FanDuel, playable through -311, and Indianapolis -116 on DraftKings, playable through -119.",
-              "The board refreshes every morning and evening, so lanes can change as prices move. A quiet board is information too: nothing overnight forced a reprice. If your book's number differs from the board, tap Check and enter your line and price for a verdict on the price you can actually bet."
+              "All of the movement is in one place, here. The one real move today was Houston: from -3 this morning to -3.5 over Jacksonville tonight, total 41.5 down to 40.5, and the DraftKings moneyline out to -205, after Lawrence was ruled out and Ewers became the starter. The app caught it: tonight's board lists Ewers, and NFL EDGE's model has Houston by about 0.8 points, which tells you the model is not as sold on Houston as that price is. That gap alone does not make Jacksonville a bet; it makes Check worth your time if your book is offering you a Jacksonville price.",
+              "The card games barely budged. Tampa Bay held -6.5 over New Orleans with a 42.5 total; its DraftKings moneyline eased from -328 this morning to -299 tonight, while FanDuel held -300. Indianapolis held -1.5 at Tennessee, total 48.5, moneyline -116. Saturday held too: Seattle -11.5 at Philadelphia with a 38.5 total, Buffalo -3 over Chicago at 56.5.",
+              "The board refreshes every morning and evening, so lanes can change as prices move. If your book's number differs from the board, tap Check and enter your line and price for a verdict on the price you can actually bet."
             ],
-            "takeaway": "No spread or total moved overnight. Only small moneyline ticks, and both card prices held exactly where they were.",
+            "takeaway": "Houston moved from -3 to -3.5 on the Lawrence news. Tampa Bay, Indianapolis, and both Saturday lines held their spreads and totals.",
             "evidence_ids": [
-              "ev-market-2026-12-18-am",
-              "ev-board-2026-12-18-am"
+              "ev-market-2026-12-18-pm",
+              "ev-board-2026-12-18-pm",
+              "ev-lawrence-2026-12-18-pm"
             ],
             "sources": [
               {
@@ -194,8 +199,8 @@
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
               },
               {
-                "label": "ESPN scoreboard (DraftKings lines)",
-                "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?week=15&seasontype=2"
+                "label": "Jacksonville Jaguars",
+                "url": "https://www.jaguars.com/news/friday-news-lawrence-out-sunday"
               }
             ]
           }
@@ -204,19 +209,19 @@
       {
         "id": "today-tip",
         "title": "Today's Tip",
-        "icon": "\u2705",
+        "icon": "✅",
         "items": [
           {
-            "headline": "Friday designations, then settle Thursday honestly",
+            "headline": "Saturday inactives, then trust the starter check",
             "paragraphs": [
-              "Today's homework is short: Friday practice reports and final designations for Irving in Tampa Bay and Lawrence in Jacksonville. Before you touch either game this weekend, check those two names, then open the game in the app and confirm the expected starters match the news. If they do not, trust the news and use Check on your book's price. News first, starter check second, price last.",
-              "And if you bet Thursday night, settle it in the tracker today, win or lose. Settlement is manual, there is no auto-settle, and the tracker only works if you are honest with yourself. Log the losers too."
+              "Tomorrow's homework is short. Inactives land about 90 minutes before each Saturday kickoff. Check Zach Charbonnet for Seattle and Greg Rousseau for Buffalo, then open each game in the app and confirm the expected starters match the news: Sam Darnold against Joe Milton, Caleb Williams against Josh Allen. News first, starter check second, price last. If your book's price differs from the board, run it through Check before you bet it.",
+              "And the same routine holds Sunday: inactives about 90 minutes before kickoff, expected starters confirmed, then price. The Lawrence lesson from today is why. This morning the board still listed him; tonight it lists Ewers. The starter check is what keeps you from betting a price built for the wrong quarterback."
             ],
-            "takeaway": "Check Irving and Lawrence when Friday designations land, and settle any Thursday bet honestly today, losers included.",
+            "takeaway": "Check Charbonnet and Rousseau when Saturday inactives land, confirm the starters in the app, then price it through Check.",
             "evidence_ids": [
-              "ev-irving-2026-12-18-am",
-              "ev-lawrence-2026-12-18-am",
-              "ev-board-2026-12-18-am"
+              "ev-saturday-2026-12-18-pm",
+              "ev-board-2026-12-18-pm",
+              "ev-lawrence-2026-12-18-pm"
             ],
             "sources": [
               {
@@ -226,6 +231,10 @@
               {
                 "label": "NFL EDGE app",
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+              },
+              {
+                "label": "Jacksonville Jaguars",
+                "url": "https://www.jaguars.com/news/friday-news-lawrence-out-sunday"
               }
             ]
           }
@@ -235,28 +244,62 @@
   },
   "evidence": [
     {
-      "evidence_id": "ev-saturday-2026-12-18-am",
+      "evidence_id": "ev-lawrence-2026-12-18-pm",
+      "category": "injury",
+      "verification": "OFFICIAL",
+      "fact": "Friday: Jacksonville QB Trevor Lawrence (concussion) ruled out Sunday at Houston, 1:00 p.m. ET; Quinn Ewers will start. Lawrence did not practice all week after self-reporting symptoms Monday night. The evening app board now lists Ewers as Jacksonville's expected starter opposite C.J. Stroud.",
+      "interpretation": "The morning question is settled and the app has caught up; price that game as Ewers, not Lawrence.",
+      "sources": [
+        {
+          "label": "Jacksonville Jaguars",
+          "url": "https://www.jaguars.com/news/friday-news-lawrence-out-sunday"
+        },
+        {
+          "label": "NFL EDGE app",
+          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+        }
+      ]
+    },
+    {
+      "evidence_id": "ev-irving-2026-12-18-pm",
+      "category": "injury",
+      "verification": "OFFICIAL",
+      "fact": "Friday: Tampa Bay RB Bucky Irving (ankle/personal) ruled out Sunday vs New Orleans after missing practice all week; coach Todd Bowles said his safety and well-being are the top priority. Sean Tucker and Josh Williams handle the backfield. Tampa Bay also ruled out S Antoine Winfield Jr. (ankle) and T Justin Skule (calf). New Orleans ruled out QB Tyler Shough (right shoulder), WR Barion Brown (knee), LB Pete Werner (hamstring) and CB Martin Emerson (shin).",
+      "interpretation": "Tampa Bay is without Irving and Winfield Jr. Sunday; that game holds the Hit Rate card.",
+      "sources": [
+        {
+          "label": "Tampa Bay Buccaneers",
+          "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026"
+        },
+        {
+          "label": "The Sporting Base",
+          "url": "https://thesportingbase.com/nfl-week-15-injury-report-2026/"
+        }
+      ]
+    },
+    {
+      "evidence_id": "ev-saturday-2026-12-18-pm",
       "category": "injury",
       "verification": "REPORTED",
-      "fact": "Saturday final designations: Philadelphia TE Dallas Goedert (shoulder) out vs Seattle, WR Darius Cooper (knee) out; Seattle WR Rashid Shaheed (ankle) no designation; Chicago RB D'Andre Swift (knee) no designation at Buffalo. Kickoffs Saturday Seattle at Philadelphia 5:00 p.m. ET, Chicago at Buffalo 8:20 p.m. ET.",
-      "interpretation": "Goedert sits Saturday; Shaheed and Swift play. Inactives about 90 minutes before each kickoff are the final check.",
+      "fact": "Saturday: Seattle at Philadelphia 5:00 p.m. ET — Eagles TE Dallas Goedert (shoulder) and WR Darius Cooper (knee) out; Seattle WR Rashid Shaheed (ankle) no designation, RB Zach Charbonnet (knee) questionable but expected to play, LB DeMarcus Lawrence (shoulder) out. Chicago at Buffalo 8:20 p.m. ET — Bears RB D'Andre Swift (knee) no designation, TE Colston Loveland (knee) and S Cam Lewis (ankle) out; Bills DE Greg Rousseau (knee) questionable. App starters: Sam Darnold vs Joe Milton; Caleb Williams vs Josh Allen.",
+      "interpretation": "Saturday designations are set; inactives about 90 minutes before each kickoff are the final check, especially Charbonnet and Rousseau.",
       "sources": [
         {
           "label": "Sports Injury Central",
           "url": "https://sicscore.com/news/2026-nfl-week-15-injury-report"
         },
         {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dallas-goedert-ruled-out-wont-return-vs-seahawks-on-saturday"
+          "label": "NFL EDGE app",
+          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
         }
       ]
     },
     {
-      "evidence_id": "ev-weather-2026-12-18-am",
+      "evidence_id": "ev-weather-2026-12-18-pm",
       "category": "weather",
       "verification": "OFFICIAL",
-      "fact": "NWS hourly forecast read Friday morning: Philadelphia Saturday 5:00 p.m. ET about 39F, mostly sunny, wind 5 mph, 0% precipitation; Buffalo Saturday 8:00 p.m. ET about 30F, cloudy, wind 5 mph, 12% precipitation chance.",
-      "interpretation": "Cold and mostly dry in both Saturday stadiums; Buffalo precipitation chance stays low.",
+      "fact": "NWS hourly forecast read Friday evening: Philadelphia Saturday 5:00 p.m. ET about 38 degrees, partly sunny, wind around 5 mph, no precipitation chance. Buffalo Saturday 8:00 p.m. ET about 29 degrees, mostly cloudy, wind around 5 mph, 13 percent precipitation chance.",
+      "interpretation": "Cold and mostly dry in both Saturday stadiums.",
       "sources": [
         {
           "label": "National Weather Service, Philadelphia",
@@ -269,79 +312,45 @@
       ]
     },
     {
-      "evidence_id": "ev-irving-2026-12-18-am",
+      "evidence_id": "ev-sunday-2026-12-18-pm",
       "category": "injury",
       "verification": "REPORTED",
-      "fact": "Tampa Bay RB Bucky Irving (ankle/personal) missed practice Wednesday and Thursday, excused from team activities, amid social-media posts raising retirement questions; he has not formally announced retirement and is not expected to play Sunday vs New Orleans. Friday practice/designations pending.",
-      "interpretation": "Plan on Tampa Bay without Irving Sunday until Friday news says otherwise; this game holds the Hit Rate card.",
+      "fact": "Friday final designations elsewhere: Cincinnati QB Joe Burrow (ribs) no designation Sunday vs Carolina; Detroit RB Jahmyr Gibbs (ankle) no designation Sunday night at Minnesota, with RBs Isiah Pacheco (ankle) and Sione Vaki (concussion) out; Baltimore OLB Trey Hendrickson (elbow) headed to season-ending injured reserve, out Sunday at Pittsburgh; Cleveland RB Quinshon Judkins (concussion) out Sunday at the Giants.",
+      "interpretation": "Burrow and Gibbs are cleared; Hendrickson and Judkins sit. Sunday inactives land about 90 minutes before kickoff.",
       "sources": [
+        {
+          "label": "The Sporting Base",
+          "url": "https://thesportingbase.com/nfl-week-15-injury-report-2026/"
+        },
         {
           "label": "Sports Injury Central",
           "url": "https://sicscore.com/news/2026-nfl-week-15-injury-report"
-        },
-        {
-          "label": "Tampa Bay Buccaneers",
-          "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-17-anzalone-winfield-jr-and-godwin-jr-among-non-participants"
         }
       ]
     },
     {
-      "evidence_id": "ev-lawrence-2026-12-18-am",
+      "evidence_id": "ev-mahomes-2026-12-18-pm",
       "category": "injury",
       "verification": "REPORTED",
-      "fact": "Jacksonville QB Trevor Lawrence (concussion) did not practice Wednesday or Thursday and remains in concussion protocol ahead of Sunday at Houston; Quinn Ewers would start if he cannot clear. The app still lists Lawrence as expected starter, questionable, opposite C.J. Stroud.",
-      "interpretation": "Lawrence trending toward missing Sunday; the app has not switched starters, so verify before trusting that game's price.",
+      "fact": "Friday: Kansas City QB Patrick Mahomes (knee/hamstring) was a full participant again in the week's most intense practice ahead of Monday night vs New England, 8:15 p.m. ET. New England QB Tommy DeVito (chest) was limited; Drake Maye remains sidelined. App lists Mahomes vs DeVito, DeVito questionable.",
+      "interpretation": "Mahomes availability looks settled for Monday; mobility remains the open question.",
       "sources": [
         {
-          "label": "Sports Injury Central",
-          "url": "https://sicscore.com/news/2026-nfl-week-15-injury-report"
+          "label": "Arrowhead Pride",
+          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/219721/chiefs-patriots-week-15-friday-injury-report-jaylon-moore-limited"
         },
         {
-          "label": "USA Today",
-          "url": "https://www.usatoday.com/story/sports/nfl/jaguars/2026/12/17/trevor-lawrence-injury-update-jaguars-texans/93286592007/"
+          "label": "NFL EDGE app",
+          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
         }
       ]
     },
     {
-      "evidence_id": "ev-mahomes-2026-12-18-am",
-      "category": "injury",
-      "verification": "REPORTED",
-      "fact": "Kansas City QB Patrick Mahomes (left hamstring, strained last week at Cincinnati) said Thursday he expects to play Monday night vs New England with no anticipated mobility limitations; coach Andy Reid said he will be good. App lists Mahomes as expected starter, Tommy DeVito (questionable) for New England. Kickoff Monday 8:15 p.m. ET.",
-      "interpretation": "Mahomes availability looks settled; mobility is the open question, not whether he plays.",
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sports/chiefs-qb-patrick-mahomes-expects-play-with-achy-left-hamstring--flm-2026-12-17/"
-        },
-        {
-          "label": "ESPN",
-          "url": "https://www.espn.ph/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-thursday-2026-12-18-am",
-      "category": "result",
-      "verification": "REPORTED",
-      "fact": "Thursday night: San Francisco beat the Los Angeles Chargers 31-21; Brock Purdy 327 yards and three touchdowns; 49ers 13-1, Chargers 2-12. WR Mike Evans (five catches, 106 yards) left in the third quarter with a left Achilles injury, the other leg from his season-long right Achilles issue, and did not return; WR Deebo Samuel Sr. aggravated his shoulder in the fourth quarter and did not return. Severity unknown Friday morning.",
-      "interpretation": "San Francisco won comfortably but lost both receivers during the game; next game Dec. 27 at Kansas City.",
-      "sources": [
-        {
-          "label": "San Francisco 49ers",
-          "url": "https://www.49ers.com/news/49ers-extend-winning-streak-to-seven-on-thursday-night-football-takeaways-from-sfvslac"
-        },
-        {
-          "label": "TSN",
-          "url": "https://www.tsn.ca/nfl/article/evans-injures-achilles-in-other-leg-during-49ers-win-over-chargers/"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-board-2026-12-18-am",
+      "evidence_id": "ev-board-2026-12-18-pm",
       "category": "board",
       "verification": "INTERNAL_CANONICAL",
-      "fact": "Live app read Friday morning (generated 2026-12-18T12:09:28Z, FRESH, Week 15, 16 games): Hit Rate Tampa Bay moneyline -300 FanDuel vs New Orleans, play-through -311, model margin Tampa Bay about 6.3, Rattler vs Mayfield; Balanced Indianapolis moneyline -116 DraftKings at Tennessee, play-through -119, model margin Indianapolis about 1.1, Richardson vs Cam Ward; Value NO_PLAY, no offer satisfies the lane. Saturday expected starters Darnold vs Joe Milton, Caleb Williams vs Josh Allen. Jacksonville still lists Lawrence questionable; Kansas City lists Mahomes, New England lists Tommy DeVito questionable.",
-      "interpretation": "Cards unchanged from Thursday evening; Value remains a pass.",
+      "fact": "Live app read Friday evening after the refresh (generated 2026-12-19T00:09:36Z, FRESH, Week 15, 16 games): Hit Rate Tampa Bay moneyline -299 DraftKings vs New Orleans, play-through -310, model margin Tampa Bay about 6.3, Spencer Rattler vs Baker Mayfield; Balanced Indianapolis moneyline -116 DraftKings at Tennessee, play-through -119, model margin Indianapolis about 1.1, Anthony Richardson Sr. vs Cam Ward; Value NO_PLAY, no offer satisfies the lane. Jacksonville now lists Quinn Ewers vs C.J. Stroud, model margin Houston about 0.8. Kansas City lists Patrick Mahomes, New England lists Tommy DeVito questionable.",
+      "interpretation": "Cards are Tampa Bay and Indianapolis with no Value play; the app has switched Jacksonville to Ewers.",
       "sources": [
         {
           "label": "NFL EDGE app",
@@ -350,19 +359,15 @@
       ]
     },
     {
-      "evidence_id": "ev-market-2026-12-18-am",
+      "evidence_id": "ev-market-2026-12-18-pm",
       "category": "market",
       "verification": "REPORTED",
-      "fact": "Overnight Thursday evening to Friday morning on the app board (DraftKings/FanDuel): every Week 15 spread and total held, including Seattle -11.5 at Philadelphia total 38.5, Buffalo -3 vs Chicago total 56.5, Tampa Bay -6.5 total 42.5, Indianapolis -1.5 total 48.5, Houston -3 vs Jacksonville total 41.5. Only small moneyline ticks, e.g. Tampa Bay DraftKings -327 to -328, Houston -171 to -168, Minnesota -215 to -205. Card prices Tampa Bay -300 FanDuel and Indianapolis -116 DraftKings held.",
-      "interpretation": "A quiet overnight board; no spread or total moved.",
+      "fact": "Friday morning to Friday evening on the app board (DraftKings/FanDuel): Houston moved from -3 to -3.5 over Jacksonville, total 41.5 to 40.5, DraftKings moneyline -171/-168 range to -205, after Lawrence was ruled out. Tampa Bay held -6.5 over New Orleans, total 42.5; its DraftKings moneyline eased from -328 to -299 while FanDuel held -300. Indianapolis held -1.5 at Tennessee, total 48.5, moneyline -116. Seattle held -11.5 at Philadelphia, total 38.5; Buffalo held -3 over Chicago, total 56.5.",
+      "interpretation": "The Lawrence news moved Houston; the card games' spreads and totals held.",
       "sources": [
         {
           "label": "NFL EDGE app",
           "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-        },
-        {
-          "label": "ESPN scoreboard (DraftKings lines)",
-          "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?week=15&seasontype=2"
         }
       ]
     }
