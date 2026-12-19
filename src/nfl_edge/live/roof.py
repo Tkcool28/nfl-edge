@@ -20,7 +20,7 @@ class LiveRoofError(RuntimeError):
 @dataclass(frozen=True)
 class RoofResolution:
     game_id: str
-    structure: str
+    structure: str | None
     status: str
     source: str
     source_at_utc: str

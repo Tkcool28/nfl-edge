@@ -10,10 +10,10 @@ from typing import Any, Mapping
 
 import polars as pl
 
-from nfl_edge.features.pipeline import FeatureInputs
-
-from nfl_edge.contracts.common_v1 import MODEL_OUTPUT_STATUSES, SUPPORT_STATES
+from nfl_edge.contracts.common_v1 import MODEL_OUTPUT_STATUSES as V1_MODEL_OUTPUT_STATUSES
+from nfl_edge.contracts.common_v1 import SUPPORT_STATES
 from nfl_edge.contracts.runtime_interfaces_v1 import LiveScorerRequest
+from nfl_edge.features.pipeline import FeatureInputs
 from nfl_edge.live.binary_totals_v1 import BINARY_TOTALS_VERSION
 from nfl_edge.live.features_2026 import (
     QB_SCOREABLE_STATES,
@@ -30,11 +30,13 @@ from nfl_edge.live.model_adapters import (
 from nfl_edge.live.qb_inputs import build_qb_adjustment_resolver, build_totals_qb_surface
 from nfl_edge.live.roof import DEFAULT_ROOF_STATUS_PATH, RoofResolver
 from nfl_edge.live.roof_scenarios import missing_roof_scenario_evaluation
+from nfl_edge.live.schedule_2026 import _utc as _schedule_utc
+from nfl_edge.live.schedule_2026 import load_schedule
 from nfl_edge.live.sleeper_qb import SleeperExpectedQBResolver
 from nfl_edge.live.state_2026 import Entering2026FootballState, bootstrap_entering_2026_state
 from nfl_edge.live.totals_features import materialize_live_totals_feature_block
-from nfl_edge.live.schedule_2026 import _utc as _schedule_utc, load_schedule
 
+MODEL_OUTPUT_STATUSES = V1_MODEL_OUTPUT_STATUSES | {"QUARANTINED"}
 SNAPSHOT_SCHEMA = "NFL_EDGE_LIVE_FOOTBALL_SNAPSHOT_V1"
 MODEL_VERSIONS = {
     "qb_elo": "qb-elo-v1.0.0",
@@ -200,6 +202,15 @@ def _prediction_identity(
     return f"football-input:{_sha(payload)[:24]}"
 
 
+def prepare_week(**kwargs) -> dict[str, Any]:
+    """Run the real bootstrap, history, feature and request gates without inference.
+
+    Reconciliation may change the schedule, so inference rebuilds current features;
+    the validated entering state can be reused. No prediction is produced here.
+    """
+    return score_week(**kwargs, _prepare_only=True)
+
+
 def score_week(
     *,
     repository_root: str | Path,
@@ -209,6 +220,7 @@ def score_week(
     entering_state: Entering2026FootballState | None = None,
     roof_resolver: RoofResolver | None = None,
     prior_live_inputs: FeatureInputs | None = None,
+    _prepare_only: bool = False,
 ) -> dict[str, Any]:
     """Score one canonical 2026 regular-season week without reading market data."""
     root = Path(repository_root).resolve()
@@ -235,8 +247,12 @@ def score_week(
     active_roof_resolver = roof_resolver or RoofResolver.from_file(
         root / DEFAULT_ROOF_STATUS_PATH
     )
+    from .roof import RoofResolution
     roof_by = {
-        str(game["game_id"]): active_roof_resolver.resolve(game)
+        str(game["game_id"]): (
+            RoofResolution(game["game_id"], None, "UNAVAILABLE", "input quarantine",
+                           game["context_source_at_utc"], None)
+            if game["roof_structure"] is None else active_roof_resolver.resolve(game))
         for game in schedule["games"]
     }
     if features.current_games.height != game_count:
@@ -262,31 +278,40 @@ def score_week(
         },
     ).validate()
 
-    current_expected = _current_expected_frame(features)
-    expected_result = predict_expected_margin_block(
-        history_games=state.expected_history,
-        current_games=current_expected,
-        prior_oos_predictions=list(state.expected_oos),
-        block=features.block,
-        candidate=state.expected_candidate,
-        shared=state.expected_shared,
-        run_id=f"live_{season}_week{week}_v1",
-        created_at=features.block.as_of_utc,
-    )
-    expected_by = {
-        str(row["game_id"]): float(row["expected_home_margin"])
-        for row in expected_result["predictions"]
-    }
+    if _prepare_only:
+        return {"state": state, "features": features, "request": request, "roof_by": roof_by}
 
-    qb_usable_ids = _qb_usable_game_ids(features)
+    from .input_isolation_2026 import model_failures, quarantine_output
+    def eligible(gid, model):
+        return not model_failures(schedule, gid, model)
+    current_expected = _current_expected_frame(features)
+    expected_current = current_expected.filter(pl.col("game_id").is_in([
+        gid for gid in current_expected["game_id"].to_list() if eligible(gid, "expected_margin")]))
+    expected_by = {}
+    if not expected_current.is_empty():
+        expected_result = predict_expected_margin_block(
+            history_games=state.expected_history,
+            current_games=expected_current,
+            prior_oos_predictions=list(state.expected_oos),
+            block=build_live_block(expected_current),
+            candidate=state.expected_candidate,
+            shared=state.expected_shared,
+            run_id=f"live_{season}_week{week}_v1",
+            created_at=features.block.as_of_utc,
+        )
+        expected_by = {
+            str(row["game_id"]): float(row["expected_home_margin"])
+            for row in expected_result["predictions"]
+        }
+    qb_usable_ids = tuple(gid for gid in _qb_usable_game_ids(features) if eligible(gid, "qb_elo"))
     qb_usable_set = set(qb_usable_ids)
     fixed_xgb_ids = tuple(sorted(
         game_id for game_id, resolution in roof_by.items()
-        if game_id in qb_usable_set and resolution.structure != "RETRACTABLE"
+        if game_id in qb_usable_set and eligible(game_id, "xgboost_v2") and resolution.structure != "RETRACTABLE"
     ))
     retractable_xgb_ids = tuple(sorted(
         game_id for game_id, resolution in roof_by.items()
-        if game_id in qb_usable_set and resolution.structure == "RETRACTABLE"
+        if game_id in qb_usable_set and eligible(game_id, "xgboost_v2") and resolution.structure == "RETRACTABLE"
     ))
     qb_by: dict[str, float] = {}
     xgb_by: dict[str, float] = {}
@@ -321,22 +346,24 @@ def score_week(
             for row in qb_result["predictions"]
         }
 
+    totals_ids = tuple(gid for gid in qb_usable_ids if eligible(gid, "ridge_totals_r4"))
+    if totals_ids:
         totals_qb = build_totals_qb_surface(
-            features.qb_features, game_ids=qb_usable_ids
+            features.qb_features, game_ids=totals_ids
         )
         totals_current = features.game_features.filter(
-            pl.col("game_id").is_in(list(qb_usable_ids))
+            pl.col("game_id").is_in(list(totals_ids))
         )
         totals_frozen = materialize_live_totals_feature_block(
             state=state.totals_state,
             current_games=totals_current,
             qb_surface=totals_qb,
-            block=qb_usable_block,
+            block=build_live_block(current_expected.filter(pl.col("game_id").is_in(list(totals_ids)))),
         )
         totals_result = predict_ridge_totals_r4_block(
             prior_history=state.totals_training,
             current_games=totals_frozen.model_frame,
-            block=qb_usable_block,
+            block=build_live_block(current_expected.filter(pl.col("game_id").is_in(list(totals_ids)))),
             binary_surface=binary_surface,
         )
         totals_by = {
@@ -404,6 +431,9 @@ def score_week(
         schedule_row = schedule_by[gid]
         football_context = {
             "context_version": schedule["context_version"],
+            "scheduled_start_utc": schedule_row["scheduled_start_utc"],
+            "input_failures": schedule.get("input_failures", {}).get(gid, []),
+            "surface_authority": schedule.get("surface_authority", {}).get(gid),
             "neutral_site": bool(schedule_row["neutral_site"]),
             "venue_id": schedule_row["venue_id"],
             "away_rest": schedule_row["away_rest"],
@@ -439,8 +469,8 @@ def score_week(
                 artifact_version=MODEL_VERSIONS["qb_elo"],
             )
             totals_output = _model_output(
-                status="AVAILABLE",
-                prediction=totals_by[gid],
+                status="AVAILABLE" if eligible(gid, "ridge_totals_r4") else "UNAVAILABLE",
+                prediction=totals_by.get(gid),
                 support="SUPPORTED",
                 input_identity=base_identity["ridge_totals_r4"],
                 artifact_version=model_versions["ridge_totals_r4"],
@@ -455,7 +485,7 @@ def score_week(
                     artifact_version=MODEL_VERSIONS["xgboost_v2"],
                     warnings=[f"Frozen XGBoost V2 warmup: {xgb_warmup_reason}"],
                 )
-            elif roof.structure == "RETRACTABLE":
+            elif roof.structure == "RETRACTABLE" and eligible(gid, "xgboost_v2"):
                 scenarios = {
                     "open": xgb_open_by[gid],
                     "closed": xgb_closed_by[gid],
@@ -495,8 +525,8 @@ def score_week(
                     })
             else:
                 xgb_output = _model_output(
-                    status="AVAILABLE",
-                    prediction=xgb_by[gid],
+                    status="AVAILABLE" if eligible(gid, "xgboost_v2") else "UNAVAILABLE",
+                    prediction=xgb_by.get(gid),
                     support="SUPPORTED",
                     input_identity=base_identity["xgboost_v2"],
                     artifact_version=MODEL_VERSIONS["xgboost_v2"],
@@ -530,12 +560,16 @@ def score_week(
             )
 
         expected_output = _model_output(
-            status="AVAILABLE",
-            prediction=expected_by[gid],
+            status="AVAILABLE" if eligible(gid, "expected_margin") else "UNAVAILABLE",
+            prediction=expected_by.get(gid),
             support="SUPPORTED",
             input_identity=base_identity["expected_margin"],
             artifact_version=MODEL_VERSIONS["expected_margin"],
         )
+        qb_output = quarantine_output(qb_output, model_failures(schedule, gid, "qb_elo"))
+        xgb_output = quarantine_output(xgb_output, model_failures(schedule, gid, "xgboost_v2"))
+        totals_output = quarantine_output(totals_output, model_failures(schedule, gid, "ridge_totals_r4"))
+        expected_output = quarantine_output(expected_output, model_failures(schedule, gid, "expected_margin"))
         game_rows.append(
             {
                 "game_id": gid,
@@ -543,10 +577,12 @@ def score_week(
                 "week": week,
                 "away_team": away_team,
                 "home_team": home_team,
-                "kickoff_at_utc": str(schedule_row["scheduled_start_utc"]),
+                "kickoff_at_utc": schedule_row["scheduled_start_utc"],
                 "neutral_site": bool(schedule_row["neutral_site"]),
                 "venue": schedule_row["venue"],
                 "roof": roof_by[gid].provenance(),
+                "input_failures": schedule.get("input_failures", {}).get(gid, []),
+                "surface_authority": schedule.get("surface_authority", {}).get(gid),
                 "quarterbacks": {"home": home_qb, "away": away_qb},
                 "football_outputs": {
                     "qb_elo": qb_output,

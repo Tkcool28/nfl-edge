@@ -157,7 +157,24 @@ def build_request_plan(schedule: Mapping[str, Any]) -> dict[str, Any]:
         raise LiveMarketError("live market request requires a canonical 2026 regular-season schedule")
     if not games:
         raise LiveMarketError("canonical weekly schedule must contain at least one game")
-    kickoffs = sorted(_parse_utc(str(game["scheduled_start_utc"])) for game in games)
+    from .input_isolation_2026 import validate_failures
+    try:
+        validate_failures(schedule, {game["game_id"] for game in games})
+    except ValueError as exc:
+        raise LiveMarketError(str(exc)) from exc
+    eligible = []
+    for game in games:
+        reasons = {item.get("reason_code") for item in schedule.get("input_failures", {}).get(game["game_id"], [])}
+        if game.get("scheduled_start_utc") is None and "KICKOFF_UNCERTAIN" not in reasons:
+            raise LiveMarketError("null canonical kickoff requires typed KICKOFF_UNCERTAIN quarantine")
+        if "KICKOFF_UNCERTAIN" not in reasons:
+            eligible.append(game)
+    if not eligible:
+        return {"endpoint": f"{API_BASE}/sports/{SPORT_KEY}/odds/", "params": {},
+                "request_count": 0, "expected_credit_cost": 0,
+                "reason": "no eligible known kickoff", "sport": SPORT_KEY,
+                "bookmakers": list(BOOKMAKER_KEYS), "markets": list(MARKET_KEYS)}
+    kickoffs = sorted(_parse_utc(str(game["scheduled_start_utc"])) for game in eligible)
     pad = MATCH_KICKOFF_TOLERANCE_SECONDS
     start = datetime.fromtimestamp(kickoffs[0].timestamp() - pad, tz=timezone.utc)
     end = datetime.fromtimestamp(kickoffs[-1].timestamp() + pad, tz=timezone.utc)
@@ -171,6 +188,7 @@ def build_request_plan(schedule: Mapping[str, Any]) -> dict[str, Any]:
             "commenceTimeFrom": start.isoformat(timespec="seconds").replace("+00:00", "Z"),
             "commenceTimeTo": end.isoformat(timespec="seconds").replace("+00:00", "Z"),
         },
+        "request_count": 1,
         "expected_credit_cost": expected_credit_cost(),
         "sport": SPORT_KEY,
         "bookmakers": list(BOOKMAKER_KEYS),
@@ -195,11 +213,13 @@ def acquire_live_response(
     """
     if not live:
         raise LiveMarketError("live Odds API acquisition requires the explicit live=True gate")
+    plan = build_request_plan(schedule)
+    if not plan["request_count"]:
+        raise LiveMarketError("no eligible known kickoff; zero provider requests permitted (use saved replay)")
     key = api_key or os.environ.get("ODDS_API_KEY")
     if not key:
         raise LiveMarketError("ODDS_API_KEY is required for explicit live acquisition")
 
-    plan = build_request_plan(schedule)
     params = dict(plan["params"])
     params["apiKey"] = key
     client = session or requests.Session()
@@ -327,6 +347,8 @@ def _event_candidates(
     for game in schedule_games:
         if str(game.get("home_team")) != home or str(game.get("away_team")) != away:
             continue
+        if game["scheduled_start_utc"] is None:
+            continue
         kickoff = _parse_utc(str(game["scheduled_start_utc"]))
         if abs((commence - kickoff).total_seconds()) <= MATCH_KICKOFF_TOLERANCE_SECONDS:
             candidates.append(str(game["game_id"]))
@@ -338,7 +360,10 @@ def match_provider_events(
     events: Sequence[Mapping[str, Any]],
 ) -> tuple[dict[str, str], dict[str, Any]]:
     """Fail closed on ambiguous events or duplicate provider->canonical mappings."""
-    games = list(schedule.get("games") or [])
+    build_request_plan(schedule)  # Reject untyped null corruption before matching.
+    games = [g for g in schedule.get("games", []) if not any(
+        item.get("reason_code") == "KICKOFF_UNCERTAIN"
+        for item in schedule.get("input_failures", {}).get(g["game_id"], []))]
     canonical_ids = {str(game["game_id"]) for game in games}
     mapping: dict[str, str] = {}
     unmatched_events: list[str] = []
@@ -348,6 +373,21 @@ def match_provider_events(
 
     for index, event in enumerate(events):
         event_id = str(event.get("id") or f"event-index-{index}")
+        try:
+            _parse_utc(event.get("commence_time"))
+        except LiveMarketError:
+            pair = (_normalized_team(event.get("away_team")), _normalized_team(event.get("home_team")))
+            exact = [g for g in schedule["games"] if (g["away_team"], g["home_team"]) == pair]
+            if len(exact) == 1:
+                gid = exact[0]["game_id"]
+                recovery = schedule.get("active_kickoff_recovery", {}).get(gid, {})
+                quarantined = any(r["reason_code"] == "KICKOFF_UNCERTAIN"
+                                  for r in schedule.get("input_failures", {}).get(gid, []))
+                if quarantined or (recovery.get("odds_event_id") == event_id
+                                   and recovery.get("provider_source_value") == event.get("commence_time")):
+                    unmatched_events.append(event_id)
+                    continue  # A repaired football clock is not a repaired provider offer.
+            raise
         candidates = _event_candidates(event, games)
         if len(candidates) == 0:
             unmatched_events.append(event_id)
@@ -444,6 +484,9 @@ def normalize_market_snapshot(
 ) -> dict[str, Any]:
     """Normalize the eligible events while preserving the raw capture's identity."""
     acquired = _parse_utc(acquired_at_utc)
+    event_ids = [event.get("id") for event in events]
+    if any(not isinstance(gid, str) or not gid for gid in event_ids) or len(event_ids) != len(set(event_ids)):
+        raise LiveMarketError("invalid or duplicate provider event identity")
     excluded_ids = set()
     schedule_by_id = {game["game_id"]: game for game in schedule["games"]}
     for exclusion in started_game_exclusions:
@@ -463,8 +506,17 @@ def normalize_market_snapshot(
         ):
             raise LiveMarketError(f"invalid started-game market exclusion for {game['game_id']}")
         excluded_ids.add(event_id)
-    processing_events = [event for event in events if str(event.get("id")) not in excluded_ids]
+    from .input_isolation_2026 import model_failures
+    uncertain_pairs = {(game["away_team"], game["home_team"]) for game in schedule["games"]
+                       if model_failures(schedule, game["game_id"], "expected_margin")}
+    processing_events = [event for event in events if str(event.get("id")) not in excluded_ids
+                         and (_normalized_team(event.get("away_team")),
+                              _normalized_team(event.get("home_team"))) not in uncertain_pairs]
     mapping, audit = match_provider_events(schedule, processing_events)
+    if uncertain_pairs:
+        audit["quarantined_game_ids"] = sorted(game["game_id"] for game in schedule["games"]
+            if (game["away_team"], game["home_team"]) in uncertain_pairs)
+        audit["provider_events_returned"] = len(events)
     if started_game_exclusions:
         audit["started_game_exclusions"] = sorted(
             (dict(row) for row in started_game_exclusions), key=lambda row: row["game_id"],

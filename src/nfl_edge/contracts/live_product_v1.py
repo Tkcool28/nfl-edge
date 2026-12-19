@@ -1,4 +1,4 @@
-"""NFL EDGE live product/backend contract V1 public import surface."""
+"""Stable backend import surface; product validation dispatches explicit V1/V2 envelopes."""
 from nfl_edge.contracts.common_v1 import (
     BOOKS,
     EXACT_OFFER_SCHEMA_VERSION,
@@ -17,12 +17,12 @@ from nfl_edge.contracts.market_qb_v1 import (
     validate_market_offer,
     validate_qb_context,
 )
+from nfl_edge.contracts.product_api import validate_product_snapshot
 from nfl_edge.contracts.product_api_v1 import (
     validate_exact_offer_request,
     validate_exact_offer_response,
     validate_game,
     validate_headline,
-    validate_product_snapshot,
 )
 from nfl_edge.contracts.runtime_interfaces_v1 import (
     ExpectedQBResolution,
@@ -41,7 +41,7 @@ API_ENDPOINTS = {
     "GET /api/v1/health": (
         "health and last-refresh metadata; may be stale while prior valid product remains served"
     ),
-    "GET /api/v1/product/latest": "latest complete validated NFL_EDGE_PRODUCT_API_V1 snapshot",
+    "GET /api/v1/product/latest": "latest complete validated product snapshot (explicit V1/V2 schema identity)",
     "GET /api/v1/games": "game board from latest complete product snapshot",
     "GET /api/v1/games/{game_id}": "one game from latest complete product snapshot or 404",
     "POST /api/v1/evaluate-offer": "one exact retail offer through the existing frozen evaluator/product-policy path",

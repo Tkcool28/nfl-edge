@@ -45,7 +45,7 @@ def _wire_active_schedule(monkeypatch: pytest.MonkeyPatch, tmp_path: Path, *, we
         "resolve_active_schedule",
         lambda *args, **kwargs: SimpleNamespace(
             path=path,
-            payload={"season": 2026, "week": week, "schedule_version": f"test-week-{week}", "games": [{}]},
+            payload=kickoff_sources(week_number=week)[0],
             season=2026,
             week=week,
             rollover_at_utc="2026-09-08T12:00:00Z",
@@ -63,6 +63,7 @@ def _wire_success(monkeypatch: pytest.MonkeyPatch, tmp_path: Path, calls: list[s
         "score_week",
         lambda **kwargs: calls.append("score") or {"games": [{"id": "g"}], "snapshot_sha256": "a" * 64},
     )
+    monkeypatch.setattr(refresh, "prepare_week", lambda **kw: {"state": None})
     monkeypatch.setattr(refresh, "canonical_snapshot_bytes", lambda value: b"football")
     monkeypatch.setattr(
         refresh, "_validate_football", lambda path: {"games": [{"id": "g"}], "snapshot_sha256": "a" * 64}
@@ -319,19 +320,13 @@ def test_sleeper_failure_prevents_scoring_and_provider(monkeypatch: pytest.Monke
     assert summary["provider_request_count"] == 0
 
 
-def test_scoring_failure_prevents_provider(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
-    calls: list[str] = []
-    _wire_active_schedule(monkeypatch, tmp_path)
-    monkeypatch.setattr(refresh, "_validate_sleeper", lambda config: _FreshSleeper())
-    monkeypatch.setattr(refresh, "load_overrides", lambda path: {})
-    monkeypatch.setattr(refresh, "SleeperExpectedQBResolver", lambda source, overrides: object())
+def test_scoring_failure_preflight_is_zero_cost(monkeypatch, tmp_path):
+    calls = []
+    _wire_success(monkeypatch, tmp_path, calls)
     monkeypatch.setattr(refresh, "score_week", lambda **kwargs: (_ for _ in ()).throw(RuntimeError("score failed")))
-    monkeypatch.setattr(refresh, "acquire_live_response", lambda **kwargs: calls.append("provider"))
-
     outcome, summary = refresh.run_refresh(_config(tmp_path))
-
     assert outcome is refresh.RefreshOutcome.SCORING_FAILED
-    assert calls == []
+    assert calls == ["sleeper"]
     assert summary["provider_request_count"] == 0
 
 
@@ -650,20 +645,37 @@ def test_odds_kickoff_disagreement_checks_espn_after_single_pull(monkeypatch, tm
     (tmp_path / "raw.meta.json").write_bytes(sidecar)
     if not confirmed:
         scoreboard["events"].pop()
+    # Partial confirmations must preserve the same immutable-history gate.
+    from dataclasses import replace
+    compatibility_calls = []
+    monkeypatch.setattr(refresh, "require_prospective_kickoff_compatibility",
+                        lambda schedule, **kw: compatibility_calls.append(schedule))
 
     def espn(url):
         calls.append("ESPN")
         return json.dumps(scoreboard).encode()
 
     monkeypatch.setattr(verification, "_espn_scoreboard", espn)
-    config = _config(tmp_path)
+    monkeypatch.setattr(verification, "acquire_espn_evidence", lambda url: (espn(url), "2026-09-09T00:05:01Z"))
+    from datetime import datetime
+
+    from nfl_edge.live import active_input_recovery_2026 as recovery
+
+    class RecoveryClock(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return cls.fromisoformat("2026-09-09T00:05:02+00:00")
+
+    monkeypatch.setattr(recovery, "datetime", RecoveryClock)
+    config = replace(_config(tmp_path), prospective_dir=tmp_path / "prospective-runtime")
     outcome, summary = refresh.run_refresh(config)
+    assert len(compatibility_calls) == 1
     assert summary["provider_request_count"] == 1
     assert summary["credits_consumed"] == 3
     assert summary["credits_remaining"] == 97
     assert summary["credits_consumed"] == 3
     assert summary["credits_remaining"] == 97
-    assert calls[:4] == ["sleeper", "score", "provider", "ESPN"]
+    assert calls[:5] == ["sleeper", "score", "provider", "ESPN", "score"]
     assert calls.count("provider") == calls.count("ESPN") == 1
     run_dir = config.run_root / summary["run_id"]
     report = json.loads((run_dir / "schedule-reconciliation.json").read_text())
@@ -673,13 +685,17 @@ def test_odds_kickoff_disagreement_checks_espn_after_single_pull(monkeypatch, tm
     assert (tmp_path / "raw.meta.json").read_bytes() == sidecar
     if confirmed:
         assert outcome is refresh.RefreshOutcome.SUCCESS
-        assert calls[4:6] == ["score", "normalize"]
+        assert calls[5] == "normalize"
+        assert calls.count("score") == 2  # Reconciliation invalidates the tentative score.
         assert report["status"] == "KICKOFF_CONFIRMED"
         assert (run_dir / "reconciled-schedule.json").is_file()
     else:
-        assert outcome is refresh.RefreshOutcome.SCHEDULE_NOT_READY
-        assert report["status"] == "KICKOFF_UNCONFIRMED"
-        assert "publish" not in calls
+        assert outcome is refresh.RefreshOutcome.SUCCESS
+        assert report["status"] == "GAMES_QUARANTINED"
+        revised = json.loads((run_dir / "reconciled-schedule.json").read_text())
+        assert set(revised["input_failures"]) == {"2026_01_PIT_PHI"}
+        assert report["confirmed_game_ids"] == ["2026_01_JAX_NYG"]
+        assert "publish" in calls
 
 
 def test_missing_provider_configuration_records_no_request(monkeypatch, tmp_path):
@@ -737,7 +753,9 @@ def test_started_game_replay_reuses_football_and_retains_both_raw_captures(monke
     original_normalizer = refresh.normalize_market_snapshot
 
     def observe_normalization(**kwargs):
-        assert kwargs["schedule"] is schedule
+        assert kwargs["schedule"]["games"] == schedule["games"]
+        assert set(kwargs["schedule"]["input_failures"]) == {"2026_01_JAX_NYG"}
+        assert kwargs["schedule"]["input_failures"]["2026_01_JAX_NYG"][0]["reason_code"] == "KICKOFF_UNCERTAIN"
         assert len(kwargs["events"]) == 2
         assert [row["game_id"] for row in kwargs["started_game_exclusions"]] == ["2026_01_JAX_NYG"]
         return original_normalizer(**kwargs)
@@ -745,11 +763,93 @@ def test_started_game_replay_reuses_football_and_retains_both_raw_captures(monke
     monkeypatch.setattr(refresh, "normalize_market_snapshot", observe_normalization)
     outcome, summary = refresh.run_refresh(config)
     assert outcome is refresh.RefreshOutcome.SUCCESS
-    assert calls.count("score") == 1
+    assert calls.count("score") == 2  # Reconciliation invalidates the tentative score.
     assert summary["schedule_reconciliation_status"] == "STARTED_GAMES_EXCLUDED"
     assert summary["credits_consumed"] == summary["provider_request_count"] == 0
     assert summary["capture_credits_consumed"] == 3 and summary["capture_credits_remaining"] == 446
     run = config.run_root / summary["run_id"]
     assert (run / "raw" / config.market_response.name).read_bytes() == raw
     assert (run / "raw/espn-scoreboard.json").read_bytes() == espn_raw
-    assert not (run / "reconciled-schedule.json").exists()
+    assert json.loads((run / "reconciled-schedule.json").read_text())["input_failures"]
+
+@pytest.mark.parametrize("defect", ["bootstrap artifact", "shared history", "feature contract"])
+def test_shared_scoring_preparation_failure_is_zero_cost(monkeypatch, tmp_path, defect):
+    calls = []
+    _wire_success(monkeypatch, tmp_path, calls)
+    from nfl_edge.live import scorer_2026 as scorer
+    monkeypatch.setattr(refresh, "prepare_week", scorer.prepare_week)
+    monkeypatch.setattr(scorer, "load_schedule", lambda path: kickoff_sources(week_number=1)[0])
+    def fail(*a, **kw):
+        raise RuntimeError(defect)
+    if defect == "feature contract":
+        monkeypatch.setattr(scorer, "bootstrap_entering_2026_state", lambda root: object())
+        monkeypatch.setattr(scorer, "build_live_week_features", fail)
+    else:
+        monkeypatch.setattr(scorer, "bootstrap_entering_2026_state", fail)
+    outcome, summary = refresh.run_refresh(_config(tmp_path))
+    assert outcome is refresh.RefreshOutcome.SCORING_FAILED
+    assert summary["provider_request_count"] == 0
+    assert "provider" not in calls and "publish" not in calls
+
+def test_scoring_failure_after_reconcile_discards_tentative_and_never_publishes(monkeypatch, tmp_path):
+    calls = []
+    _wire_success(monkeypatch, tmp_path, calls)
+    def reconcile(schedule, events, **kwargs):
+        revised = json.loads(json.dumps(schedule))
+        revised['schedule_version'] += '_RECONCILED'
+        return revised, {'status': 'KICKOFF_CONFIRMED'}
+    monkeypatch.setattr(refresh, 'reconcile_market_kickoffs', reconcile)
+    def score(**kwargs):
+        calls.append('score')
+        if calls.count('score') == 2:
+            raise RuntimeError('post-reconcile scoring failed')
+        return {'games': [{'id': 'g'}], 'snapshot_sha256': 'a' * 64}
+    monkeypatch.setattr(refresh, 'score_week', score)
+    outcome, summary = refresh.run_refresh(_config(tmp_path))
+    assert outcome is refresh.RefreshOutcome.SCORING_FAILED
+    assert calls == ['sleeper', 'score', 'provider', 'score']
+    assert summary['provider_request_count'] == 1
+    assert summary.get('football_snapshot_sha256') is None
+    assert not list((tmp_path / 'runs').glob('*/football/*.json'))
+
+def test_surface_recovery_is_wired_before_final_score_and_history_guard(monkeypatch, tmp_path):
+    from dataclasses import replace
+
+    from nfl_edge.live.schedule_materializer_2026 import build_week_schedule
+    from nfl_edge.live.surface_authority_2026 import SurfaceAuthority, SurfaceGameInputError
+    from tests.live.test_binary_surface_authority_2026 import registry_row
+
+    calls = []
+    _wire_success(monkeypatch, tmp_path, calls)
+    authority = SurfaceAuthority()
+    gid = next(g for g in authority.games if g.startswith('2026_01_'))
+    row = dict(registry_row(gid, authority.games[gid]), gametime='13:00', away_rest='7', home_rest='7', roof='outdoors')
+    observed = '2026-11-28T18:00:00Z'
+    def unresolved(*a):
+        raise SurfaceGameInputError('unavailable at first attempt')
+    schedule = build_week_schedule([row], season=2026, week=1, observed_at_utc=observed,
+        resolve_binary_surface=unresolved, isolate_game_inputs=True)
+    active = refresh.resolve_active_schedule()
+    active.path.parent.mkdir(parents=True)
+    active.path.write_text(json.dumps(schedule))
+    active.payload = schedule
+    monkeypatch.setattr(refresh, 'resolve_active_schedule', lambda *a, **kw: active)
+    scored = []
+    original_score = refresh.score_week
+    def score(**kw):
+        scored.append(json.loads(kw['schedule_path'].read_text()))
+        return original_score(**kw)
+    monkeypatch.setattr(refresh, 'score_week', score)
+    guarded = []
+    monkeypatch.setattr(refresh, 'require_prospective_kickoff_compatibility', lambda s, **kw: guarded.append(s))
+    config = replace(_config(tmp_path, live=False), prediction_as_of_utc=observed,
+                     prospective_dir=tmp_path / 'prospective')
+    outcome, summary = refresh.run_refresh(config)
+    assert outcome is refresh.RefreshOutcome.SUCCESS
+    assert len(scored) == 2
+    assert scored[0]['games'][0]['surface'] is None
+    assert scored[1]['surface_authority'][gid]['surface_class'] in {'grass', 'artificial'}
+    assert len(guarded) == 1
+    assert guarded[0] == scored[1]
+    assert summary['provider_request_count'] == 0
+    assert summary['schedule_reconciliation_status'] is None

@@ -13,7 +13,6 @@ from nfl_edge.prospective.capture_v1 import (
     load_publications,
     write_publication_snapshot,
 )
-
 from nfl_edge.prospective.common_v1 import ProspectiveCardError, parse_utc
 
 RUNTIME_CAPTURE_SCHEMA_VERSION = "NFL_EDGE_PROSPECTIVE_CARD_RUNTIME_CAPTURE_V1"
@@ -34,13 +33,46 @@ def require_prospective_kickoff_compatibility(
     """Prevent a revised slate from conflicting with immutable lane history."""
     season, week = schedule["season"], schedule["week"]
     directory = runtime_publications_dir(runtime_root, season=season, week=week)
-    kickoffs = {game["game_id"]: parse_utc(game["scheduled_start_utc"]) for game in schedule["games"]}
+    from nfl_edge.live.input_isolation_2026 import validate_failures
+
+    game_ids = [game["game_id"] for game in schedule["games"]]
+    if len(game_ids) != len(set(game_ids)):
+        raise ProspectiveCardError("duplicate active schedule game identity")
+    validate_failures(schedule, set(game_ids))
+    kickoffs = {}
+    unknown = set()
+    for game in schedule["games"]:
+        gid = game["game_id"]
+        if game["scheduled_start_utc"] is None:
+            if not any(row["reason_code"] == "KICKOFF_UNCERTAIN"
+                       for row in schedule.get("input_failures", {}).get(gid, [])):
+                raise ProspectiveCardError("null kickoff requires explicit game quarantine")
+            # Unknown is not a revision of immutable history. This game cannot
+            # produce a new actionable lane; retain prior lane evidence verbatim.
+            unknown.add(gid)
+        else:
+            kickoffs[gid] = parse_utc(game["scheduled_start_utc"])
     for publication in load_publications(directory):
         if (publication["season"], publication["week"]) != (season, week):
             raise ProspectiveCardError("prospective publication season or week differs from active schedule")
         for lane_key, lane in publication["lanes"].items():
             game_id = lane.get("game_id")
             if game_id is None:
+                continue
+            if lane.get("kickoff_at_utc", "MISSING") is None:
+                provenance = publication.get("creation_provenance", {})
+                if (
+                    provenance.get("kickoff_boundary_status") != "INCOMPLETE_KICKOFF_UNCERTAIN"
+                    or game_id not in provenance.get("unknown_kickoff_game_ids", [])
+                    or lane.get("state") == "BET"
+                    or lane.get("recommended_units") != 0
+                    or game_id not in set(game_ids)
+                ):
+                    raise ProspectiveCardError("invalid null kickoff in immutable prospective lane")
+                # Non-actionable unknown-time evidence is not a known kickoff
+                # assertion and must never become pregame coverage after recovery.
+                continue
+            if game_id in unknown:
                 continue
             if game_id not in kickoffs or parse_utc(lane["kickoff_at_utc"]) != kickoffs[game_id]:
                 raise ProspectiveCardError(

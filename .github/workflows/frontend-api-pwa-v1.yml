@@ -60,6 +60,7 @@ jobs:
           node --check frontend/market-compare.js
           node --check frontend/sw.js
           python -m py_compile scripts/serve_frontend_backend_smoke_v1.py scripts/build_frontend_ui_preview_v1.py
+          pytest -q tests/contracts/test_product_api_version_migration.py
           pytest -q tests/frontend/test_frontend_static_contract_v1.py
           pytest -q tests/frontend/test_pwa_icon_integrity_v1.py
           node --test frontend/tests/*.test.mjs

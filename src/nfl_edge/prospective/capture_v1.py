@@ -87,6 +87,10 @@ def _lane_record(
     game: Mapping[str, Any] | None,
     selector_version: str | None,
 ) -> dict[str, Any]:
+    if game is not None and game["kickoff_at_utc"] is None and (
+        headline.get("state") == "BET" or float(headline.get("recommended_units") or 0.0) > 0
+    ):
+        raise ProspectiveCardError("unknown kickoff cannot furnish an actionable prospective lane")
     normalized_selection = None if headline.get("selection") is None else str(headline["selection"])
     row: dict[str, Any] = {
         "lane_key": lane_key,
@@ -95,7 +99,7 @@ def _lane_record(
         "game_id": None if headline.get("game_id") is None else str(headline["game_id"]),
         "away_team": None if game is None else str(game["away_team"]),
         "home_team": None if game is None else str(game["home_team"]),
-        "kickoff_at_utc": None if game is None else str(game["kickoff_at_utc"]),
+        "kickoff_at_utc": None if game is None else game["kickoff_at_utc"],
         "market": None if headline.get("market") is None else str(headline["market"]),
         "selection": normalized_selection,
         "normalized_selection": normalized_selection,
@@ -141,10 +145,12 @@ def build_publication_snapshot(
 
     source_sha = source_product_sha256(validated)
     games = _game_index(validated)
-    game_kickoffs = [str(game["kickoff_at_utc"]) for game in games.values()]
+    unknown_kickoff_ids = sorted(gid for gid, game in games.items() if game["kickoff_at_utc"] is None)
+    game_kickoffs = [game["kickoff_at_utc"] for game in games.values() if game["kickoff_at_utc"] is not None]
+    # A known-only maximum is not a complete-week scheduling boundary.
     week_last_kickoff_at_utc = (
         max(game_kickoffs, key=parse_utc)
-        if game_kickoffs
+        if game_kickoffs and not unknown_kickoff_ids
         else None
     )
     selector_versions = dict(validated["selector_versions"])
@@ -207,6 +213,8 @@ def build_publication_snapshot(
             "source": "CANONICAL_PUBLISHED_PRODUCT",
             "provider_calls": 0,
             "user_specific_data_included": False,
+            "kickoff_boundary_status": "INCOMPLETE_KICKOFF_UNCERTAIN" if unknown_kickoff_ids else "COMPLETE",
+            "unknown_kickoff_game_ids": unknown_kickoff_ids,
         },
     }
 

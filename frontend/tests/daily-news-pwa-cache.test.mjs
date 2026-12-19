@@ -12,9 +12,9 @@ test('Daily News API-client shell contract uses a fresh cache identity', () => {
   const api = read('api.js');
   const news = read('news.js');
 
-  assert.match(sw, /SHELL_REVISION='daily-news-api-client-v1'/);
-  assert.match(sw, /CACHE_NAME='nfl-edge-shell-v22'/);
-  assert.doesNotMatch(sw, /nfl-edge-shell-v21/);
+  assert.match(sw, /SHELL_REVISION='game-local-input-quarantine-v1'/);
+  assert.match(sw, /CACHE_NAME='nfl-edge-shell-v23'/);
+  assert.doesNotMatch(sw, /nfl-edge-shell-v(?:21|22)/);
   assert.match(sw, /['"]\.\/api\.js['"]/);
   assert.match(sw, /caches\.delete\(CACHE_NAME\)/);
   assert.match(sw, /fetch\(path,\{cache:'reload'\}\)/);

@@ -89,6 +89,11 @@ def validate_schedule(payload: dict[str, Any]) -> dict[str, Any]:
         "venue", "venue_id", "away_rest", "home_rest", "surface", "roof_type",
         "roof_structure", "context_source_at_utc",
     }
+    from .input_isolation_2026 import validate_failures
+    try:
+        validate_failures(payload, {game.get("game_id") for game in games if isinstance(game, dict)})
+    except ValueError as exc:
+        raise LiveScheduleError(str(exc)) from exc
     seen_games: set[str] = set()
     seen_teams: set[str] = set()
     prior_key: tuple[datetime, str] | None = None
@@ -110,7 +115,11 @@ def validate_schedule(payload: dict[str, Any]) -> dict[str, Any]:
         if not isinstance(game["neutral_site"], bool):
             raise LiveScheduleError(f"game[{index}].neutral_site must be boolean")
 
-        kickoff = _utc(str(game["scheduled_start_utc"]), field=f"game[{index}].scheduled_start_utc")
+        reasons = {row["reason_code"] for row in payload.get("input_failures", {}).get(gid, [])}
+        if game["scheduled_start_utc"] is None and "KICKOFF_UNCERTAIN" in reasons:
+            kickoff = datetime.max.replace(tzinfo=timezone.utc)
+        else:
+            kickoff = _utc(str(game["scheduled_start_utc"]), field=f"game[{index}].scheduled_start_utc")
         key = kickoff, gid
         if prior_key is not None and key < prior_key:
             raise LiveScheduleError("schedule must be chronological then game_id")
@@ -118,14 +127,19 @@ def validate_schedule(payload: dict[str, Any]) -> dict[str, Any]:
 
         _required_text(game["venue"], field=f"game[{index}].venue")
         _required_text(game["venue_id"], field=f"game[{index}].venue_id")
-        _required_text(game["surface"], field=f"game[{index}].surface")
+        reasons = {row["reason_code"] for row in payload.get("input_failures", {}).get(gid, [])}
+        if not (game["surface"] is None and "SURFACE_AUTHORITY_UNRESOLVED" in reasons):
+            _required_text(game["surface"], field=f"game[{index}].surface")
         for rest_field in ("away_rest", "home_rest"):
             value = game[rest_field]
+            if value is None and "REST_INPUT_INVALID" in reasons:
+                continue
             if isinstance(value, bool) or not isinstance(value, int) or value < 0:
                 raise LiveScheduleError(f"game[{index}].{rest_field} must be a non-negative integer")
         structure = str(game["roof_structure"]).upper()
         roof = game["roof_type"]
-        if structure not in {"FIXED", "OUTDOOR", "RETRACTABLE"}:
+        unknown_roof = (game["roof_structure"] is None and roof is None and "ROOF_INPUT_INVALID" in reasons)
+        if not unknown_roof and structure not in {"FIXED", "OUTDOOR", "RETRACTABLE"}:
             raise LiveScheduleError(f"game[{index}].roof_structure is unsupported")
         if structure == "RETRACTABLE":
             if roof is not None:
@@ -133,7 +147,7 @@ def validate_schedule(payload: dict[str, Any]) -> dict[str, Any]:
         elif structure == "FIXED":
             if roof != "dome":
                 raise LiveScheduleError(f"game[{index}] fixed roof must use dome")
-        elif roof != "outdoors":
+        elif not unknown_roof and roof != "outdoors":
             raise LiveScheduleError(f"game[{index}] outdoor venue must use outdoors")
         _utc(str(game["context_source_at_utc"]), field=f"game[{index}].context_source_at_utc")
 
@@ -144,11 +158,13 @@ def validate_schedule(payload: dict[str, Any]) -> dict[str, Any]:
         from .surface_authority_2026 import SurfaceAuthorityError, validate_record
 
         records = payload["surface_authority"]
-        if not isinstance(records, dict) or set(records) != seen_games:
+        unresolved = {game["game_id"] for game in games if game["surface"] is None}
+        if not isinstance(records, dict) or set(records) != seen_games - unresolved:
             raise LiveScheduleError("binary surface authority game coverage drift")
         try:
             for game in games:
-                validate_record(records[game["game_id"]], game)
+                if game["game_id"] not in unresolved:
+                    validate_record(records[game["game_id"]], game)
         except (KeyError, TypeError, SurfaceAuthorityError) as exc:
             raise LiveScheduleError(f"invalid binary surface authority: {exc}") from exc
 
@@ -187,7 +203,10 @@ def schedule_to_frame(payload: dict[str, Any], *, prediction_as_of_utc: str):
             "week": week,
             "home_team": game["home_team"],
             "away_team": game["away_team"],
-            "gameday": game["scheduled_start_utc"][:10],
+            "gameday": (
+                game["scheduled_start_utc"][:10] if game["scheduled_start_utc"]
+                else payload.get("source_gamedays", {}).get(game["game_id"])
+            ),
             "home_score": None,
             "away_score": None,
             "target_available": False,
@@ -204,7 +223,7 @@ def schedule_to_frame(payload: dict[str, Any], *, prediction_as_of_utc: str):
             "prediction_as_of_utc": prediction_as_of_utc,
         })
     return pl.DataFrame(rows).with_columns(
-        pl.col("scheduled_start_utc").str.to_datetime(time_zone="UTC"),
+        pl.col("scheduled_start_utc").cast(pl.String).str.to_datetime(time_zone="UTC"),
         pl.col("prediction_as_of_utc").str.to_datetime(time_zone="UTC"),
         pl.col("home_score").cast(pl.Int32),
         pl.col("away_score").cast(pl.Int32),
@@ -214,8 +233,18 @@ def schedule_to_frame(payload: dict[str, Any], *, prediction_as_of_utc: str):
 def rollover_at_utc(payload: dict[str, Any]) -> datetime:
     """Tuesday 06:00 America/Denver preceding the first kickoff in the slate."""
     validate_schedule(payload)
-    first = min(_utc(str(game["scheduled_start_utc"]), field="scheduled_start_utc") for game in payload["games"])
-    local = first.astimezone(DENVER)
+    dates = [(_utc(game["scheduled_start_utc"], field="scheduled_start_utc").astimezone(DENVER).date()
+              if game["scheduled_start_utc"] else None) for game in payload["games"]]
+    for value in payload.get("source_gamedays", {}).values():
+        if value is not None:
+            try:
+                dates.append(datetime.strptime(value, "%Y-%m-%d").date())
+            except (TypeError, ValueError) as exc:
+                raise LiveScheduleError("invalid source gameday") from exc
+    known = [day for day in dates if day is not None]
+    if not known:
+        raise LiveScheduleError("cannot establish shared active-week boundary")
+    local = datetime.combine(min(known), ROLLOVER_LOCAL_TIME, tzinfo=DENVER)
     days_since_tuesday = (local.weekday() - 1) % 7
     rollover_date = (local - timedelta(days=days_since_tuesday)).date()
     return datetime.combine(rollover_date, ROLLOVER_LOCAL_TIME, tzinfo=DENVER).astimezone(timezone.utc)

@@ -22,8 +22,8 @@ from nfl_edge.features.qb import build_qb_pregame_features
 from nfl_edge.features.team import build_team_pregame_features
 from nfl_edge.holdout.xgboost_inputs_2025 import assemble_candidate1_xgboost_surface
 from nfl_edge.live.model_adapters import LiveBlock, build_live_block
-from nfl_edge.live.sleeper_qb import SleeperExpectedQBResolver
 from nfl_edge.live.schedule_2026 import load_schedule, schedule_to_frame
+from nfl_edge.live.sleeper_qb import SleeperExpectedQBResolver
 
 LIVE_AVAILABILITY_RULE = "LIVE_EXPLICIT_PREDICTION_AS_OF_UTC_V1"
 QB_SCOREABLE_STATES = frozenset({"RESOLVED", "NEW_PLAYER", "OVERRIDDEN"})
@@ -259,7 +259,10 @@ def build_live_week_features(
     )
     if combined["game_id"].n_unique() != combined.height:
         raise LiveFeatureError("historical + live game identity collision")
-    availability = build_weekly_availability(combined, _availability_policy(config))
+    if current["gameday"].drop_nulls().is_empty():
+        raise LiveFeatureError("no trustworthy shared live week boundary: all current gamedays unknown")
+    availability = build_weekly_availability(
+        combined.filter(pl.col("gameday").is_not_null()), _availability_policy(config))
     availability = _override_live_availability(availability, block=block)
     live_avail = availability.filter(
         (pl.col("season") == season) & (pl.col("season_type") == "REG") & (pl.col("week") == week)

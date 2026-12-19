@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate and atomically publish one complete NFL_EDGE_PRODUCT_API_V1 snapshot."""
+"""Validate and atomically publish one complete version-dispatched product snapshot."""
 from __future__ import annotations
 
 import argparse

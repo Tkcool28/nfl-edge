@@ -8,7 +8,7 @@ Wants=network-online.target
 Type=oneshot
 WorkingDirectory=/root/nfl-edge
 Environment="PYTHONPATH=/root/nfl-edge/src"
-ExecStart=/root/nfl-edge/.venv/bin/python /root/nfl-edge/scripts/materialize_live_weekly_inputs_v1.py --output-dir /var/lib/nfl-edge/live_inputs_v1/2026
+ExecStart=/root/nfl-edge/.venv/bin/python /root/nfl-edge/scripts/materialize_live_weekly_inputs_v1.py --output-dir /var/lib/nfl-edge/live_inputs_v1/2026 --binary-surface-authority
 Restart=no
 TimeoutStartSec=4min
 MemoryHigh=1536M

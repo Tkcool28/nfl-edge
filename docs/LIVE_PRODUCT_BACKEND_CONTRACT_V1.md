@@ -19,6 +19,9 @@ A browser/API request never trains or directly rescales/rescores football models
 
 ## 1. Versioning and null semantics
 
+For the explicit dual-reader quarantine migration, see
+[Product API V2 migration](PRODUCT_API_V2_MIGRATION.md). V1 remains frozen.
+
 `NFL_EDGE_PRODUCT_API_V1` is the compatibility boundary. Fields marked required by the checked-in JSON Schema are always present. A required field may be explicitly `null` only when the schema permits it and the producer genuinely lacks that value; null is never a fabricated replacement.
 
 Breaking field removal/renaming, enum narrowing, or semantic reinterpretation requires a new schema identity (`..._V2`). V1 producers may add a new producer/product version while remaining schema-compatible. Timestamps are RFC3339 UTC strings ending in `Z`.

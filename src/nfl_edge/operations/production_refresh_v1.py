@@ -31,8 +31,9 @@ from nfl_edge.live.markets_2026 import (
 from nfl_edge.live.product_2026 import build_product_snapshot, product_snapshot_bytes
 from nfl_edge.live.product_state_2026 import advance_live_value_state, load_entering_2026_product_state
 from nfl_edge.live.schedule_2026 import resolve_active_schedule
-from nfl_edge.live.schedule_verification_2026 import ScheduleVerificationError, reconcile_market_kickoffs
-from nfl_edge.live.scorer_2026 import canonical_snapshot_bytes, football_snapshot_hash, score_week
+from nfl_edge.live.schedule_verification_2026 import ScheduleVerificationError
+from nfl_edge.live.schedule_verification_2026 import reconcile_live_game_inputs as reconcile_market_kickoffs
+from nfl_edge.live.scorer_2026 import canonical_snapshot_bytes, football_snapshot_hash, prepare_week, score_week
 from nfl_edge.live.sleeper_qb import DEFAULT_OVERRIDES, SleeperExpectedQBResolver, SleeperQBSource, load_overrides
 from nfl_edge.live.state_advancement_2026 import advance_entering_state_through_settled_weeks
 from nfl_edge.prospective.runtime_v1 import capture_published_product, require_prospective_kickoff_compatibility
@@ -359,13 +360,22 @@ def run_refresh(config: RefreshConfig) -> tuple[RefreshOutcome, dict[str, Any]]:
             try:
                 overrides = load_overrides(config.repository_root / DEFAULT_OVERRIDES)
                 resolver = SleeperExpectedQBResolver(sleeper, overrides=overrides)
+                prepared = prepare_week(
+                    repository_root=config.repository_root,
+                    prediction_as_of_utc=config.prediction_as_of_utc,
+                    resolver=resolver, schedule_path=schedule_path,
+                    entering_state=advanced_state, prior_live_inputs=prior_live_inputs,
+                )
+                advanced_state = prepared["state"]
+                # Tentative only: verify every no-cost model adapter before paid acquisition.
+                # Known quarantines are filtered by score_week; nothing is published yet.
                 football = score_schedule(schedule_path, football_path)
+                tentative_schedule = json.loads(json.dumps(schedule))
             except Exception as exc:
                 return finish(RefreshOutcome.SCORING_FAILED, exc)
 
-            # Selector trust is part of the causal product state.  Reconstruct
-            # it from settled, pre-kickoff prior boards before the one paid
-            # acquisition seam, after the existing no-cost football gates.
+            # Selector trust and settled entering-state gates precede acquisition.
+            # The tentative score is not actionable until reconciliation succeeds.
             try:
                 decision_state = load_entering_2026_product_state(
                     config.repository_root / "data/live/2026/entering_product_state_v1.json"
@@ -432,6 +442,12 @@ def run_refresh(config: RefreshConfig) -> tuple[RefreshOutcome, dict[str, Any]]:
             started_game_exclusions = []
             schedule_corrected = False
             try:
+                from nfl_edge.live.active_input_recovery_2026 import recover_active_surfaces
+                schedule = recover_active_surfaces(
+                    schedule, evidence_root=(config.evidence_root or config.schedule_root
+                                             or config.repository_root / "data/live/2026"),
+                    observed_at_utc=config.prediction_as_of_utc,
+                )
                 schedule, reconciliation = reconcile_market_kickoffs(
                     schedule, events, live=config.live, espn_response=config.espn_response,
                     capture_path=(
@@ -446,28 +462,33 @@ def run_refresh(config: RefreshConfig) -> tuple[RefreshOutcome, dict[str, Any]]:
                     reconciliation["odds_acquired_at_utc"] = captured_at
                     summary["schedule_reconciliation_status"] = reconciliation["status"]
                     _atomic_json(run_dir / "schedule-reconciliation.json", reconciliation)
-                    if reconciliation["status"] not in {"KICKOFF_CONFIRMED", "STARTED_GAMES_EXCLUDED"}:
+                    if reconciliation["status"] not in {
+                        "KICKOFF_CONFIRMED", "STARTED_GAMES_EXCLUDED", "GAMES_QUARANTINED",
+                    }:
                         raise ScheduleVerificationError(
                             f"{reconciliation['status']}: see schedule-reconciliation.json"
                         )
                     started_game_exclusions = reconciliation.get("started_game_exclusions", [])
                     if started_game_exclusions:
                         summary["started_game_exclusions"] = started_game_exclusions
-                    schedule_corrected = reconciliation["status"] == "KICKOFF_CONFIRMED"
-                    if schedule_corrected:
-                        if config.prospective_dir is not None:
-                            require_prospective_kickoff_compatibility(schedule, runtime_root=config.prospective_dir)
-                        schedule_path = (run_dir / "reconciled-schedule.json").resolve()
-                        _atomic_json(schedule_path, schedule)
-                        summary.update(schedule_path=str(schedule_path), schedule_version=schedule["schedule_version"])
+                schedule_corrected = schedule != tentative_schedule
+                if schedule_corrected:
+                    if config.prospective_dir is not None:
+                        require_prospective_kickoff_compatibility(schedule, runtime_root=config.prospective_dir)
+                    schedule_path = (run_dir / "reconciled-schedule.json").resolve()
+                    _atomic_json(schedule_path, schedule)
+                    summary.update(schedule_path=str(schedule_path), schedule_version=schedule["schedule_version"])
             except Exception as exc:
                 return finish(RefreshOutcome.SCHEDULE_NOT_READY, exc)
 
-            if schedule_corrected:
-                try:
-                    football = score_schedule(schedule_path, football_path.with_name("reconciled-" + football_path.name))
-                except Exception as exc:
-                    return finish(RefreshOutcome.SCORING_FAILED, exc)
+            try:
+                if schedule != tentative_schedule:
+                    # Discard the complete tentative result, including newly quarantined games.
+                    football_path.unlink(missing_ok=True)
+                    summary.pop("football_snapshot_sha256", None)
+                    football = score_schedule(schedule_path, football_path)
+            except Exception as exc:
+                return finish(RefreshOutcome.SCORING_FAILED, exc)
 
             try:
                 market = normalize_market_snapshot(
@@ -506,7 +527,7 @@ def run_refresh(config: RefreshConfig) -> tuple[RefreshOutcome, dict[str, Any]]:
                 if product_bytes != product_snapshot_bytes(replay) or proof != replay_proof:
                     raise RuntimeError("deterministic product replay failed")
                 validate_product_snapshot(product)
-                candidate_path = run_dir / "product" / "NFL_EDGE_PRODUCT_API_V1.json"
+                candidate_path = run_dir / "product" / "NFL_EDGE_PRODUCT_API_V2.json"
                 candidate_path.parent.mkdir(parents=True, exist_ok=True)
                 candidate_path.write_bytes(product_bytes)
                 proof_payload = {

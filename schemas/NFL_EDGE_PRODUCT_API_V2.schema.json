@@ -1,0 +1,1723 @@
+{
+  "$defs": {
+    "evaluation_state": {
+      "additionalProperties": false,
+      "properties": {
+        "actionable_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "break_even_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "conditional_nonpush_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "evaluated_edge_probability": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "evaluator_version": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "evidence": {
+          "type": "object"
+        },
+        "expected_value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fair_price_american": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "p_loss": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "p_push": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "p_win": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reliability": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "staking_anchor_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "staking_edge_probability": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "staking_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "strict_positive_value": {
+          "type": "boolean"
+        },
+        "support_distance": {
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "support_n": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "supported": {
+          "type": "boolean"
+        },
+        "uncertainty": {
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "p_win",
+        "p_push",
+        "p_loss",
+        "actionable_probability",
+        "conditional_nonpush_probability",
+        "staking_probability",
+        "staking_anchor_probability",
+        "fair_price_american",
+        "expected_value",
+        "strict_positive_value",
+        "break_even_probability",
+        "evaluated_edge_probability",
+        "staking_edge_probability",
+        "reliability",
+        "uncertainty",
+        "support_n",
+        "support_distance",
+        "evaluator_version",
+        "supported",
+        "reason",
+        "evidence"
+      ],
+      "type": "object"
+    },
+    "freshness": {
+      "additionalProperties": false,
+      "properties": {
+        "age_seconds": {
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "observed_at_utc": {
+          "format": "date-time",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "state": {
+          "enum": [
+            "FRESH",
+            "AGING",
+            "STALE",
+            "UNAVAILABLE"
+          ]
+        },
+        "threshold_seconds": {
+          "minimum": 0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "state",
+        "observed_at_utc",
+        "age_seconds",
+        "threshold_seconds"
+      ],
+      "type": "object"
+    },
+    "game": {
+      "additionalProperties": false,
+      "properties": {
+        "away_team": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "football_outputs": {
+          "additionalProperties": false,
+          "properties": {
+            "expected_margin": {
+              "allOf": [
+                {
+                  "$ref": "#/$defs/model_output"
+                },
+                {
+                  "properties": {
+                    "reason_codes": {
+                      "items": {
+                        "enum": [
+                          "KICKOFF_UNCERTAIN"
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "prediction_as_of_utc": {
+              "format": "date-time",
+              "pattern": "Z$",
+              "type": "string"
+            },
+            "provenance_id": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "qb_elo": {
+              "allOf": [
+                {
+                  "$ref": "#/$defs/model_output"
+                },
+                {
+                  "properties": {
+                    "reason_codes": {
+                      "items": {
+                        "enum": [
+                          "KICKOFF_UNCERTAIN"
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "ridge_totals_r4": {
+              "$ref": "#/$defs/model_output"
+            },
+            "xgboost_v2": {
+              "allOf": [
+                {
+                  "$ref": "#/$defs/model_output"
+                },
+                {
+                  "properties": {
+                    "reason_codes": {
+                      "items": {
+                        "enum": [
+                          "KICKOFF_UNCERTAIN",
+                          "REST_INPUT_INVALID",
+                          "ROOF_INPUT_INVALID"
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "required": [
+            "prediction_as_of_utc",
+            "provenance_id",
+            "qb_elo",
+            "xgboost_v2",
+            "expected_margin",
+            "ridge_totals_r4"
+          ],
+          "type": "object"
+        },
+        "game_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "game_status": {
+          "enum": [
+            "SCHEDULED",
+            "PREGAME",
+            "IN_PROGRESS",
+            "FINAL",
+            "POSTPONED",
+            "CANCELLED",
+            "KICKOFF_UNCERTAIN"
+          ]
+        },
+        "home_team": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "kickoff_at_utc": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "market_board": {
+          "additionalProperties": false,
+          "properties": {
+            "moneyline": {
+              "$ref": "#/$defs/market_bucket"
+            },
+            "spread": {
+              "$ref": "#/$defs/market_bucket"
+            },
+            "total": {
+              "$ref": "#/$defs/market_bucket"
+            }
+          },
+          "required": [
+            "moneyline",
+            "spread",
+            "total"
+          ],
+          "type": "object"
+        },
+        "neutral_site": {
+          "type": "boolean"
+        },
+        "quarterbacks": {
+          "additionalProperties": false,
+          "properties": {
+            "away": {
+              "$ref": "#/$defs/qb_context"
+            },
+            "home": {
+              "$ref": "#/$defs/qb_context"
+            }
+          },
+          "required": [
+            "home",
+            "away"
+          ],
+          "type": "object"
+        },
+        "season": {
+          "type": "integer"
+        },
+        "updated_at_utc": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "venue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "warnings": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "week": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "game_id",
+        "season",
+        "week",
+        "home_team",
+        "away_team",
+        "kickoff_at_utc",
+        "game_status",
+        "venue",
+        "neutral_site",
+        "updated_at_utc",
+        "quarterbacks",
+        "market_board",
+        "football_outputs",
+        "warnings"
+      ],
+      "type": "object",
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kickoff_at_utc": {
+                "type": "null"
+              }
+            },
+            "required": [
+              "kickoff_at_utc"
+            ]
+          },
+          "then": {
+            "properties": {
+              "game_status": {
+                "const": "KICKOFF_UNCERTAIN"
+              },
+              "football_outputs": {
+                "properties": {
+                  "qb_elo": {
+                    "allOf": [
+                      {
+                        "$ref": "#/$defs/quarantined_model_output"
+                      },
+                      {
+                        "properties": {
+                          "reason_codes": {
+                            "contains": {
+                              "const": "KICKOFF_UNCERTAIN"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "xgboost_v2": {
+                    "allOf": [
+                      {
+                        "$ref": "#/$defs/quarantined_model_output"
+                      },
+                      {
+                        "properties": {
+                          "reason_codes": {
+                            "contains": {
+                              "const": "KICKOFF_UNCERTAIN"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expected_margin": {
+                    "allOf": [
+                      {
+                        "$ref": "#/$defs/quarantined_model_output"
+                      },
+                      {
+                        "properties": {
+                          "reason_codes": {
+                            "contains": {
+                              "const": "KICKOFF_UNCERTAIN"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "ridge_totals_r4": {
+                    "allOf": [
+                      {
+                        "$ref": "#/$defs/quarantined_model_output"
+                      },
+                      {
+                        "properties": {
+                          "reason_codes": {
+                            "contains": {
+                              "const": "KICKOFF_UNCERTAIN"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "game_status": {
+                "not": {
+                  "const": "KICKOFF_UNCERTAIN"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "headline": {
+      "additionalProperties": false,
+      "properties": {
+        "american_odds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "book": {
+          "enum": [
+            "DRAFTKINGS",
+            "FANDUEL",
+            "PINNACLE",
+            null
+          ],
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ev": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "game_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lane": {
+          "enum": [
+            "HIT_RATE",
+            "BALANCED",
+            "VALUE"
+          ]
+        },
+        "line": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "market": {
+          "enum": [
+            "MONEYLINE",
+            "SPREAD",
+            "TOTAL",
+            null
+          ],
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "market_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "matchup": {
+          "additionalProperties": false,
+          "properties": {
+            "away_team": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "home_team": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "away_team",
+            "home_team"
+          ],
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "model_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "play_through": {
+          "additionalProperties": false,
+          "properties": {
+            "line": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "price_american": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "line",
+            "price_american"
+          ],
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "recommended_units": {
+          "enum": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1,
+            1.25,
+            1.5
+          ]
+        },
+        "reliability": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "selection": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "state": {
+          "enum": [
+            "BET",
+            "NO_PLAY",
+            "TARGET_ONLY",
+            "SUPPRESSED",
+            "UNSUPPORTED"
+          ]
+        },
+        "support": {
+          "enum": [
+            "SUPPORTED",
+            "PARTIAL",
+            "UNSUPPORTED"
+          ]
+        },
+        "trust_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "value_at": {
+          "additionalProperties": false,
+          "properties": {
+            "line": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "price_american": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "line",
+            "price_american"
+          ],
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "warnings": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "lane",
+        "state",
+        "game_id",
+        "matchup",
+        "market",
+        "selection",
+        "book",
+        "line",
+        "american_odds",
+        "model_probability",
+        "trust_probability",
+        "market_probability",
+        "ev",
+        "support",
+        "reliability",
+        "recommended_units",
+        "play_through",
+        "value_at",
+        "warnings"
+      ],
+      "type": "object"
+    },
+    "market_bucket": {
+      "additionalProperties": false,
+      "properties": {
+        "DRAFTKINGS": {
+          "items": {
+            "$ref": "#/$defs/market_offer"
+          },
+          "type": "array"
+        },
+        "FANDUEL": {
+          "items": {
+            "$ref": "#/$defs/market_offer"
+          },
+          "type": "array"
+        },
+        "PINNACLE": {
+          "items": {
+            "$ref": "#/$defs/market_offer"
+          },
+          "type": "array"
+        }
+      },
+      "type": "object"
+    },
+    "market_offer": {
+      "additionalProperties": false,
+      "properties": {
+        "freshness": {
+          "$ref": "#/$defs/freshness"
+        },
+        "game_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "line": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "market_type": {
+          "enum": [
+            "MONEYLINE",
+            "SPREAD",
+            "TOTAL"
+          ]
+        },
+        "normalized_selection": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "offer_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "price": {
+          "type": "integer"
+        },
+        "provider": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "selection": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "snapshot_at_utc": {
+          "format": "date-time",
+          "pattern": "Z$",
+          "type": "string"
+        },
+        "sportsbook": {
+          "enum": [
+            "DRAFTKINGS",
+            "FANDUEL",
+            "PINNACLE"
+          ]
+        }
+      },
+      "required": [
+        "offer_id",
+        "provider",
+        "game_id",
+        "sportsbook",
+        "market_type",
+        "selection",
+        "line",
+        "price",
+        "snapshot_at_utc",
+        "normalized_selection",
+        "freshness"
+      ],
+      "type": "object"
+    },
+    "model_output": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/ordinary_model_output"
+        },
+        {
+          "$ref": "#/$defs/quarantined_model_output"
+        },
+        {
+          "$ref": "#/$defs/pending_roof_model_output"
+        },
+        {
+          "$ref": "#/$defs/resolved_roof_model_output"
+        }
+      ]
+    },
+    "quarantined_model_output": {
+      "additionalProperties": false,
+      "properties": {
+        "artifact_version": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "input_identity": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "prediction": {
+          "const": null
+        },
+        "status": {
+          "const": "QUARANTINED"
+        },
+        "support": {
+          "const": "UNSUPPORTED"
+        },
+        "warnings": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "reason_codes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "SURFACE_AUTHORITY_UNRESOLVED",
+              "REST_INPUT_INVALID",
+              "ROOF_INPUT_INVALID",
+              "KICKOFF_UNCERTAIN"
+            ]
+          }
+        },
+        "input_dependencies": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "surface",
+              "rest",
+              "roof",
+              "kickoff"
+            ]
+          }
+        }
+      },
+      "required": [
+        "status",
+        "prediction",
+        "support",
+        "input_identity",
+        "artifact_version",
+        "warnings",
+        "reason_codes",
+        "input_dependencies"
+      ],
+      "type": "object",
+      "oneOf": [
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "KICKOFF_UNCERTAIN"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "kickoff"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "REST_INPUT_INVALID"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "rest"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "ROOF_INPUT_INVALID"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "roof"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "SURFACE_AUTHORITY_UNRESOLVED"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "surface"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "KICKOFF_UNCERTAIN",
+                "REST_INPUT_INVALID"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "kickoff",
+                "rest"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "KICKOFF_UNCERTAIN",
+                "ROOF_INPUT_INVALID"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "kickoff",
+                "roof"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "KICKOFF_UNCERTAIN",
+                "SURFACE_AUTHORITY_UNRESOLVED"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "kickoff",
+                "surface"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "REST_INPUT_INVALID",
+                "ROOF_INPUT_INVALID"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "rest",
+                "roof"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "REST_INPUT_INVALID",
+                "SURFACE_AUTHORITY_UNRESOLVED"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "rest",
+                "surface"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "ROOF_INPUT_INVALID",
+                "SURFACE_AUTHORITY_UNRESOLVED"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "roof",
+                "surface"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "KICKOFF_UNCERTAIN",
+                "REST_INPUT_INVALID",
+                "ROOF_INPUT_INVALID"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "kickoff",
+                "rest",
+                "roof"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "KICKOFF_UNCERTAIN",
+                "REST_INPUT_INVALID",
+                "SURFACE_AUTHORITY_UNRESOLVED"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "kickoff",
+                "rest",
+                "surface"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "KICKOFF_UNCERTAIN",
+                "ROOF_INPUT_INVALID",
+                "SURFACE_AUTHORITY_UNRESOLVED"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "kickoff",
+                "roof",
+                "surface"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "REST_INPUT_INVALID",
+                "ROOF_INPUT_INVALID",
+                "SURFACE_AUTHORITY_UNRESOLVED"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "rest",
+                "roof",
+                "surface"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "reason_codes": {
+              "const": [
+                "KICKOFF_UNCERTAIN",
+                "REST_INPUT_INVALID",
+                "ROOF_INPUT_INVALID",
+                "SURFACE_AUTHORITY_UNRESOLVED"
+              ]
+            },
+            "input_dependencies": {
+              "const": [
+                "kickoff",
+                "rest",
+                "roof",
+                "surface"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "ordinary_model_output": {
+      "additionalProperties": false,
+      "properties": {
+        "artifact_version": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "input_identity": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "prediction": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "AVAILABLE",
+            "UNAVAILABLE",
+            "UNSUPPORTED",
+            "FAILED",
+            "STALE_INPUT"
+          ]
+        },
+        "support": {
+          "enum": [
+            "SUPPORTED",
+            "PARTIAL",
+            "UNSUPPORTED"
+          ]
+        },
+        "warnings": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "status",
+        "prediction",
+        "support",
+        "input_identity",
+        "artifact_version",
+        "warnings"
+      ],
+      "type": "object"
+    },
+    "pending_roof_model_output": {
+      "additionalProperties": false,
+      "properties": {
+        "artifact_version": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "input_identity": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "prediction": {
+          "const": null
+        },
+        "roof_resolution_status": {
+          "const": "PENDING"
+        },
+        "roof_scenario_downstream": {
+          "$ref": "#/$defs/roof_scenario_downstream"
+        },
+        "roof_selected_scenario": {
+          "const": null
+        },
+        "status": {
+          "const": "AVAILABLE_WITH_ROOF_SCENARIOS"
+        },
+        "support": {
+          "const": "PARTIAL"
+        },
+        "warnings": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "xgboost_closed_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "xgboost_open_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "xgboost_scenario_delta": {
+          "maximum": 1,
+          "minimum": -1,
+          "type": "number"
+        }
+      },
+      "required": [
+        "status",
+        "prediction",
+        "support",
+        "input_identity",
+        "artifact_version",
+        "warnings",
+        "roof_resolution_status",
+        "roof_selected_scenario",
+        "xgboost_open_probability",
+        "xgboost_closed_probability",
+        "xgboost_scenario_delta",
+        "roof_scenario_downstream"
+      ],
+      "type": "object"
+    },
+    "qb_context": {
+      "additionalProperties": false,
+      "properties": {
+        "canonical_qb_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "depth_designation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "expected_starter": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "freshness": {
+          "$ref": "#/$defs/freshness"
+        },
+        "game_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "gsis_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "injury_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_changed_at_utc": {
+          "format": "date-time",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "provenance_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "resolution_status": {
+          "enum": [
+            "RESOLVED",
+            "NEW_PLAYER",
+            "UNRESOLVED",
+            "AMBIGUOUS",
+            "MISSING_EVIDENCE",
+            "OVERRIDDEN"
+          ]
+        },
+        "sleeper_player_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "source_snapshot_at_utc": {
+          "format": "date-time",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "team": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "warning_state": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "team",
+        "game_id",
+        "expected_starter",
+        "sleeper_player_id",
+        "canonical_qb_id",
+        "gsis_id",
+        "depth_designation",
+        "injury_status",
+        "source",
+        "source_snapshot_at_utc",
+        "provenance_id",
+        "resolution_status",
+        "freshness",
+        "warning_state",
+        "last_changed_at_utc"
+      ],
+      "type": "object"
+    },
+    "resolved_roof_model_output": {
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "properties": {
+            "roof_resolution_status": {
+              "const": "OPEN"
+            },
+            "roof_selected_scenario": {
+              "const": "open"
+            }
+          }
+        },
+        {
+          "properties": {
+            "roof_resolution_status": {
+              "const": "CLOSED"
+            },
+            "roof_selected_scenario": {
+              "const": "closed"
+            }
+          }
+        }
+      ],
+      "properties": {
+        "artifact_version": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "input_identity": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "prediction": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "roof_resolution_status": {
+          "enum": [
+            "OPEN",
+            "CLOSED"
+          ]
+        },
+        "roof_selected_scenario": {
+          "enum": [
+            "open",
+            "closed"
+          ]
+        },
+        "status": {
+          "const": "AVAILABLE"
+        },
+        "support": {
+          "const": "SUPPORTED"
+        },
+        "warnings": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "xgboost_closed_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "xgboost_open_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "status",
+        "prediction",
+        "support",
+        "input_identity",
+        "artifact_version",
+        "warnings",
+        "roof_resolution_status",
+        "roof_selected_scenario",
+        "xgboost_open_probability",
+        "xgboost_closed_probability"
+      ],
+      "type": "object"
+    },
+    "roof_scenario_downstream": {
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "properties": {
+            "agreement_status": {
+              "const": "NOT_EVALUABLE"
+            },
+            "closed_state": {
+              "const": null
+            },
+            "open_state": {
+              "const": null
+            },
+            "shared_state": {
+              "const": null
+            },
+            "status": {
+              "const": "NOT_EVALUATED_MISSING_EVIDENCE"
+            }
+          },
+          "required": [
+            "status",
+            "agreement_status",
+            "open_state",
+            "closed_state",
+            "shared_state"
+          ]
+        },
+        {
+          "properties": {
+            "agreement_status": {
+              "const": "AGREE"
+            },
+            "closed_state": {
+              "$ref": "#/$defs/evaluation_state"
+            },
+            "open_state": {
+              "$ref": "#/$defs/evaluation_state"
+            },
+            "shared_state": {
+              "$ref": "#/$defs/evaluation_state"
+            },
+            "status": {
+              "const": "EVALUATED"
+            }
+          },
+          "required": [
+            "status",
+            "agreement_status",
+            "open_state",
+            "closed_state",
+            "shared_state"
+          ]
+        },
+        {
+          "properties": {
+            "agreement_status": {
+              "const": "ROOF_SENSITIVE"
+            },
+            "closed_state": {
+              "$ref": "#/$defs/evaluation_state"
+            },
+            "open_state": {
+              "$ref": "#/$defs/evaluation_state"
+            },
+            "shared_state": {
+              "const": null
+            },
+            "status": {
+              "const": "ROOF_SENSITIVE"
+            }
+          },
+          "required": [
+            "status",
+            "agreement_status",
+            "open_state",
+            "closed_state",
+            "shared_state"
+          ]
+        }
+      ],
+      "properties": {
+        "agreement_status": {
+          "enum": [
+            "NOT_EVALUABLE",
+            "AGREE",
+            "ROOF_SENSITIVE"
+          ]
+        },
+        "closed_state": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/evaluation_state"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "open_state": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/evaluation_state"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "shared_state": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/evaluation_state"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "NOT_EVALUATED_MISSING_EVIDENCE",
+            "EVALUATED",
+            "ROOF_SENSITIVE"
+          ]
+        }
+      },
+      "required": [
+        "status",
+        "agreement_status",
+        "open_state",
+        "closed_state",
+        "shared_state"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "NFL_EDGE_PRODUCT_API_V2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "evaluator_versions": {
+      "additionalProperties": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minProperties": 1,
+      "type": "object"
+    },
+    "football_data_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "freshness": {
+      "$ref": "#/$defs/freshness"
+    },
+    "games": {
+      "items": {
+        "$ref": "#/$defs/game"
+      },
+      "type": "array"
+    },
+    "generated_at_utc": {
+      "format": "date-time",
+      "pattern": "Z$",
+      "type": "string"
+    },
+    "headlines": {
+      "additionalProperties": false,
+      "properties": {
+        "balanced": {
+          "$ref": "#/$defs/headline"
+        },
+        "hit_rate": {
+          "$ref": "#/$defs/headline"
+        },
+        "value": {
+          "$ref": "#/$defs/headline"
+        }
+      },
+      "required": [
+        "hit_rate",
+        "balanced",
+        "value"
+      ],
+      "type": "object"
+    },
+    "market_snapshot_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "model_versions": {
+      "additionalProperties": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minProperties": 1,
+      "type": "object"
+    },
+    "prediction_as_of_utc": {
+      "format": "date-time",
+      "pattern": "Z$",
+      "type": "string"
+    },
+    "product_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "qb_snapshot_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "NFL_EDGE_PRODUCT_API_V2"
+    },
+    "season": {
+      "type": "integer"
+    },
+    "selector_versions": {
+      "additionalProperties": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minProperties": 1,
+      "type": "object"
+    },
+    "slate_status": {
+      "enum": [
+        "UPCOMING",
+        "ACTIVE",
+        "COMPLETE",
+        "OFFSEASON"
+      ]
+    },
+    "stale": {
+      "type": "boolean"
+    },
+    "warnings": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "week": {
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "product_version",
+    "generated_at_utc",
+    "prediction_as_of_utc",
+    "season",
+    "week",
+    "slate_status",
+    "football_data_version",
+    "qb_snapshot_version",
+    "market_snapshot_version",
+    "model_versions",
+    "evaluator_versions",
+    "selector_versions",
+    "freshness",
+    "stale",
+    "warnings",
+    "headlines",
+    "games"
+  ],
+  "title": "NFL EDGE Product API V2",
+  "type": "object"
+}
