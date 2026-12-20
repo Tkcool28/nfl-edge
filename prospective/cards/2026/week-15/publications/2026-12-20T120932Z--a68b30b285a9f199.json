@@ -1,0 +1,249 @@
+{
+  "builder_version": "prospective-card-tracking-v1",
+  "capture_mode": "NATIVE_PROSPECTIVE",
+  "creation_provenance": {
+    "kickoff_boundary_status": "COMPLETE",
+    "provider_calls": 0,
+    "source": "CANONICAL_PUBLISHED_PRODUCT",
+    "unknown_kickoff_game_ids": [],
+    "user_specific_data_included": false
+  },
+  "field_availability": {
+    "backend_user_overlay": "EXCLUDED_USER_SPECIFIC_DATA",
+    "evaluator_probability": "NOT_EXPOSED_BY_CANONICAL_PRODUCT_V1"
+  },
+  "lanes": {
+    "balanced": {
+      "american_odds": -107,
+      "away_team": "IND",
+      "book": "DRAFTKINGS",
+      "canonical_headline": {
+        "american_odds": -107,
+        "book": "DRAFTKINGS",
+        "ev": -0.0014340612660829755,
+        "game_id": "2026_15_IND_TEN",
+        "lane": "BALANCED",
+        "line": null,
+        "market": "MONEYLINE",
+        "market_probability": 0.5022899015342341,
+        "matchup": {
+          "away_team": "IND",
+          "home_team": "TEN"
+        },
+        "model_probability": 0.5725799678223598,
+        "play_through": {
+          "line": null,
+          "price_american": -110
+        },
+        "recommended_units": 0.75,
+        "reliability": "MEDIUM",
+        "selection": "IND",
+        "state": "BET",
+        "support": "SUPPORTED",
+        "trust_probability": 0.537434934678297,
+        "value_at": null,
+        "warnings": []
+      },
+      "ev": -0.0014340612660829755,
+      "exact_offer_identity_id": "offer-0a3b44d52070fcde6058f75c",
+      "game_id": "2026_15_IND_TEN",
+      "home_team": "TEN",
+      "kickoff_at_utc": "2026-12-20T18:00:00Z",
+      "lane": "BALANCED",
+      "lane_key": "balanced",
+      "line": null,
+      "logical_recommendation_id": "logical-3d757bf68171f72f32450fb2",
+      "market": "MONEYLINE",
+      "market_probability": 0.5022899015342341,
+      "model_probability": 0.5725799678223598,
+      "normalized_selection": "IND",
+      "normalized_side": "away",
+      "play_through": {
+        "line": null,
+        "price_american": -110
+      },
+      "portfolio_duplicate_of_lane": null,
+      "portfolio_stake_suppressed_reason": null,
+      "recommended_units": 0.75,
+      "reliability": "MEDIUM",
+      "roof_state": {
+        "status": "AVAILABLE",
+        "support": "SUPPORTED"
+      },
+      "selection": "IND",
+      "selector_version": "balanced-price-bounded-v2",
+      "state": "BET",
+      "support": "SUPPORTED",
+      "trust_probability": 0.537434934678297,
+      "value_at": null,
+      "wager_identity_id": "wager-2c70f128a8722ef9a3c378b5",
+      "warnings": []
+    },
+    "hit_rate": {
+      "american_odds": -293,
+      "away_team": "DEN",
+      "book": "DRAFTKINGS",
+      "canonical_headline": {
+        "american_odds": -293,
+        "book": "DRAFTKINGS",
+        "ev": 0.003397220925544564,
+        "game_id": "2026_15_DEN_LV",
+        "lane": "HIT_RATE",
+        "line": null,
+        "market": "MONEYLINE",
+        "market_probability": 0.7206386215328623,
+        "matchup": {
+          "away_team": "DEN",
+          "home_team": "LV"
+        },
+        "model_probability": 0.855118805529794,
+        "play_through": {
+          "line": null,
+          "price_american": -304
+        },
+        "recommended_units": 1.25,
+        "reliability": "MEDIUM",
+        "selection": "DEN",
+        "state": "BET",
+        "support": "SUPPORTED",
+        "trust_probability": 0.7878787135313281,
+        "value_at": null,
+        "warnings": []
+      },
+      "ev": 0.003397220925544564,
+      "exact_offer_identity_id": "offer-662e4e36c2a137c50c2ddf07",
+      "game_id": "2026_15_DEN_LV",
+      "home_team": "LV",
+      "kickoff_at_utc": "2026-12-20T21:25:00Z",
+      "lane": "HIT_RATE",
+      "lane_key": "hit_rate",
+      "line": null,
+      "logical_recommendation_id": "logical-4e6235ffd5332638a5a97313",
+      "market": "MONEYLINE",
+      "market_probability": 0.7206386215328623,
+      "model_probability": 0.855118805529794,
+      "normalized_selection": "DEN",
+      "normalized_side": "away",
+      "play_through": {
+        "line": null,
+        "price_american": -304
+      },
+      "portfolio_duplicate_of_lane": null,
+      "portfolio_stake_suppressed_reason": null,
+      "recommended_units": 1.25,
+      "reliability": "MEDIUM",
+      "roof_state": {
+        "status": "AVAILABLE",
+        "support": "SUPPORTED"
+      },
+      "selection": "DEN",
+      "selector_version": "v1",
+      "state": "BET",
+      "support": "SUPPORTED",
+      "trust_probability": 0.7878787135313281,
+      "value_at": null,
+      "wager_identity_id": "wager-d5d6748cf46e8baa4aa4088d",
+      "warnings": []
+    },
+    "value": {
+      "american_odds": null,
+      "away_team": null,
+      "book": null,
+      "canonical_headline": {
+        "american_odds": null,
+        "book": null,
+        "ev": null,
+        "game_id": null,
+        "lane": "VALUE",
+        "line": null,
+        "market": null,
+        "market_probability": null,
+        "matchup": null,
+        "model_probability": null,
+        "play_through": null,
+        "recommended_units": 0.0,
+        "reliability": null,
+        "selection": null,
+        "state": "NO_PLAY",
+        "support": "SUPPORTED",
+        "trust_probability": null,
+        "value_at": null,
+        "warnings": [
+          "No offer currently satisfies the frozen VALUE lane contract."
+        ]
+      },
+      "ev": null,
+      "exact_offer_identity_id": null,
+      "game_id": null,
+      "home_team": null,
+      "kickoff_at_utc": null,
+      "lane": "VALUE",
+      "lane_key": "value",
+      "line": null,
+      "logical_recommendation_id": null,
+      "market": null,
+      "market_probability": null,
+      "model_probability": null,
+      "normalized_selection": null,
+      "normalized_side": null,
+      "play_through": null,
+      "portfolio_duplicate_of_lane": null,
+      "portfolio_stake_suppressed_reason": null,
+      "recommended_units": 0.0,
+      "reliability": null,
+      "roof_state": null,
+      "selection": null,
+      "selector_version": "v1",
+      "state": "NO_PLAY",
+      "support": "SUPPORTED",
+      "trust_probability": null,
+      "value_at": null,
+      "wager_identity_id": null,
+      "warnings": [
+        "No offer currently satisfies the frozen VALUE lane contract."
+      ]
+    }
+  },
+  "product_freshness": {
+    "age_seconds": 0.0,
+    "observed_at_utc": "2026-12-20T12:09:32Z",
+    "state": "FRESH",
+    "threshold_seconds": 43200.0
+  },
+  "product_generated_at_utc": "2026-12-20T12:09:32Z",
+  "product_stale": false,
+  "product_warnings": [
+    "3 canonical Week 15 game(s) lack a provider event."
+  ],
+  "publication_id": "publication-a68b30b285a9f19984f769a2",
+  "published_at_utc": "2026-12-20T12:09:32.857334Z",
+  "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_PUBLICATION_V1",
+  "season": 2026,
+  "source_commit_sha": null,
+  "source_product_sha256": "a68b30b285a9f19984f769a229ec1ed7b1dab3fee1567ad516921840d2505e65",
+  "source_product_version": "live-2026-week15-product-v2",
+  "source_provenance": {
+    "evaluator_versions": {
+      "moneyline": "ml_v4",
+      "spread": "spread_v3",
+      "total": "total_v3"
+    },
+    "football_data_version": "live-2026-state:4fbd9d06def24766f116d2cd",
+    "market_snapshot_version": "live-market:3ddb91fa968673d6ffc00a94",
+    "model_versions": {
+      "expected_margin": "expected-margin-v1-stable",
+      "qb_elo": "qb-elo-v1.0.0",
+      "ridge_totals_r4": "ridge-totals-r4-binary-surface-v1-alpha100",
+      "xgboost_v2": "post-v5-v2-conservative-adaptive-tail"
+    },
+    "prediction_as_of_utc": "2026-12-20T12:05:04.180015Z",
+    "qb_snapshot_version": "sleeper-scheduled-20261220T120001Z-90ebca52",
+    "selector_versions": {
+      "balanced": "balanced-price-bounded-v2",
+      "hit_rate": "v1",
+      "value": "v1"
+    }
+  },
+  "source_week_last_kickoff_at_utc": "2026-12-22T01:15:00Z",
+  "week": 15
+}
