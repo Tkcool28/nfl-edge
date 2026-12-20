@@ -1,14 +1,14 @@
 {
   "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
-  "submitted_at_utc": "2026-12-20T01:10:20Z",
-  "research_generated_at_utc": "2026-12-20T01:10:20Z",
+  "submitted_at_utc": "2026-12-20T13:17:57Z",
+  "research_generated_at_utc": "2026-12-20T13:17:57Z",
   "article": {
     "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-    "edition": "Evening Brief",
-    "title": "NFL EDGE Saturday Evening Brief",
-    "dek": "Rousseau is inactive tonight, Seattle won the early game, Denver takes Hit Rate, and Indianapolis fills both Balanced and Value.",
-    "published_at_utc": "2026-12-20T01:10:20Z",
-    "research_generated_at_utc": "2026-12-20T01:10:20Z",
+    "edition": "Morning Brief",
+    "title": "NFL EDGE Sunday Morning Brief",
+    "dek": "Buffalo rallied to clinch the AFC East, Willis starts for Miami, Denver and Indianapolis hold the cards, and Value is a no-play.",
+    "published_at_utc": "2026-12-20T13:17:57Z",
+    "research_generated_at_utc": "2026-12-20T13:17:57Z",
     "sections": [
       {
         "id": "what-matters",
@@ -16,65 +16,21 @@
         "icon": "\ud83d\udcf0",
         "items": [
           {
-            "headline": "Tonight: Rousseau is inactive, and Seattle already won",
+            "headline": "Sunday: Willis starts, Lawrence sits, inactives decide the rest",
             "paragraphs": [
-              "Chicago at Buffalo, 8:20 p.m. ET, and the open name from this morning is answered. Buffalo outside linebacker Greg Rousseau (knee) is inactive for a second straight game. Tight end Keleki Latu (thumb) is also inactive, while receiver Keon Coleman is active. Chicago defensive end Austin Booker (oblique) is inactive, along with tight end Colston Loveland (knee), safety Cam Lewis (ankle), and cornerback Clark Phillips III (knee). Running back D'Andre Swift is active. The app lists Caleb Williams against Josh Allen, so the starters match the news.",
-              "The early game is final: Seattle beat Philadelphia 25-17. Running back Zach Charbonnet played, then left in the fourth quarter with a concussion and did not return. Philadelphia running back Saquon Barkley left with a stinger, and quarterback Joe Milton was carted off late. Those are next-week questions now, not Sunday ones.",
-              "Weather, from the National Weather Service: Buffalo at kickoff about 30 degrees, a slight chance of snow showers, wind around 5 mph, and a 17 percent precipitation chance. Cold, with a small snow chance. That is the forecast, not a betting angle."
+              "The early window is set at quarterback. Miami's Malik Willis, activated from injured reserve Saturday, is expected to start at Green Bay, 1:00 p.m. ET, and the app lists Willis against Jordan Love, so the board matches the news. Jacksonville's Trevor Lawrence (concussion) is out at Houston and Quinn Ewers starts; the app lists Ewers against C.J. Stroud. Tampa Bay running back Bucky Irving (ankle/personal) and safety Antoine Winfield Jr. (ankle) are out against New Orleans, and Cleveland running back Quinshon Judkins (concussion) is out at the Giants. Cincinnati's Joe Burrow, Detroit's Jahmyr Gibbs, and Green Bay's Josh Jacobs are cleared.",
+              "What is left is the questionable list, and it resolves at inactives, about 90 minutes before each kickoff. Watch Miami running back Ollie Gordon II (ankle) and Cincinnati running back Samaje Perine (hip) early; Rams edge rusher Myles Garrett (knee), Dallas tight end Jake Ferguson (knee/ankle), and receiver KaVontae Turpin (toe) in the late window; and Minnesota tight end T.J. Hockenson (illness) Sunday night. Arizona quarterback Carson Beck (back) is questionable against the Jets, and the app lists Kedon Slovis as the expected starter, so check that one before you price the game. Monday night, Patrick Mahomes is expected against New England, 8:15 p.m. ET. Monday game, Monday check.",
+              "Weather, from the National Weather Service, improved overnight. Green Bay at kickoff is about 37 degrees with a slight chance of light rain, wind around 8 mph, and a 23 percent precipitation chance, getting drier as the afternoon goes. Washington is about 46 degrees and mostly sunny, and Nashville about 55 degrees and sunny. That is the forecast, not a betting angle."
             ],
-            "takeaway": "Rousseau and Booker sit tonight, Swift plays, and Seattle won 25-17 with Charbonnet leaving with a concussion.",
+            "takeaway": "Willis and Ewers start and the app says so. The questionable tags answer at inactives, about 90 minutes before kickoff.",
             "evidence_ids": [
-              "ev-tonight-2026-12-19-pm",
-              "ev-seattle-2026-12-19-pm",
-              "ev-weather-2026-12-19-pm"
-            ],
-            "sources": [
-              {
-                "label": "NBC Sports",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears"
-              },
-              {
-                "label": "Seahawks Wire",
-                "url": "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/19/seahawks-vs-eagles-time-tv-channel-score-live-updates--live/93311031007/"
-              },
-              {
-                "label": "NBC Sports",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-ruled-out-due-to-a-concussion"
-              },
-              {
-                "label": "FOX Sports",
-                "url": "https://foxsports.com/nfl/zach-charbonnet-ruled-out-joe-milton-hobbles-off"
-              },
-              {
-                "label": "National Weather Service, Buffalo",
-                "url": "https://api.weather.gov/gridpoints/BUF/39,42/forecast/hourly"
-              },
-              {
-                "label": "NFL EDGE app",
-                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              }
-            ]
-          },
-          {
-            "headline": "Sunday: Willis is back, and the app now says so",
-            "paragraphs": [
-              "Miami's quarterback question is answered. Malik Willis was activated from injured reserve Saturday and is in line to start Sunday at Green Bay, 1:00 p.m. ET. The app has caught up: it now lists Willis as Miami's expected starter opposite Jordan Love, after this morning's board had Miami unresolved. Atlanta also activated running back Brian Robinson Jr. from injured reserve Saturday, ahead of Sunday at Washington.",
-              "The rest of Friday's answers hold. Jacksonville quarterback Trevor Lawrence (concussion) is out at Houston and Quinn Ewers starts. Tampa Bay running back Bucky Irving (ankle/personal) is out against New Orleans. Cincinnati quarterback Joe Burrow, Detroit running back Jahmyr Gibbs, and Green Bay running back Josh Jacobs are cleared. Monday night, Patrick Mahomes is the expected starter against New England, 8:15 p.m. ET, with Tommy DeVito questionable. Monday game, Monday check.",
-              "Sunday weather, from the National Weather Service: Green Bay about 32 degrees with rain and snow likely, wind around 8 mph, and a 57 percent precipitation chance. Washington about 45 degrees and sunny, and Nashville about 54 degrees and sunny. Sunday inactives land about 90 minutes before each kickoff, so that is the final check, not tonight."
-            ],
-            "takeaway": "Willis starts for Miami and the app lists him. Green Bay is the wet Sunday spot; Sunday inactives are the last check.",
-            "evidence_ids": [
-              "ev-sunday-2026-12-19-pm",
-              "ev-weather-2026-12-19-pm"
+              "ev-sunday-2026-12-20-am",
+              "ev-weather-2026-12-20-am"
             ],
             "sources": [
               {
                 "label": "Reuters",
                 "url": "https://www.reuters.com/sports/dolphins-activate-qb-malik-willis-off-ir-ahead-game-vs-packers--flm-2026-12-19/"
-              },
-              {
-                "label": "NFL Trade Rumors",
-                "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-19-2/"
               },
               {
                 "label": "DraftKings Network",
@@ -97,6 +53,31 @@
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
               }
             ]
+          },
+          {
+            "headline": "Saturday is final: Buffalo rallied, Seattle won early",
+            "paragraphs": [
+              "Buffalo beat Chicago 34-28 on Saturday night, coming back from 14-0 down behind four Josh Allen touchdown passes to clinch the AFC East. Seattle beat Philadelphia 25-17 in the early game. Both are done, and both matter for Sunday night: Detroit at Minnesota, 8:20 p.m. ET, now carries real NFC North weight with Chicago having lost. Open that game in the app and confirm the starters, Jared Goff against Kirk Cousins, before you look at any price."
+            ],
+            "takeaway": "Buffalo won 34-28 and clinched the division, Seattle won 25-17, and Sunday night in Minnesota got bigger.",
+            "evidence_ids": [
+              "ev-saturday-2026-12-20-am",
+              "ev-sunday-2026-12-20-am"
+            ],
+            "sources": [
+              {
+                "label": "Reuters",
+                "url": "https://www.reuters.com/sports/nfl/bills-win-battle-with-bears-clinch-afc-east-title--flm-2026-12-20/"
+              },
+              {
+                "label": "NBC Sports",
+                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-clinch-afc-east-with-34-28-win-over-bears"
+              },
+              {
+                "label": "NFL EDGE app",
+                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+              }
+            ]
           }
         ]
       },
@@ -106,14 +87,14 @@
         "icon": "\ud83d\udca1",
         "items": [
           {
-            "headline": "The cards tonight: Denver, and Indianapolis twice",
+            "headline": "The cards this morning: Denver, Indianapolis, and an empty Value lane",
             "paragraphs": [
-              "Hit Rate changed. It is now Denver on the moneyline at Las Vegas, -296 on DraftKings, playable through -307, Sunday 4:25 p.m. ET. Hit Rate is the supported pick most likely to win; it gives up value for win probability, and the app's own tutorial says Hit Rate is not the same as profit rate. The price mechanics: -296 means every $2.96 you risk wins $1. Your actual stake comes from the app, based on your bankroll and staking settings. Bo Nix is the expected starter against Fernando Mendoza, and NFL EDGE's model has Denver by about 3.2 points.",
-              "Balanced is still Indianapolis on the moneyline at Tennessee, -116 on FanDuel, playable through -119. Balanced is the middle ground, a strong pick without paying too much, and a good starting point if you are new to this. Value, the model's +EV lane, now lands on the same Indianapolis pick at the same -116 on FanDuel, after being a no-play this morning. Two lanes, one team. That is agreement between the lanes, not a reason to bet it twice. Anthony Richardson Sr. is the expected starter against Cam Ward, Tennessee's starter, and NFL EDGE's model has Indianapolis by about 1.1 points."
+              "Hit Rate is still Denver on the moneyline at Las Vegas, -293 on DraftKings, playable through -304, 4:25 p.m. ET. Hit Rate is the supported pick most likely to win; it forgoes value for win probability, and the app's own tutorial says Hit Rate is not the same as profit rate. The price mechanics: -293 means every $2.93 you risk wins $1. Your actual stake comes from the app, based on your bankroll and staking settings. Bo Nix is the expected starter against Fernando Mendoza, and NFL EDGE's model has Denver by about 3.2 points.",
+              "Balanced is still Indianapolis on the moneyline at Tennessee, now -107 on DraftKings, playable through -110, 1:00 p.m. ET. Balanced is the middle ground, a strong pick without paying too much, and a good starting point if you are new to this. Anthony Richardson Sr. is the expected starter against Cam Ward, Tennessee's starter, and the model has Indianapolis by about 1.1 points. Value, the model's +EV lane, is a no-play this morning after holding Indianapolis last night. An empty lane is an answer, not a gap to fill: nothing on the board clears that lane's bar at this morning's prices."
             ],
-            "takeaway": "Denver -296 is Hit Rate. Indianapolis -116 is both Balanced and Value, so treat it as one pick, not two.",
+            "takeaway": "Denver -293 is Hit Rate, Indianapolis -107 is Balanced, and Value is a no-play. Do not force the empty lane.",
             "evidence_ids": [
-              "ev-board-2026-12-19-pm"
+              "ev-board-2026-12-20-am"
             ],
             "sources": [
               {
@@ -123,14 +104,14 @@
             ]
           },
           {
-            "headline": "A good number tonight beats hoping for Sunday",
+            "headline": "A good number this morning beats hoping for kickoff",
             "paragraphs": [
-              "There is no named news event hanging over Denver or Indianapolis tonight. Sunday inactives are a real check, about 90 minutes before kickoff, but they are not a reason to pass a good price now. If your book has a number inside the play-through and Check says bet, bet now. Waiting lets the number drift the wrong way too, and Sunday's late rush on big-name teams can push a line past the playable number.",
+              "Indianapolis is cheaper this morning than it was last night, and there is no named news event hanging over either card game. Inactives are a real check, about 90 minutes before kickoff, but they are not a reason to pass a good price now. If your book has a number inside the play-through and Check says bet, bet now. Waiting lets the number drift the wrong way too, and the late rush on big-name teams can push a line past the playable number.",
               "If your book is not DraftKings or FanDuel, or its line differs from the board, tap Check, type in your book's line and price, and the app runs it back through NFL EDGE's model and evaluator for a bet or no-bet verdict on your price. That is a full re-evaluation, not a blind override."
             ],
             "takeaway": "No pending news on the cards, so a good number inside the play-through with a Check verdict means bet now.",
             "evidence_ids": [
-              "ev-board-2026-12-19-pm"
+              "ev-board-2026-12-20-am"
             ],
             "sources": [
               {
@@ -148,12 +129,12 @@
         "mode": "learning",
         "items": [
           {
-            "headline": "Handle vs. tickets: two different counts",
+            "headline": "Play-through price: where a pick stops being the pick",
             "paragraphs": [
-              "Betting splits come in two counts. Tickets are how many bets were placed. Handle is how much money was bet. They can point in different directions, and that difference is the whole lesson.",
-              "A clearly labeled hypothetical: say 70 percent of tickets are on Team A, but only 40 percent of the handle is. Most bettors picked Team A, but the bigger money, on average, picked Team B. That does not prove Team B is right. It tells you the average bet size differs by side, which is a clue worth checking against the line movement and the news, never a pick by itself."
+              "Every recommendation has a price limit. The play-through price is the worst price at which the pick still makes sense. Past it, the same team at a worse price is a different bet, even though the jersey did not change.",
+              "A clearly labeled hypothetical: say a pick is playable through -120. At -115, you are inside the limit. At -135, you are paying more to win the same dollar, and the math that made the pick good no longer holds. The fix is not to chase it. The fix is to check your own book's price, and pass if every book is past the limit."
             ],
-            "takeaway": "Tickets count bets and handle counts money. When they disagree, check the line and the news before you act.",
+            "takeaway": "The play-through price is the limit. Inside it, the pick holds; past it, pass or check your own price first.",
             "evidence_ids": [],
             "sources": [],
             "editorial_only": true
@@ -166,16 +147,16 @@
         "icon": "\ud83d\udc40",
         "items": [
           {
-            "headline": "Today: Denver got cheaper and took Hit Rate",
+            "headline": "Overnight: Indianapolis got cheaper and Value stepped away",
             "paragraphs": [
-              "All of the movement is in one place, here. The headline change is a card replacement: Washington is out of Hit Rate and Denver is in. Denver's moneyline eased from -306 to -296 on DraftKings during the day, while Washington eased from -254 to -252 and its spread held at -5.5 over Atlanta. The app caught both on tonight's board.",
-              "Value changed from a no-play to Indianapolis at -116 on FanDuel, even though that FanDuel price did not move. DraftKings eased Indianapolis from -119 to -117, the spread held at -1.5, and the DraftKings total dipped from 48.5 to 47.5. For tonight, Buffalo firmed from -173 to -177 on DraftKings, the DraftKings total rose from 55.5 to 56.5, and the FanDuel total fell from 56.5 to 55.5. Elsewhere, Houston's DraftKings spread moved from -3.5 to -4.5 over Jacksonville, Green Bay's DraftKings spread eased from -14 to -13.5 over Miami with the total up from 42.5 to 43.5, and the Jets eased from -246 to -220 on DraftKings at Arizona.",
-              "The board refreshes every morning and evening, so lanes can change as prices move, exactly as Hit Rate and Value did today. If your book's number differs from the board, tap Check and enter your line and price for a verdict on the price you can actually bet."
+              "All of the movement is in one place, here. The headline is Indianapolis: the moneyline eased from -117 to -107 on DraftKings and -116 to -108 on FanDuel overnight, the spread held at -1.5, and the total dipped from 47.5 to 46.5 at both books. Balanced kept the pick at the cheaper price, while Value changed from Indianapolis to a no-play. Same team, new prices, different lane answers. The app caught all of it on this morning's board.",
+              "Denver eased a touch too, -296 to -293 on DraftKings and -310 to -300 on FanDuel, with the DraftKings spread moving from -7 to -6.5. Elsewhere, the Atlanta at Washington total jumped from 41.5 to 43.5 at both books, Houston's DraftKings spread came back from -4.5 to -3.5 over Jacksonville, Tampa Bay firmed from -299 to -326 on DraftKings over New Orleans, and Cincinnati's DraftKings spread eased from -3.5 to -3 at Carolina. The Jets are the split decision: DraftKings firmed them from -220 to -248 at Arizona while FanDuel eased from -255 to -250, so the books do not agree there.",
+              "The board refreshes every morning and evening, so lanes can change as prices move, exactly as Value did overnight. If your book's number differs from the board, tap Check and enter your line and price for a verdict on the price you can actually bet."
             ],
-            "takeaway": "Denver eased to -296 and took Hit Rate, Value moved from no-play to Indianapolis, and Buffalo firmed tonight.",
+            "takeaway": "Indianapolis eased to -107 and Value went empty, Denver eased to -293, and the Atlanta-Washington total jumped two points.",
             "evidence_ids": [
-              "ev-market-2026-12-19-pm",
-              "ev-board-2026-12-19-pm"
+              "ev-market-2026-12-20-am",
+              "ev-board-2026-12-20-am"
             ],
             "sources": [
               {
@@ -192,20 +173,24 @@
         "icon": "\u2705",
         "items": [
           {
-            "headline": "Tonight's check is already done for you",
+            "headline": "Two routines today: inactives, then honest settling",
             "paragraphs": [
-              "Tonight's routine is short because the inactives are out. Rousseau sits for Buffalo, Booker and Loveland sit for Chicago, and Swift plays. Open the game in the app and confirm the expected starters match: Caleb Williams against Josh Allen. News first, starter check second, price last. If your book's price differs from the board, run it through Check before you bet it.",
-              "For Sunday, set the same routine about 90 minutes before kickoff, when inactives land. That is the last real information event of the weekend, and it is the one worth waiting for."
+              "First, the inactives routine. About 90 minutes before each kickoff, check the questionable names, then open the game in the app and confirm the expected starters still match. News first, starter check second, price last, and run any price that differs from the board through Check before you bet it.",
+              "Second, a settling reminder. Settlement in the app is manual; there is no auto-settle. Saturday's games are final, so log them as they landed, losers included. The tracker only works if you are honest with yourself, and a clean record is what makes next week's numbers mean anything."
             ],
-            "takeaway": "Tonight's inactives are set, so confirm Williams and Allen in the app, then price it through Check.",
+            "takeaway": "Check inactives about 90 minutes before kickoff, then settle Saturday honestly, losers included.",
             "evidence_ids": [
-              "ev-tonight-2026-12-19-pm",
-              "ev-board-2026-12-19-pm"
+              "ev-sunday-2026-12-20-am",
+              "ev-saturday-2026-12-20-am"
             ],
             "sources": [
               {
-                "label": "NBC Sports",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears"
+                "label": "DraftKings Network",
+                "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+              },
+              {
+                "label": "Reuters",
+                "url": "https://www.reuters.com/sports/nfl/bills-win-battle-with-bears-clinch-afc-east-title--flm-2026-12-20/"
               },
               {
                 "label": "NFL EDGE app",
@@ -219,57 +204,15 @@
   },
   "evidence": [
     {
-      "evidence_id": "ev-tonight-2026-12-19-pm",
+      "evidence_id": "ev-sunday-2026-12-20-am",
       "category": "injury",
       "verification": "REPORTED",
-      "fact": "Chicago at Buffalo Saturday 8:20 p.m. ET inactives: Buffalo OLB Greg Rousseau (knee) inactive for a second straight game, with TE Keleki Latu (thumb), WR Skyler Bell, S Jalon Kilgore, OL Jude Bowry and DL T.J. Sanders also inactive; WR Keon Coleman active. Chicago DE Austin Booker (oblique), TE Colston Loveland (knee), S Cam Lewis (ankle), CB Clark Phillips III (knee), RB Salvon Ahmed, DT Jordan van den Berg inactive and QB Case Keenum emergency third quarterback; RB D'Andre Swift active. App starters Caleb Williams vs Josh Allen.",
-      "interpretation": "Rousseau is the answer to this morning's open question: he sits tonight.",
-      "sources": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears"
-        },
-        {
-          "label": "NFL EDGE app",
-          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-seattle-2026-12-19-pm",
-      "category": "result",
-      "verification": "REPORTED",
-      "fact": "Seattle beat Philadelphia 25-17 Saturday. RB Zach Charbonnet was active, rushed 15 times for 60 yards, then was ruled out in the fourth quarter with a concussion. Philadelphia RB Saquon Barkley was ruled out with a stinger and QB Joe Milton was carted off late after a fourth-down sack.",
-      "interpretation": "Seattle won, but Charbonnet's concussion is a next-week question, not a Sunday one.",
-      "sources": [
-        {
-          "label": "Seahawks Wire",
-          "url": "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/19/seahawks-vs-eagles-time-tv-channel-score-live-updates--live/93311031007/"
-        },
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-ruled-out-due-to-a-concussion"
-        },
-        {
-          "label": "FOX Sports",
-          "url": "https://foxsports.com/nfl/zach-charbonnet-ruled-out-joe-milton-hobbles-off"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-sunday-2026-12-19-pm",
-      "category": "injury",
-      "verification": "REPORTED",
-      "fact": "Miami activated QB Malik Willis from injured reserve Saturday and he is in line to start Sunday at Green Bay; the evening app board now lists Malik Willis as Miami's resolved expected starter opposite Jordan Love, after this morning's board had Miami unresolved. Atlanta activated RB Brian Robinson Jr. from injured reserve Saturday. Sunday holds from Friday: Jacksonville QB Trevor Lawrence (concussion) out at Houston with Quinn Ewers starting, Tampa Bay RB Bucky Irving (ankle/personal) out vs New Orleans, Cincinnati QB Joe Burrow, Detroit RB Jahmyr Gibbs and Green Bay RB Josh Jacobs cleared with no designation. Monday: Patrick Mahomes expected vs New England, Tommy DeVito questionable.",
-      "interpretation": "Miami's quarterback question is answered in the news and now in the app.",
+      "fact": "Sunday Week 15: Miami QB Malik Willis activated from injured reserve Saturday, expected to start at Green Bay 1:00 p.m. ET; app lists Willis vs Jordan Love. Jacksonville QB Trevor Lawrence (concussion) out at Houston, Quinn Ewers starts; app lists Ewers vs C.J. Stroud. Tampa Bay RB Bucky Irving (ankle/personal) and S Antoine Winfield Jr. (ankle) out vs New Orleans. Cleveland RB Quinshon Judkins (concussion) out at the Giants. Questionable names for inactives: Miami RB Ollie Gordon II (ankle), Cincinnati RB Samaje Perine (hip), Rams edge Myles Garrett (knee), Dallas TE Jake Ferguson (knee/ankle) and WR KaVontae Turpin (toe), Arizona QB Carson Beck (back; app lists Kedon Slovis as expected starter vs the Jets), Minnesota TE T.J. Hockenson (illness) Sunday night. Cincinnati QB Joe Burrow, Detroit RB Jahmyr Gibbs and Green Bay RB Josh Jacobs cleared. Monday: Patrick Mahomes expected vs New England, Tommy DeVito questionable in reports while app lists DeVito as expected starter.",
+      "interpretation": "The quarterback answers are in and the app matches them; the remaining Sunday questions are the questionable tags at inactives.",
       "sources": [
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/sports/dolphins-activate-qb-malik-willis-off-ir-ahead-game-vs-packers--flm-2026-12-19/"
-        },
-        {
-          "label": "NFL Trade Rumors",
-          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-19-2/"
         },
         {
           "label": "DraftKings Network",
@@ -282,16 +225,29 @@
       ]
     },
     {
-      "evidence_id": "ev-weather-2026-12-19-pm",
-      "category": "weather",
-      "verification": "OFFICIAL",
-      "fact": "NWS hourly forecasts read Saturday evening: Buffalo at kickoff about 30 degrees, slight chance of snow showers, wind around 5 mph, 17 percent precipitation chance. Green Bay Sunday 1:00 p.m. ET about 32 degrees, rain and snow likely, wind around 8 mph, 57 percent precipitation chance. Washington Sunday about 45 degrees and sunny, wind around 8 mph, 2 percent precipitation chance. Nashville Sunday about 54 degrees and sunny, wind around 10 mph, no precipitation chance.",
-      "interpretation": "Green Bay is the one wet Sunday forecast; the card games in Washington and Nashville look clean.",
+      "evidence_id": "ev-saturday-2026-12-20-am",
+      "category": "result",
+      "verification": "REPORTED",
+      "fact": "Buffalo beat Chicago 34-28 Saturday night, rallying from 14-0 down; Josh Allen threw four touchdown passes and Buffalo clinched the AFC East, moving to 12-2 while Chicago fell to 11-3. Seattle beat Philadelphia 25-17 earlier Saturday.",
+      "interpretation": "Saturday is settled; Detroit at Minnesota Sunday night now carries the NFC North weight.",
       "sources": [
         {
-          "label": "National Weather Service, Buffalo",
-          "url": "https://api.weather.gov/gridpoints/BUF/39,42/forecast/hourly"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sports/nfl/bills-win-battle-with-bears-clinch-afc-east-title--flm-2026-12-20/"
         },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-clinch-afc-east-with-34-28-win-over-bears"
+        }
+      ]
+    },
+    {
+      "evidence_id": "ev-weather-2026-12-20-am",
+      "category": "weather",
+      "verification": "OFFICIAL",
+      "fact": "NWS hourly forecasts read Sunday morning: Green Bay at 1:00 p.m. ET kickoff about 37 degrees, slight chance of light rain, wind around 8 mph, 23 percent precipitation chance, improving through the afternoon. Washington about 46 degrees and mostly sunny, wind around 7 mph. Nashville about 55 degrees and sunny, wind around 10 mph, no precipitation chance.",
+      "interpretation": "Green Bay's forecast improved overnight from rain-and-snow likely; the other card-city forecasts are clean.",
+      "sources": [
         {
           "label": "National Weather Service, Green Bay",
           "url": "https://api.weather.gov/gridpoints/GRB/78,31/forecast/hourly"
@@ -307,11 +263,11 @@
       ]
     },
     {
-      "evidence_id": "ev-board-2026-12-19-pm",
+      "evidence_id": "ev-board-2026-12-20-am",
       "category": "board",
       "verification": "INTERNAL_CANONICAL",
-      "fact": "Live app read Saturday evening (generated 2026-12-20T00:09:30Z, FRESH, Week 15): Hit Rate Denver moneyline -296 DraftKings at Las Vegas Sunday 4:25 p.m. ET, play-through -307, Bo Nix vs Fernando Mendoza, model margin Denver about 3.2. Balanced Indianapolis moneyline -116 FanDuel at Tennessee Sunday 1:00 p.m. ET, play-through -119, Anthony Richardson Sr. vs Cam Ward, model margin Indianapolis about 1.1. Value is also Indianapolis moneyline -116 FanDuel. Washington moneyline -252 DraftKings vs Atlanta, spread -5.5. Buffalo -177 DraftKings / -174 FanDuel over Chicago, spread -3 DraftKings / -3.5 FanDuel.",
-      "interpretation": "Denver took Hit Rate, Indianapolis holds Balanced and now also fills Value.",
+      "fact": "Live app read Sunday morning (generated 2026-12-20T12:09:32Z, FRESH, Week 15): Hit Rate Denver moneyline -293 DraftKings at Las Vegas Sunday 4:25 p.m. ET, play-through -304, Bo Nix vs Fernando Mendoza, model margin Denver about 3.2. Balanced Indianapolis moneyline -107 DraftKings at Tennessee Sunday 1:00 p.m. ET, play-through -110, Anthony Richardson Sr. vs Cam Ward, model margin Indianapolis about 1.1. Value is a no-play: no offer satisfies the lane.",
+      "interpretation": "Denver holds Hit Rate, Indianapolis holds Balanced at a cheaper price, and Value is empty this morning.",
       "sources": [
         {
           "label": "NFL EDGE app",
@@ -320,11 +276,11 @@
       ]
     },
     {
-      "evidence_id": "ev-market-2026-12-19-pm",
+      "evidence_id": "ev-market-2026-12-20-am",
       "category": "market",
       "verification": "REPORTED",
-      "fact": "Saturday morning to evening on the app board: Hit Rate replaced, Washington out and Denver in; Denver moneyline moved -306 to -296 DraftKings while Washington eased -254 to -252 with spread held -5.5. Value changed from no-play to Indianapolis -116 FanDuel; Indianapolis held -116 on FanDuel, DraftKings eased -119 to -117, spread held -1.5, DraftKings total 48.5 to 47.5. Buffalo firmed -173 to -177 DraftKings, DraftKings total 55.5 to 56.5 and FanDuel total 56.5 to 55.5. Houston spread -3.5 to -4.5 DraftKings over Jacksonville. Green Bay spread -14 to -13.5 DraftKings over Miami, DraftKings total 42.5 to 43.5. Jets moneyline -246 to -220 DraftKings at Arizona, spread -5.5 to -4.5.",
-      "interpretation": "Denver got cheaper and took the card; Indianapolis did not move on FanDuel but Value now takes it.",
+      "fact": "Saturday evening to Sunday morning on the app board: Indianapolis moneyline eased -117 to -107 DraftKings and -116 to -108 FanDuel, spread held -1.5, total 47.5 to 46.5 both books, and Value changed from Indianapolis to no-play. Denver eased -296 to -293 DraftKings and -310 to -300 FanDuel, DraftKings spread -7 to -6.5. Atlanta at Washington total rose 41.5 to 43.5 on DraftKings and FanDuel. Houston DraftKings spread moved back -4.5 to -3.5 over Jacksonville. Tampa Bay firmed -299 to -326 DraftKings over New Orleans. Jets firmed -220 to -248 DraftKings at Arizona while FanDuel eased -255 to -250. Cincinnati DraftKings spread eased -3.5 to -3 at Carolina.",
+      "interpretation": "Indianapolis got cheaper overnight and Value stepped away; Denver also eased a touch.",
       "sources": [
         {
           "label": "NFL EDGE app",
