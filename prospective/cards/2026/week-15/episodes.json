@@ -257,7 +257,7 @@
       "publication_count": 10,
       "returned_after_gap": false,
       "selection": "IND",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "REPLACED",
       "worst_line": null,
       "worst_price": -116
     },
@@ -564,7 +564,7 @@
       "publication_count": 2,
       "returned_after_gap": true,
       "selection": "DEN",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "DISAPPEARED",
       "worst_line": null,
       "worst_price": -296
     },
@@ -609,6 +609,51 @@
       "terminal_reason": "DISAPPEARED",
       "worst_line": null,
       "worst_price": -116
+    },
+    {
+      "best_line": 3.5,
+      "best_price": -105,
+      "episode_id": "episode-40c5238e68d9fec8ec03f5a9",
+      "first_line": 3.5,
+      "first_price": -105,
+      "first_publication_id": "publication-023003f7b5ff32aead546a2a",
+      "first_seen_at_utc": "2026-12-21T00:09:35.317180Z",
+      "game_id": "2026_15_DET_MIN",
+      "lane": "BALANCED",
+      "lane_key": "balanced",
+      "last_line": 3.5,
+      "last_price": -105,
+      "last_publication_id": "publication-023003f7b5ff32aead546a2a",
+      "last_seen_at_utc": "2026-12-21T00:09:35.317180Z",
+      "logical_recommendation_id": "logical-ff927c5b90bdfebb22af9ad7",
+      "market": "SPREAD",
+      "normalized_selection": "DET",
+      "normalized_side": "away",
+      "observations": [
+        {
+          "american_odds": -105,
+          "book": "FANDUEL",
+          "exact_offer_identity_id": "offer-a3043237a8243597e0073454",
+          "line": 3.5,
+          "play_through": {
+            "line": 3.5,
+            "price_american": -108
+          },
+          "publication_id": "publication-023003f7b5ff32aead546a2a",
+          "published_at_utc": "2026-12-21T00:09:35.317180Z",
+          "recommended_units": 0.75,
+          "source_product_sha256": "023003f7b5ff32aead546a2aaa544f9c8f5ffd8193daf8bd3df3e277f2966da7",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-c2afede3bc0a15c0397916d1"
+        }
+      ],
+      "publication_count": 1,
+      "returned_after_gap": false,
+      "selection": "DET",
+      "terminal_reason": "WEEK_HISTORY_END",
+      "worst_line": 3.5,
+      "worst_price": -105
     }
   ],
   "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_EPISODES_V1",
@@ -623,7 +668,8 @@
     "publication-067480cd656f53e42ed232b7",
     "publication-1c2ed8bee5fc174d543f337d",
     "publication-9fb1a3972bd26befc9a7ae4a",
-    "publication-a68b30b285a9f19984f769a2"
+    "publication-a68b30b285a9f19984f769a2",
+    "publication-023003f7b5ff32aead546a2a"
   ],
   "week": 15
 }
