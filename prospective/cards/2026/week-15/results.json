@@ -1,0 +1,92 @@
+{
+  "builder_version": "prospective-card-tracking-v1",
+  "lane_results": [
+    {
+      "correction": null,
+      "game_id": "2026_15_IND_TEN",
+      "grade": "PENDING",
+      "lane_key": "balanced",
+      "official_score": null,
+      "official_source_product_sha256": "a68b30b285a9f19984f769a229ec1ed7b1dab3fee1567ad516921840d2505e65",
+      "official_source_publication_id": "publication-a68b30b285a9f19984f769a2",
+      "price_used_for_scoring": -107,
+      "realized_units": null,
+      "result_id": "result-d86280baaf766cf3b8b6da64",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.75
+    },
+    {
+      "correction": null,
+      "game_id": "2026_15_DEN_LV",
+      "grade": "PENDING",
+      "lane_key": "hit_rate",
+      "official_score": null,
+      "official_source_product_sha256": "a68b30b285a9f19984f769a229ec1ed7b1dab3fee1567ad516921840d2505e65",
+      "official_source_publication_id": "publication-a68b30b285a9f19984f769a2",
+      "price_used_for_scoring": -293,
+      "realized_units": null,
+      "result_id": "result-f3ed22c3bd7dd594d23ae898",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 1.25
+    },
+    {
+      "correction": null,
+      "game_id": "2026_15_DET_MIN",
+      "grade": "PENDING",
+      "lane_key": "balanced",
+      "official_score": null,
+      "official_source_product_sha256": "023003f7b5ff32aead546a2aaa544f9c8f5ffd8193daf8bd3df3e277f2966da7",
+      "official_source_publication_id": "publication-023003f7b5ff32aead546a2a",
+      "price_used_for_scoring": -105,
+      "realized_units": null,
+      "result_id": "result-f6c69c9f9dbb2de481cd45db",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.75
+    }
+  ],
+  "portfolio_results": [
+    {
+      "game_id": "2026_15_IND_TEN",
+      "grade": "PENDING",
+      "lane_keys": [
+        "balanced"
+      ],
+      "portfolio_entry_id": "portfolio-0a3b44d52070fcde6058f75c",
+      "price_used_for_scoring": -107,
+      "realized_units": null,
+      "units_risked": 0.75
+    },
+    {
+      "game_id": "2026_15_DEN_LV",
+      "grade": "PENDING",
+      "lane_keys": [
+        "hit_rate"
+      ],
+      "portfolio_entry_id": "portfolio-662e4e36c2a137c50c2ddf07",
+      "price_used_for_scoring": -293,
+      "realized_units": null,
+      "units_risked": 1.25
+    },
+    {
+      "game_id": "2026_15_DET_MIN",
+      "grade": "PENDING",
+      "lane_keys": [
+        "balanced"
+      ],
+      "portfolio_entry_id": "portfolio-a3043237a8243597e0073454",
+      "price_used_for_scoring": -105,
+      "realized_units": null,
+      "units_risked": 0.75
+    }
+  ],
+  "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_RESULT_V1",
+  "season": 2026,
+  "settlement_status": "PENDING",
+  "week": 15
+}
