@@ -1,14 +1,97 @@
 {
   "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
-  "submitted_at_utc": "2026-12-27T01:11:49Z",
-  "research_generated_at_utc": "2026-12-27T01:11:49Z",
+  "submitted_at_utc": "2026-12-27T13:18:47Z",
+  "research_generated_at_utc": "2026-12-27T13:18:47Z",
+  "evidence": [
+    {
+      "evidence_id": "ev-washington-result-2026-12-27-am",
+      "category": "news",
+      "verification": "REPORTED",
+      "fact": "Washington beat Minnesota 17-10 Saturday night, rallying from 10-0 down. Jayden Daniels threw a tiebreaking 22-yard touchdown pass to Antonio Williams with 6:25 left, and K'Lavon Chaisson intercepted Kirk Cousins at the goal line late to seal it. Washington improved to 7-7-1 and stayed alive in the NFC East race; Minnesota fell to 10-5 and missed a chance to clinch a playoff berth. Sunday has nine games, starting with six at 1:00 p.m. ET, then Tennessee at Las Vegas at 4:05 p.m. ET, San Francisco at Kansas City at 4:25 p.m. ET, and Jacksonville at Dallas at 8:20 p.m. ET. Detroit hosts the Giants Monday at 8:15 p.m. ET.",
+      "interpretation": "Saturday is closed with an upset; Sunday's slate and Monday's Detroit game are what remain.",
+      "sources": [
+        {
+          "label": "Commanders rally to stun Vikings 17-10",
+          "url": "https://www.reuters.com/sports/commanders-rally-down-10-stun-vikings-with-late-interception--fldm-2026-12-27/"
+        },
+        {
+          "label": "NFL EDGE live board",
+          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+        }
+      ]
+    },
+    {
+      "evidence_id": "ev-injury-2026-12-27-am",
+      "category": "injury",
+      "verification": "REPORTED",
+      "fact": "Sunday 1:00 p.m. ET Arizona at New Orleans: Carson Beck is Arizona's expected starter and Spencer Rattler is New Orleans' expected starter on the app board; Saints QB Tyler Shough (shoulder) and Cardinals QB Kedon Slovis (chest) are out, and Arizona safeties Andrew Wingard (elbow) and Wydett Williams Jr. (knee) are questionable. Carolina at Pittsburgh: Will Howard starts for Pittsburgh with Mason Rudolph (hamstring) and Pat Freiermuth (knee/hamstring) out; Carolina's Jalen Coker (quad) and Ikem Ekwonu (knee) are questionable and Darren Waller (knee) is doubtful. Tampa Bay at Atlanta: Daniel Jones is Atlanta's expected starter on the app board now, fixing last night's blank; Drake London (concussion) and Bijan Robinson (knee) are out for Atlanta. New England at the Jets: Drake Maye is out for New England and Tommy DeVito is the expected starter with a questionable tag. San Francisco at Kansas City 4:25 p.m. ET: Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder) are out for San Francisco. Monday Detroit vs. the Giants 8:15 p.m. ET: Amon-Ra St. Brown (broken rib) was limited Saturday and is questionable, a game-time decision; Isiah Pacheco (ankle) is also questionable, Thomas Harper, Gio Manu and Blake Miller are out for Detroit, and Darnell Mooney, Jon Runyan Jr., Paulson Adebo and Deonte Banks are out for the Giants. Sunday inactive lists land about 90 minutes before each kickoff.",
+      "interpretation": "The board now has Daniel Jones for Atlanta; Sunday questionables resolve at inactives and St. Brown resolves Monday.",
+      "sources": [
+        {
+          "label": "NFL Week 16 injury reports",
+          "url": "https://www.sportsbettingdime.com/news/nfl/nfl-injury-reports-week-16-final-updates-bech-st-brown-deebo-bijan-more/"
+        },
+        {
+          "label": "St. Brown questionable vs. Giants",
+          "url": "https://www.reuters.com/sports/lions-star-wr-amon-ra-st-brown-rib-questionable-vs-giants--flm-2026-12-27/"
+        },
+        {
+          "label": "NFL EDGE live board",
+          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+        }
+      ]
+    },
+    {
+      "evidence_id": "ev-weather-2026-12-27-am",
+      "category": "weather",
+      "verification": "REPORTED",
+      "fact": "Sunday outdoor kickoff forecasts are calm and mostly dry: Pittsburgh about 46 degrees and cloudy at 1:00 p.m. ET with a 1 percent rain chance and east wind around 5 mph; Baltimore in the mid-40s, East Rutherford in the mid-to-upper 40s, Kansas City in the mid-40s for the 4:25 p.m. ET kickoff, and Miami in the upper 70s with possible brief showers. Arizona at New Orleans and Tampa Bay at Atlanta are indoors.",
+      "interpretation": "Weather is context only today; no outdoor game has a wind or rain story that should drive a decision by itself.",
+      "sources": [
+        {
+          "label": "Pittsburgh hourly forecast",
+          "url": "https://weather.com/us/pennsylvania/city/pittsburgh/hourbyhour"
+        },
+        {
+          "label": "Sunday morning weather by game",
+          "url": "https://oddsbay.com/nfl-sunday-morning-line-moves-injuries-weather"
+        }
+      ]
+    },
+    {
+      "evidence_id": "ev-board-2026-12-27-am",
+      "category": "board",
+      "verification": "REPORTED",
+      "fact": "App board Week 16 generated 2026-12-27T12:09:18Z. Hit Rate DET moneyline -275 FanDuel BET play through -285 vs. NYG Monday 8:15 p.m. ET. Balanced ARI +7 -105 DraftKings BET play through +7 -108 at NO Sunday 1:00 p.m. ET, replacing Saturday evening's Carolina -3. Value NO_PLAY: no offer currently satisfies the Value lane contract, replacing Saturday evening's New England target-only card. Expected starters include Carson Beck (ARI), Spencer Rattler (NO), Will Howard (PIT), Daniel Jones (ATL, now listed), Tommy DeVito (NE) and Jared Goff (DET).",
+      "interpretation": "Two cards are live bets at named prices and Value honestly has no play; Atlanta's quarterback is now on the board.",
+      "sources": [
+        {
+          "label": "NFL EDGE live board",
+          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+        }
+      ]
+    },
+    {
+      "evidence_id": "ev-market-2026-12-27-am",
+      "category": "market",
+      "verification": "REPORTED",
+      "fact": "Evening board 2026-12-27T00:09:12Z to morning board 2026-12-27T12:09:18Z, DraftKings unless noted: New Orleans -6.5 -107 to -7 -114 vs. Arizona, moneyline -272 to -347, total 45.5 to 44.5. Carolina -3 -102 to -2.5 -118 at Pittsburgh. Tampa Bay held -3.5 at Atlanta on DraftKings while FanDuel moved from -3 to -3.5; the DraftKings total dropped 41.5 to 40.5. Jacksonville -3.5 to -3 at Dallas, moneyline -202 to -180, total 55.5 to 54.5. San Francisco -2.5 to -3 at Kansas City. Detroit moneyline -273 to -286 on DraftKings, while FanDuel shows -275, the Hit Rate card price. New England held +2.5 and +117 on DraftKings at the Jets.",
+      "interpretation": "New Orleans and Detroit took money, Carolina came off the field goal, and Jacksonville eased; stale prices are a Check case.",
+      "sources": [
+        {
+          "label": "NFL EDGE live board",
+          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+        }
+      ]
+    }
+  ],
   "article": {
     "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-    "edition": "Evening Brief",
-    "title": "NFL EDGE Saturday Evening Brief",
-    "dek": "Cincinnati won without Chase Brown, Luvu plays and Pierre sits tonight, St. Brown is a Monday game-time call, and Value named a New England target \u2014 here is what matters and how to use it.",
-    "published_at_utc": "2026-12-27T01:11:49Z",
-    "research_generated_at_utc": "2026-12-27T01:11:49Z",
+    "edition": "Morning Brief",
+    "title": "NFL EDGE Sunday Morning Brief",
+    "dek": "Washington stunned Minnesota, Arizona +7 is the new Balanced card, Detroit holds Hit Rate, Value sits out, and St. Brown is Monday's game-time call.",
+    "published_at_utc": "2026-12-27T13:18:47Z",
+    "research_generated_at_utc": "2026-12-27T13:18:47Z",
     "sections": [
       {
         "id": "what-matters",
@@ -16,54 +99,19 @@
         "icon": "\ud83d\udcf0",
         "items": [
           {
-            "headline": "Cincinnati handled life without Chase Brown; Minnesota is tonight",
+            "headline": "Washington stunned Minnesota; nine Sunday games are next",
             "paragraphs": [
-              "Cincinnati beat Indianapolis 41-23 on Saturday, and the headline name never played. Chase Brown was inactive with his ankle injury, so Samaje Perine started \u2014 and ran for 137 yards and a touchdown on 20 carries, plus a receiving touchdown. Joe Burrow threw four touchdown passes despite only 117 passing yards, because Indianapolis kept handing Cincinnati short fields. The Bengals are 10-5 and took another step toward the AFC North title.",
-              "Tonight is Washington at Minnesota at 8:00 p.m. ET, indoors, with Minnesota at 10-4 and Washington at 6-7-1. How to use it: log the Cincinnati final in your tracker and close that game out. Nothing about Perine's day changes tonight or Sunday \u2014 the inactive news below is what can still move a decision."
+              "Washington beat Minnesota 17-10 on Saturday night, and it took a comeback to do it. Down 10-0, Washington scored the last 17 points. Jayden Daniels hit Antonio Williams for the go-ahead 22-yard touchdown with 6:25 left, then K'Lavon Chaisson picked off Kirk Cousins at the goal line to seal it. Washington is 7-7-1 and still alive in the NFC East. Minnesota is 10-5 and missed its chance to clinch a playoff spot.",
+              "Sunday brings nine games: six at 1:00 p.m. ET, Tennessee at Las Vegas at 4:05 p.m. ET, San Francisco at Kansas City at 4:25 p.m. ET, and Jacksonville at Dallas at 8:20 p.m. ET. Detroit hosts the Giants Monday at 8:15 p.m. ET. How to use it: log the Washington final in your tracker and close Saturday out. Then work Sunday in kickoff order \u2014 the injury names below are the ones that can still change a decision."
             ],
-            "takeaway": "Cincinnati won 41-23 without Brown behind Perine and Burrow; Washington at Minnesota is tonight's game.",
+            "takeaway": "Washington rallied past Minnesota 17-10 to stay alive; nine Sunday games and Monday Detroit remain.",
             "evidence_ids": [
-              "ev-cincinnati-result-2026-12-26-pm"
+              "ev-washington-result-2026-12-27-am"
             ],
             "sources": [
               {
-                "label": "Bengals rout Colts 41-23",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title"
-              },
-              {
-                "label": "Vikings-Commanders inactives",
-                "url": "https://www.vikings.com/news/inactives-commanders-week-16-2026"
-              }
-            ]
-          },
-          {
-            "headline": "Injury and quarterback news, grouped: St. Brown is Monday's swing name",
-            "paragraphs": [
-              "Tonight, Washington at Minnesota, 8:00 p.m. ET: Frankie Luvu is active for Washington after being questionable. Treylon Burks, Quan Martin and Charles Omenihu are inactive. For Minnesota, cornerback James Pierre (concussion) is inactive despite a full practice this week, and Kyle Van Noy is also out. Kirk Cousins starts for Minnesota, Jayden Daniels for Washington.",
-              "Sunday, Carolina at Pittsburgh, 1:00 p.m. ET: Pittsburgh tight end Pat Freiermuth was downgraded Saturday from questionable to out with knee and hamstring injuries. Kicker Chris Boswell and linebacker Nick Herbig went the other way \u2014 cleared, no designation. Will Howard starts at quarterback with Mason Rudolph out. For Carolina, Jalen Coker, Jaycee Horn and Ikem Ekwonu are questionable, and Ekwonu was activated from the physically unable to perform list Saturday, so he could play. In Atlanta, Daniel Jones starts Sunday against Tampa Bay, but Drake London (concussion) and Bijan Robinson (knee) are out; Kyle Pitts carries no designation.",
-              "Monday, Detroit against the Giants, 8:15 p.m. ET: Amon-Ra St. Brown is questionable with a broken rib, and his coach said the decision will go down to the wire \u2014 a true game-time call. Thomas Harper, Gio Manu and Blake Miller are out for Detroit; Darnell Mooney, Jon Runyan Jr., Paulson Adebo and Deonte Banks are out for the Giants. One loose end from Christmas: Chicago running back Kyle Monangai still has no full MRI update, with his ACL believed intact and MCL and meniscus concern, and the league is reviewing the Zaire Franklin play that hurt him.",
-              "How to use it: the app board still lists no expected starter for Atlanta even though Daniel Jones is set to start Sunday against Tampa Bay, so that number is not built on the right quarterback yet. For that game, and for any price your book hangs differently, tap Check and enter your book's line and price; the app re-runs your number through the model and evaluator instead of assuming the board is current."
-            ],
-            "takeaway": "Luvu plays and Pierre sits tonight, Freiermuth is out Sunday, and St. Brown's rib decides Monday.",
-            "evidence_ids": [
-              "ev-injury-2026-12-26-pm"
-            ],
-            "sources": [
-              {
-                "label": "Vikings-Commanders inactives",
-                "url": "https://www.vikings.com/news/inactives-commanders-week-16-2026"
-              },
-              {
-                "label": "Steelers Week 16 injury report",
-                "url": "https://www.steelers.com/news/week-16-injury-report-panthers"
-              },
-              {
-                "label": "St. Brown questionable for Monday night",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-amon-ra-st-brown-as-questionable-for-monday-night"
-              },
-              {
-                "label": "NFL Week 16 injury report",
-                "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-16-injury-report-davante-adams-to-return-to-practice-chase-brown-banged-up-plus-more"
+                "label": "Commanders rally to stun Vikings 17-10",
+                "url": "https://www.reuters.com/sports/commanders-rally-down-10-stun-vikings-with-late-interception--fldm-2026-12-27/"
               },
               {
                 "label": "NFL EDGE live board",
@@ -72,19 +120,49 @@
             ]
           },
           {
-            "headline": "Weather: a dome tonight, a calm Sunday in Pittsburgh",
+            "headline": "Injury and quarterback news, grouped: Beck and Rattler, St. Brown waits",
             "paragraphs": [
-              "Tonight in Minnesota is indoors, so weather is a non-story. Sunday in Pittsburgh for Carolina at 1:00 p.m. ET still looks calm: cloudy, a high near 48, only about a 20 percent chance of rain, and a light east wind around 6 mph.",
-              "How to use it: treat this as context for how the game may look, never as a totals edge by itself. If your book's Pittsburgh total moved on an earlier forecast, run your actual line and price through Check before deciding \u2014 the app judges the number in front of you, not the forecast."
+              "Arizona at New Orleans, 1:00 p.m. ET: Carson Beck starts for Arizona and Spencer Rattler starts for New Orleans. Saints quarterback Tyler Shough is out with a shoulder injury, and Cardinals backup Kedon Slovis is out with a chest injury. Arizona safeties Andrew Wingard and Wydett Williams Jr. are questionable. Carolina at Pittsburgh, 1:00 p.m. ET: Will Howard starts for Pittsburgh, with Mason Rudolph and Pat Freiermuth out. For Carolina, Jalen Coker and Ikem Ekwonu are questionable and Darren Waller is doubtful.",
+              "Tampa Bay at Atlanta, 1:00 p.m. ET: Daniel Jones starts for Atlanta \u2014 and the app board lists him now, fixing last night's blank \u2014 but Drake London and Bijan Robinson are out. New England at the Jets, 1:00 p.m. ET: Drake Maye is out and Tommy DeVito is the expected starter. San Francisco at Kansas City, 4:25 p.m. ET: Mike Evans and Deebo Samuel Sr. are out for the 49ers. Monday, Detroit against the Giants, 8:15 p.m. ET: Amon-Ra St. Brown was limited Saturday with his broken rib and is questionable \u2014 a true game-time call. Isiah Pacheco is questionable too.",
+              "How to use it: Sunday's inactive lists land about 90 minutes before each kickoff, and that is when the questionables above become answers. If an inactive changes your game, or your book's price differs from the board, tap Check and enter your book's line and price \u2014 the app re-runs your number through the model and evaluator and gives a verdict on your price."
             ],
-            "takeaway": "Tonight is a dome and Pittsburgh Sunday is cloudy with light wind and a low rain chance.",
+            "takeaway": "Beck faces Rattler in New Orleans, Jones is on the board for Atlanta, and St. Brown's rib decides Monday.",
             "evidence_ids": [
-              "ev-weather-2026-12-26-pm"
+              "ev-injury-2026-12-27-am"
             ],
             "sources": [
               {
-                "label": "Pittsburgh forecast",
-                "url": "https://weather.com/us/pennsylvania/city/pittsburgh/tenday"
+                "label": "NFL Week 16 injury reports",
+                "url": "https://www.sportsbettingdime.com/news/nfl/nfl-injury-reports-week-16-final-updates-bech-st-brown-deebo-bijan-more/"
+              },
+              {
+                "label": "St. Brown questionable vs. Giants",
+                "url": "https://www.reuters.com/sports/lions-star-wr-amon-ra-st-brown-rib-questionable-vs-giants--flm-2026-12-27/"
+              },
+              {
+                "label": "NFL EDGE live board",
+                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+              }
+            ]
+          },
+          {
+            "headline": "Weather: calm and dry where it matters",
+            "paragraphs": [
+              "No weather story is driving Sunday. Pittsburgh at 1:00 p.m. ET looks cloudy and about 46 degrees, with almost no rain chance and a light east wind around 5 mph. Baltimore and East Rutherford are in the 40s, Kansas City is in the mid-40s for the late-afternoon kickoff, and Miami is warm in the upper 70s with a chance of brief showers. Arizona at New Orleans and Tampa Bay at Atlanta are indoors.",
+              "How to use it: treat this as context for how the games may look, never as a totals edge by itself. If your book's total looks like it was priced for a storm that is not coming, run your actual line and price through Check and let the app judge the number in front of you."
+            ],
+            "takeaway": "Sunday's outdoor games are calm and mostly dry; weather is context, not a reason to bet a total.",
+            "evidence_ids": [
+              "ev-weather-2026-12-27-am"
+            ],
+            "sources": [
+              {
+                "label": "Pittsburgh hourly forecast",
+                "url": "https://weather.com/us/pennsylvania/city/pittsburgh/hourbyhour"
+              },
+              {
+                "label": "Sunday morning weather by game",
+                "url": "https://oddsbay.com/nfl-sunday-morning-line-moves-injuries-weather"
               }
             ]
           }
@@ -96,14 +174,14 @@
         "icon": "\ud83d\udca1",
         "items": [
           {
-            "headline": "The cards tonight: Detroit and Carolina hold, Value names a target",
+            "headline": "The cards this morning: Arizona is Balanced, Value sits out",
             "paragraphs": [
-              "Hit Rate is Detroit moneyline at -273 on DraftKings against the Giants on Monday night, playable through -283. That card answers one question: which supported pick looks most likely to win? It forgoes value for win probability \u2014 Hit Rate is not Profit Rate, and that is by design, not a flaw. Balanced is Carolina -3 at -102 on DraftKings at Pittsburgh on Sunday, playable through -105. Balanced is a strong pick without paying too much, the middle ground, and a good starting point if you are new. Value changed tonight: it now shows New England moneyline at +124 on FanDuel against the Jets on Sunday, but as a target only \u2014 it becomes a value play at +130 or better, and +124 is not there yet. That is the card doing its job: it names the price it needs instead of forcing a bet at the price available.",
-              "How to use it: pick the card that matches the job you want done, then compare your book's price to the play-through number. At or better than play-through, the app's verdict stands. Worse than play-through, run your exact price through Check and take the verdict on your number. Prices are mechanics, too: -120 means every $1.20 you risk wins $1. Your actual stake comes from the app, based on your bankroll and staking settings, which are deliberately conservative."
+              "Hit Rate is Detroit moneyline at -275 on FanDuel against the Giants on Monday night, playable through -285. That card answers one question: which supported pick looks most likely to win? It forgoes value for win probability \u2014 Hit Rate is not Profit Rate, and that is by design, not a flaw. Balanced changed overnight: it is now Arizona +7 at -105 on DraftKings at New Orleans on Sunday, playable through -108. Balanced is a strong pick without paying too much, the middle ground, and a good starting point if you are new. Value has no play this morning \u2014 no offer on the board satisfies what that card needs, so it says so instead of forcing one.",
+              "How to use it: pick the card that matches the job you want done, then compare your book's price to the play-through number. Arizona +7 at -105 is a good number on the board right now, inside its limit \u2014 if your book matches it and Check says bet, bet now rather than hoping the number improves, because it can drift the wrong way too. Prices are mechanics, too: -120 means every $1.20 you risk wins $1. Your actual stake comes from the app, based on your bankroll and staking settings, which are deliberately conservative."
             ],
-            "takeaway": "Detroit to win at -273 and Carolina laying a field goal at -102 are the plays; New England is a Value target at +130, not a bet at +124.",
+            "takeaway": "Detroit to win at -275 and Arizona getting a touchdown at -105 are the plays; Value has no play.",
             "evidence_ids": [
-              "ev-board-2026-12-26-pm"
+              "ev-board-2026-12-27-am"
             ],
             "sources": [
               {
@@ -115,13 +193,13 @@
           {
             "headline": "Check is how you bet your book's number, not the board's",
             "paragraphs": [
-              "The board refreshes every morning and evening with DraftKings and FanDuel prices. News does not wait for refreshes \u2014 St. Brown's status will not be settled until Monday's inactive list, about 90 minutes before the 8:15 p.m. ET kickoff, and Sunday's inactive lists land about 90 minutes before each kickoff. That is what Check is for: tap Check, type in your book's line and price, and the app runs it back through NFL EDGE's model and evaluator and returns a bet or no-bet verdict on your price. It is a full re-evaluation, not a blind override.",
-              "One timing note, and it is grounded: St. Brown is a real pending information event for the Detroit game, so a final Check after Monday's inactives makes sense there. But that is not a blanket reason to wait on everything. Carolina -3 at -102 is a good number on the board right now, inside its play-through limit. If your book matches it and Check says bet, bet now \u2014 a good number today beats a hoped-for number Sunday, because waiting lets the number drift the wrong way too. Monday game? Monday check."
+              "The board refreshes every morning and evening with DraftKings and FanDuel prices. News does not wait for refreshes \u2014 Sunday's inactives land about 90 minutes before each kickoff, and St. Brown's status will not be settled until Monday's inactive list. That is what Check is for: tap Check, type in your book's line and price, and the app runs it back through NFL EDGE's model and evaluator and returns a bet or no-bet verdict on your price. It is a full re-evaluation, not a blind override.",
+              "One timing note, and it is grounded: St. Brown is a real pending information event for the Detroit game, so a final Check after Monday's inactives makes sense there. That patience is for that game and that named event \u2014 it is not a blanket reason to sit on a good Sunday number. Monday game? Monday check."
             ],
-            "takeaway": "Re-check Detroit after Monday inactives, but do not pass a good Carolina number just to wait.",
+            "takeaway": "Re-check Detroit after Monday inactives; use Check on any Sunday price your book hangs differently.",
             "evidence_ids": [
-              "ev-board-2026-12-26-pm",
-              "ev-injury-2026-12-26-pm"
+              "ev-board-2026-12-27-am",
+              "ev-injury-2026-12-27-am"
             ],
             "sources": [
               {
@@ -129,8 +207,8 @@
                 "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
               },
               {
-                "label": "St. Brown questionable for Monday night",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-amon-ra-st-brown-as-questionable-for-monday-night"
+                "label": "St. Brown questionable vs. Giants",
+                "url": "https://www.reuters.com/sports/lions-star-wr-amon-ra-st-brown-rib-questionable-vs-giants--flm-2026-12-27/"
               }
             ]
           }
@@ -143,12 +221,12 @@
         "mode": "learning",
         "items": [
           {
-            "headline": "Play-through price: the worst price that still counts",
+            "headline": "Key numbers: why 3 and 7 are worth more than other points",
             "paragraphs": [
-              "Today's term is play-through price \u2014 the worst price at which a pick still qualifies as a bet. Hypothetical example, clearly made up: an app recommends a team to win at -150 and says it is playable through -160. If your book offers -155, you are inside the limit and the recommendation still stands. If your book offers -175, you have crossed the line \u2014 same team, same opinion, but the price is now too expensive for the risk.",
-              "The lesson is that a pick and a price are a package. Liking a team is only half the decision; the other half is whether the price you can actually get still pays enough for how often it wins. When your price is worse than the play-through number, do not just bet it anyway \u2014 check whether it still qualifies, or pass."
+              "Today's term is key number \u2014 a final margin that happens often enough that crossing it changes a bet's value more than crossing other numbers. In football, 3 and 7 are the big ones, because so many games are decided by a field goal or a touchdown. Hypothetical example, clearly made up: getting +7 points means a seven-point loss still pushes and you get your money back. Getting +6.5 means that same seven-point loss loses the bet. Half a point, completely different result.",
+              "The lesson is to notice where a line sits relative to 3 and 7 before you bet it. Laying -2.5 and laying -3.5 can look almost the same, but a three-point win covers one and loses the other. When a price asks you to cross a key number, make sure you are being paid for it \u2014 or pass."
             ],
-            "takeaway": "A pick is only a bet at the right price \u2014 past the play-through number, the same opinion can stop being worth it.",
+            "takeaway": "Margins of 3 and 7 land often, so a half-point across those numbers is worth more than a half-point anywhere else.",
             "editorial_only": true,
             "evidence_ids": [],
             "sources": []
@@ -161,14 +239,14 @@
         "icon": "\ud83d\udc40",
         "items": [
           {
-            "headline": "Since this morning: Washington money, Tampa Bay through the field goal",
+            "headline": "Overnight: New Orleans through 7, Carolina off the field goal",
             "paragraphs": [
-              "The card prices barely moved since this morning: Detroit's moneyline went from -272 to -273, playable through -283, and Carolina held at -3, -102 at Pittsburgh. Tonight's game moved toward Washington: Minnesota eased from -7 at -114 to -7 at -109 on DraftKings, its moneyline from -349 to -321, and the total dropped from 42.5 to 41.5 \u2014 even though FanDuel now shows Minnesota -7.5 at +106. Sunday's real moves: Tampa Bay went from -3 at -117 to -3.5 at -101 on DraftKings at Atlanta, while FanDuel still shows Tampa Bay -3 at -115. New England moved from +3 to +2.5 at the Jets, its moneyline from +128 to +117 on DraftKings, with that total down from 41.5 to 40.5. Jacksonville held -3.5 at Dallas while its moneyline eased from -212 to -202.",
-              "How to use it: tonight's board already reflects these moves, so the cards you see are priced on current numbers. If your book is still hanging an older price, that gap is exactly what Check is built to judge. Enter your line and price and take the verdict on your number before the market finishes moving."
+              "The biggest overnight move is in New Orleans: the Saints went from -6.5 to -7 on DraftKings against Arizona, their moneyline from -272 to -347, and the total dropped from 45.5 to 44.5. That move is why Arizona +7 is now the Balanced card. Carolina came off the field goal at Pittsburgh, from -3 at -102 to -2.5 at -118 on DraftKings, which is why last night's Balanced pick is gone. Tampa Bay held -3.5 at Atlanta on DraftKings while FanDuel joined it at -3.5, and that total dropped from 41.5 to 40.5. Jacksonville eased from -3.5 to -3 at Dallas, San Francisco moved from -2.5 to -3 at Kansas City, and Detroit's moneyline went from -273 to -286 on DraftKings \u2014 while FanDuel still shows -275, the Hit Rate price. New England held at +2.5 at the Jets, and its Value target is gone.",
+              "How to use it: this morning's board already reflects these moves, so the cards are priced on current numbers. If your book is still hanging an older price \u2014 an Arizona +6.5, a Detroit -260, a Carolina -3 \u2014 that gap is exactly what Check is built to judge. Enter your line and price and take the verdict on your number."
             ],
-            "takeaway": "Minnesota eased and Tampa Bay moved to -3.5 on DraftKings; card prices held \u2014 Check judges any stale price.",
+            "takeaway": "New Orleans took money through 7 and Carolina came off -3; Check judges any stale price your book still hangs.",
             "evidence_ids": [
-              "ev-market-2026-12-26-pm"
+              "ev-market-2026-12-27-am"
             ],
             "sources": [
               {
@@ -187,114 +265,27 @@
           {
             "headline": "Sunday routine: inactives first, then your final Check",
             "paragraphs": [
-              "Keep Sunday simple. When each inactive list lands, about 90 minutes before kickoff, confirm the names that matter for your games \u2014 Coker, Horn and Ekwonu in Pittsburgh are the early ones \u2014 then run your book's exact price through Check one last time before you bet.",
-              "And close Saturday before Sunday starts. Log the Cincinnati final, and tonight's final when it lands, win or lose. A clean tracker on Sunday morning beats reconstructing the weekend from memory on Monday. Monday game? Monday check."
+              "Keep Sunday simple. When each inactive list lands, about 90 minutes before kickoff, confirm the names that matter for your games \u2014 Wingard and Williams in New Orleans, Coker and Ekwonu in Pittsburgh \u2014 then run your book's exact price through Check one last time before you bet.",
+              "And settle Saturday honestly before Sunday starts. Settlement in the app is manual \u2014 there is no auto-settle \u2014 so the tracker only works if you log the losers too, not just the winners. A clean tracker on Sunday morning beats reconstructing the weekend from memory on Monday. Monday game? Monday check."
             ],
-            "takeaway": "Confirm Sunday's questionables at inactives, give your price a final Check, and log Saturday's finals.",
+            "takeaway": "Confirm Sunday's questionables at inactives, give your price a final Check, and log Saturday's finals honestly.",
             "evidence_ids": [
-              "ev-injury-2026-12-26-pm",
-              "ev-cincinnati-result-2026-12-26-pm"
+              "ev-injury-2026-12-27-am",
+              "ev-washington-result-2026-12-27-am"
             ],
             "sources": [
               {
-                "label": "Steelers Week 16 injury report",
-                "url": "https://www.steelers.com/news/week-16-injury-report-panthers"
+                "label": "NFL Week 16 injury reports",
+                "url": "https://www.sportsbettingdime.com/news/nfl/nfl-injury-reports-week-16-final-updates-bech-st-brown-deebo-bijan-more/"
               },
               {
-                "label": "Bengals rout Colts 41-23",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title"
+                "label": "Commanders rally to stun Vikings 17-10",
+                "url": "https://www.reuters.com/sports/commanders-rally-down-10-stun-vikings-with-late-interception--fldm-2026-12-27/"
               }
             ]
           }
         ]
       }
     ]
-  },
-  "evidence": [
-    {
-      "evidence_id": "ev-cincinnati-result-2026-12-26-pm",
-      "category": "news",
-      "verification": "REPORTED",
-      "fact": "Cincinnati beat Indianapolis 41-23 Saturday. Chase Brown was inactive with an ankle injury; Samaje Perine started and ran for 137 yards and a touchdown on 20 carries and caught a touchdown. Joe Burrow threw four touchdown passes on 17-of-23 for 117 yards. Cincinnati is 10-5 and took another step toward the AFC North title. Washington at Minnesota kicks off at 8:00 p.m. ET Saturday indoors; Minnesota is 10-4 and Washington 6-7-1.",
-      "interpretation": "Saturday's early game is closed and Cincinnati covered the football question without Brown; tonight is the remaining Saturday game.",
-      "sources": [
-        {
-          "label": "Bengals rout Colts 41-23",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title"
-        },
-        {
-          "label": "Vikings-Commanders inactives",
-          "url": "https://www.vikings.com/news/inactives-commanders-week-16-2026"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-injury-2026-12-26-pm",
-      "category": "injury",
-      "verification": "REPORTED",
-      "fact": "Tonight Washington at Minnesota: Frankie Luvu is active after being questionable; Treylon Burks, Quan Martin and Charles Omenihu are inactive for Washington. James Pierre (concussion) and Kyle Van Noy are inactive for Minnesota; Kirk Cousins starts for Minnesota and Jayden Daniels for Washington. Sunday Carolina at Pittsburgh 1:00 p.m. ET: Pat Freiermuth was downgraded to out (knee/hamstring), Chris Boswell and Nick Herbig were cleared from questionable, Will Howard starts with Mason Rudolph out; Carolina's Jalen Coker, Jaycee Horn and Ikem Ekwonu are questionable and Ekwonu was activated from PUP Saturday. Atlanta Sunday vs Tampa Bay: Daniel Jones starts, Drake London (concussion) and Bijan Robinson (knee) are out, Kyle Pitts has no designation. Monday Detroit vs Giants 8:15 p.m. ET: Amon-Ra St. Brown (broken rib) is questionable and a game-time decision; Thomas Harper, Gio Manu and Blake Miller are out for Detroit; Darnell Mooney, Jon Runyan Jr., Paulson Adebo and Deonte Banks are out for the Giants. Chicago RB Kyle Monangai: no full MRI update yet Saturday, ACL believed intact with MCL/meniscus concern, NFL reviewing the Zaire Franklin play. Board QB check: the app board still lists no expected starter for Atlanta even though Daniel Jones is set to start Sunday against Tampa Bay, so that number is not built on the right quarterback yet.",
-      "interpretation": "St. Brown is Monday's pending name; Freiermuth out and Boswell/Herbig cleared are Sunday's changes; Atlanta remains a Check case if the board still lacks Jones.",
-      "sources": [
-        {
-          "label": "Vikings-Commanders inactives",
-          "url": "https://www.vikings.com/news/inactives-commanders-week-16-2026"
-        },
-        {
-          "label": "Steelers Week 16 injury report",
-          "url": "https://www.steelers.com/news/week-16-injury-report-panthers"
-        },
-        {
-          "label": "St. Brown questionable for Monday night",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-amon-ra-st-brown-as-questionable-for-monday-night"
-        },
-        {
-          "label": "NFL Week 16 injury report",
-          "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-16-injury-report-davante-adams-to-return-to-practice-chase-brown-banged-up-plus-more"
-        },
-        {
-          "label": "NFL EDGE live board",
-          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-weather-2026-12-26-pm",
-      "category": "weather",
-      "verification": "REPORTED",
-      "fact": "Washington at Minnesota Saturday night is indoors. Sunday Pittsburgh for Carolina at 1:00 p.m. ET: cloudy, high near 48, about a 20 percent chance of rain, east wind around 6 mph.",
-      "interpretation": "Weather is context only; Pittsburgh wind is light and rain chance is low.",
-      "sources": [
-        {
-          "label": "Pittsburgh forecast",
-          "url": "https://weather.com/us/pennsylvania/city/pittsburgh/tenday"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-board-2026-12-26-pm",
-      "category": "board",
-      "verification": "REPORTED",
-      "fact": "App board Week 16 generated 2026-12-27T00:09:12Z, newer than the morning board; re-fetch after waiting returned the same board. Hit Rate DET moneyline -273 DraftKings BET play through -283 vs NYG Monday. Balanced CAR -3 -102 DraftKings BET play through -105 at PIT Sunday. Value TARGET_ONLY NE moneyline +124 FanDuel at NYJ Sunday, value at +130 or better, not a bet at +124. Expected starters: Will Howard (PIT), Kirk Cousins (MIN), Jayden Daniels (WAS), Tommy DeVito (NE, questionable); Atlanta expected starter still blank despite Daniel Jones starting.",
-      "interpretation": "Evening cards are the app's current supported picks; Value state is information.",
-      "sources": [
-        {
-          "label": "NFL EDGE live board",
-          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-market-2026-12-26-pm",
-      "category": "market",
-      "verification": "REPORTED",
-      "fact": "Morning to evening DraftKings board: DET ML -272 to -273, play-through -282 to -283; CAR -3 -102 held at PIT. WAS at MIN: MIN -7 from -114 to -109, ML -349 to -321, total 42.5 to 41.5; FanDuel MIN -7.5 +106. TB at ATL: TB -3 -117 to -3.5 -101 on DraftKings, FanDuel still -3 -115. NE at NYJ: NE +3 to +2.5, ML +128 to +117, total 41.5 to 40.5. JAX -3.5 held at DAL, ML -212 to -202.",
-      "interpretation": "Movement since the morning board, all in one place; stale prices are a Check case.",
-      "sources": [
-        {
-          "label": "NFL EDGE live board",
-          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-        }
-      ]
-    }
-  ]
+  }
 }
