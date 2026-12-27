@@ -13,9 +13,9 @@
       "lane": "HIT_RATE",
       "lane_key": "hit_rate",
       "last_line": null,
-      "last_price": -273,
-      "last_publication_id": "publication-1ffbb3ca47bed3dac78b8489",
-      "last_seen_at_utc": "2026-12-27T00:09:20.160503Z",
+      "last_price": -275,
+      "last_publication_id": "publication-bf69673b4edab18187eb7cf8",
+      "last_seen_at_utc": "2026-12-27T12:09:26.591218Z",
       "logical_recommendation_id": "logical-8040b390a04c58075fd0e78a",
       "market": "MONEYLINE",
       "normalized_selection": "DET",
@@ -173,14 +173,31 @@
           "state": "BET",
           "value_at": null,
           "wager_identity_id": "wager-d6547428468df03f9360065b"
+        },
+        {
+          "american_odds": -275,
+          "book": "FANDUEL",
+          "exact_offer_identity_id": "offer-67d2e0b6881815ba31592db3",
+          "line": null,
+          "play_through": {
+            "line": null,
+            "price_american": -285
+          },
+          "publication_id": "publication-bf69673b4edab18187eb7cf8",
+          "published_at_utc": "2026-12-27T12:09:26.591218Z",
+          "recommended_units": 1.25,
+          "source_product_sha256": "bf69673b4edab18187eb7cf880fe90aa51055bf9dc4188aa42894a26fb593430",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-d6547428468df03f9360065b"
         }
       ],
-      "publication_count": 9,
+      "publication_count": 10,
       "returned_after_gap": false,
       "selection": "DET",
       "terminal_reason": "WEEK_HISTORY_END",
       "worst_line": null,
-      "worst_price": -274
+      "worst_price": -275
     },
     {
       "best_line": 2.5,
@@ -584,7 +601,7 @@
       "publication_count": 5,
       "returned_after_gap": false,
       "selection": "CAR",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "REPLACED",
       "worst_line": -3.0,
       "worst_price": -102
     },
@@ -629,9 +646,54 @@
       "publication_count": 1,
       "returned_after_gap": true,
       "selection": "NE",
-      "terminal_reason": "WEEK_HISTORY_END",
+      "terminal_reason": "DISAPPEARED",
       "worst_line": null,
       "worst_price": 124
+    },
+    {
+      "best_line": 7.0,
+      "best_price": -105,
+      "episode_id": "episode-030dc7f18e0c5b930ec5f5e6",
+      "first_line": 7.0,
+      "first_price": -105,
+      "first_publication_id": "publication-bf69673b4edab18187eb7cf8",
+      "first_seen_at_utc": "2026-12-27T12:09:26.591218Z",
+      "game_id": "2026_16_ARI_NO",
+      "lane": "BALANCED",
+      "lane_key": "balanced",
+      "last_line": 7.0,
+      "last_price": -105,
+      "last_publication_id": "publication-bf69673b4edab18187eb7cf8",
+      "last_seen_at_utc": "2026-12-27T12:09:26.591218Z",
+      "logical_recommendation_id": "logical-3e8620169928a3caa51b2fde",
+      "market": "SPREAD",
+      "normalized_selection": "ARI",
+      "normalized_side": "away",
+      "observations": [
+        {
+          "american_odds": -105,
+          "book": "DRAFTKINGS",
+          "exact_offer_identity_id": "offer-ce694f49795e8e99c909ac87",
+          "line": 7.0,
+          "play_through": {
+            "line": 7.0,
+            "price_american": -108
+          },
+          "publication_id": "publication-bf69673b4edab18187eb7cf8",
+          "published_at_utc": "2026-12-27T12:09:26.591218Z",
+          "recommended_units": 0.75,
+          "source_product_sha256": "bf69673b4edab18187eb7cf880fe90aa51055bf9dc4188aa42894a26fb593430",
+          "state": "BET",
+          "value_at": null,
+          "wager_identity_id": "wager-e1dd4063dbf6f855a7f54ca8"
+        }
+      ],
+      "publication_count": 1,
+      "returned_after_gap": false,
+      "selection": "ARI",
+      "terminal_reason": "WEEK_HISTORY_END",
+      "worst_line": 7.0,
+      "worst_price": -105
     }
   ],
   "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_EPISODES_V1",
@@ -645,7 +707,8 @@
     "publication-02cbf2776559b1cb1cc461ae",
     "publication-e1b61b90284f8fe42c6da06b",
     "publication-9a9f5a91ab3d22f5b523eb62",
-    "publication-1ffbb3ca47bed3dac78b8489"
+    "publication-1ffbb3ca47bed3dac78b8489",
+    "publication-bf69673b4edab18187eb7cf8"
   ],
   "week": 16
 }
