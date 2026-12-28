@@ -1,291 +1,306 @@
 {
-  "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
-  "submitted_at_utc": "2026-12-28T01:09:22Z",
-  "research_generated_at_utc": "2026-12-28T01:09:22Z",
-  "evidence": [
+ "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
+ "submitted_at_utc": "2026-12-28T13:19:12Z",
+ "research_generated_at_utc": "2026-12-28T13:19:12Z",
+ "evidence": [
+  {
+   "evidence_id": "ev-snf-final-2026-12-28-am",
+   "category": "news",
+   "verification": "REPORTED",
+   "fact": "Sunday night final Dec 27: Jacksonville beat Dallas 30-24 at AT&T Stadium. Trevor Lawrence threw two touchdown passes after missing a game in concussion protocol, Cam Little kicked three field goals of 50-plus yards, and Montaric Brown intercepted Dak Prescott twice. Dallas led 24-20 early in the third quarter and did not score again. Jacksonville is 11-4; Dallas lost its fourth straight and is 5-10. The evening Value card, Dallas +3.5, lost by six. One game remains in Week 16: Giants at Detroit Monday 8:15 p.m. ET.",
+   "interpretation": "Sunday is fully settled; only Monday night remains, and the Dallas Value play lost.",
+   "sources": [
     {
-      "evidence_id": "ev-sunday-finals-2026-12-27-pm",
-      "category": "news",
-      "verification": "REPORTED",
-      "fact": "Sunday finals Dec 27: New Orleans beat Arizona 41-16 (Spencer Rattler three touchdown passes), Carolina beat Pittsburgh 16-6 (five interceptions, Chuba Hubbard 124 rushing yards), Tampa Bay beat Atlanta 26-9, the Jets shut out New England 34-0, the Chargers edged Miami 22-20, Baltimore beat Cleveland 23-20 in overtime, Las Vegas beat Tennessee 16-10, and Kansas City beat San Francisco 20-9. Remaining: Jacksonville at Dallas Sunday 8:20 p.m. ET and the Giants at Detroit Monday 8:15 p.m. ET.",
-      "interpretation": "Sunday is settled except Sunday night and Monday; this morning's Balanced card Arizona +7 lost outright.",
-      "sources": [
-        {
-          "label": "Sunday finals: Saints rout Cardinals, Panthers win in Pittsburgh",
-          "url": "https://bleacherreport.com/liveblogs/25549390-nfl-week-16-live-updates-and-highlights-sunday-dec-27"
-        },
-        {
-          "label": "NFL EDGE live board",
-          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-        }
-      ]
+     "label": "Jaguars hold off Cowboys 30-24 on Sunday night",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-hold-off-cowboys-30-24-to-move-to-11-4"
     },
     {
-      "evidence_id": "ev-injury-2026-12-27-pm",
-      "category": "injury",
-      "verification": "REPORTED",
-      "fact": "Sunday night Jacksonville at Dallas 8:20 p.m. ET inactives: Jacksonville WR/CB Travis Hunter (thumb), OL Daniel Faalele (ankle) and RB LeQuint Allen Jr. (shoulder) are inactive; Trevor Lawrence starts after missing last week in concussion protocol and clearing it Thursday. Dallas safety Malik Hooker is inactive after back spasms in warmups, DT Otito Ogbonnia (ankle) is inactive, and RB Tyler Goodson is active. Monday Giants at Detroit 8:15 p.m. ET: Amon-Ra St. Brown (broken rib) is questionable; Jay Glazer reported Sunday he is trying to play but Detroit may be careful with him, and the call can go to Monday inactives about 90 minutes before kickoff. Isiah Pacheco (ankle) is questionable; Thomas Harper, Gio Manu and Blake Miller are out for Detroit; Darnell Mooney, Jon Runyan Jr., Paulson Adebo and Deonte Banks are out for the Giants. The app board lists Trevor Lawrence and Dak Prescott for Sunday night and Jared Goff and J.J. McCarthy for Monday.",
-      "interpretation": "Hunter and Hooker are the Sunday-night absences; St. Brown remains Monday's open question.",
-      "sources": [
-        {
-          "label": "Hunter and Hooker inactive for Sunday night",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-cb-travis-hunter-cowboys-s-malik-hooker-are-inactive"
-        },
-        {
-          "label": "St. Brown doing all he can to play Monday, per Glazer",
-          "url": "https://foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer"
-        },
-        {
-          "label": "St. Brown questionable vs. Giants",
-          "url": "https://wncy.com/2026/12/26/lions-star-wr-amon-ra-st-brown-rib-questionable-vs-giants/"
-        },
-        {
-          "label": "NFL EDGE live board",
-          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-        }
-      ]
+     "label": "Jaguars game report: Jacksonville 30, Dallas 24",
+     "url": "https://www.jaguars.com/news/game-report-2026-week-16-jaguars-30-cowboys-24"
     },
     {
-      "evidence_id": "ev-weather-2026-12-27-pm",
-      "category": "weather",
-      "verification": "REPORTED",
-      "fact": "Jacksonville at Dallas is at AT&T Stadium, a retractable-roof building, with mild, clear conditions outside in Arlington (about 55 degrees, light wind, no rain expected), so weather is not expected to affect the game either way. Monday's Giants at Detroit game is indoors at Ford Field.",
-      "interpretation": "No weather story in either remaining game; context only, not a totals edge.",
-      "sources": [
-        {
-          "label": "Sunday night and Monday night weather",
-          "url": "https://wageronweather.com/nfl-weather"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-board-2026-12-27-pm",
-      "category": "board",
-      "verification": "REPORTED",
-      "fact": "App board Week 16 generated 2026-12-28T00:09:21Z, read after the evening refresh. Hit Rate DET moneyline -290 DraftKings BET play through -301 vs. NYG Monday 8:15 p.m. ET. Balanced NYG +6 -108 DraftKings BET play through -111 at Detroit Monday. Value DAL +3.5 -120 FanDuel BET play through -123 vs. Jacksonville Sunday 8:20 p.m. ET. Board quarterbacks: Trevor Lawrence and Dak Prescott Sunday night, J.J. McCarthy and Jared Goff Monday.",
-      "interpretation": "Cards read off the evening board with real prices and play-through limits.",
-      "sources": [
-        {
-          "label": "NFL EDGE live board",
-          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-        }
-      ]
-    },
-    {
-      "evidence_id": "ev-market-2026-12-27-pm",
-      "category": "market",
-      "verification": "REPORTED",
-      "fact": "Morning board 2026-12-27T12:09:18Z to evening board 2026-12-28T00:09:21Z. Jacksonville at Dallas: DraftKings spread held Jacksonville -3 (price -119 to -118, Dallas +3 -101 to -102); FanDuel held Jacksonville -3.5 with price -105 to +100 and Dallas +3.5 -115 to -120; Jacksonville moneyline eased -180 to -175 DraftKings and -190 to -186 FanDuel; total rose 54.5 to 56.5 at both books. Giants at Detroit: Detroit moneyline -286 to -290 DraftKings and -275 to -295 FanDuel; DraftKings spread held Detroit -6 (price -107 to -111, Giants +6 -112 to -108) and FanDuel held Detroit -5.5 (-115 to -120); total held 50.5 DraftKings and rose 49.5 to 50.5 FanDuel.",
-      "interpretation": "Movement is read morning board to evening board, DraftKings and FanDuel.",
-      "sources": [
-        {
-          "label": "NFL EDGE live board",
-          "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-        }
-      ]
+     "label": "NFL EDGE live board",
+     "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
     }
-  ],
-  "article": {
-    "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-    "edition": "Evening Brief",
-    "title": "NFL EDGE Sunday Evening Brief",
-    "dek": "Arizona +7 lost big on Sunday, Hunter and Hooker are out tonight, Value takes Dallas +3.5, and St. Brown still decides Monday.",
-    "published_at_utc": "2026-12-28T01:09:22Z",
-    "research_generated_at_utc": "2026-12-28T01:09:22Z",
-    "sections": [
-      {
-        "id": "what-matters",
-        "title": "What Matters Today",
-        "icon": "\ud83d\udcf0",
-        "items": [
-          {
-            "headline": "Sunday is settled: Saints rout Arizona, Panthers pick off Pittsburgh",
-            "paragraphs": [
-              "The early Sunday slate is final, and it was not kind to this morning's Balanced card. New Orleans beat Arizona 41-16 behind three Spencer Rattler touchdown passes, so Arizona +7 never had a chance. Carolina won 16-6 at Pittsburgh, intercepting five passes in the franchise's first win there. Elsewhere: Tampa Bay 26, Atlanta 9; Jets 34, New England 0; Chargers 22, Miami 20; Baltimore 23, Cleveland 20 in overtime; Las Vegas 16, Tennessee 10; and Kansas City 20, San Francisco 9.",
-              "Two games remain: Jacksonville at Dallas tonight at 8:20 p.m. ET, and the Giants at Detroit Monday at 8:15 p.m. ET. How to use it: log Sunday's finals in your tracker now, winners and losers, and close the day out. Then judge tonight and Monday on their own numbers \u2014 not as a way to win Sunday back."
-            ],
-            "takeaway": "Arizona +7 lost big, Carolina's defense dominated, and only Sunday night and Monday remain.",
-            "evidence_ids": [
-              "ev-sunday-finals-2026-12-27-pm"
-            ],
-            "sources": [
-              {
-                "label": "Sunday finals: Saints rout Cardinals, Panthers win in Pittsburgh",
-                "url": "https://bleacherreport.com/liveblogs/25549390-nfl-week-16-live-updates-and-highlights-sunday-dec-27"
-              },
-              {
-                "label": "NFL EDGE live board",
-                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              }
-            ]
-          },
-          {
-            "headline": "Injury and quarterback news, grouped: Hunter and Hooker out tonight, St. Brown waits",
-            "paragraphs": [
-              "Jacksonville at Dallas, 8:20 p.m. ET: Travis Hunter is inactive with a thumb injury, and so are offensive lineman Daniel Faalele (ankle) and running back LeQuint Allen Jr. (shoulder). Trevor Lawrence starts \u2014 he cleared concussion protocol Thursday after missing last week, and the app board lists him. For Dallas, safety Malik Hooker is inactive after back spasms in warmups, defensive tackle Otito Ogbonnia is inactive, and running back Tyler Goodson is active.",
-              "Monday, Giants at Detroit, 8:15 p.m. ET: Amon-Ra St. Brown is still questionable with his broken rib. Sunday's report from Jay Glazer: St. Brown is trying to play, but Detroit may be careful with him. Isiah Pacheco is questionable too; Thomas Harper, Gio Manu and Blake Miller are out for Detroit, and Darnell Mooney, Jon Runyan Jr., Paulson Adebo and Deonte Banks are out for the Giants. The board lists Jared Goff and J.J. McCarthy at quarterback.",
-              "How to use it: tonight's inactives are already in, so if your book's Jacksonville or Dallas price looks like it was set before the Hunter and Hooker news, run your actual line and price through Check. St. Brown resolves with Monday's inactive list, about 90 minutes before kickoff."
-            ],
-            "takeaway": "Hunter and Hooker sit tonight, Lawrence is back, and St. Brown's rib still decides Monday.",
-            "evidence_ids": [
-              "ev-injury-2026-12-27-pm"
-            ],
-            "sources": [
-              {
-                "label": "Hunter and Hooker inactive for Sunday night",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-cb-travis-hunter-cowboys-s-malik-hooker-are-inactive"
-              },
-              {
-                "label": "St. Brown doing all he can to play Monday, per Glazer",
-                "url": "https://foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer"
-              },
-              {
-                "label": "St. Brown questionable vs. Giants",
-                "url": "https://wncy.com/2026/12/26/lions-star-wr-amon-ra-st-brown-rib-questionable-vs-giants/"
-              },
-              {
-                "label": "NFL EDGE live board",
-                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              }
-            ]
-          },
-          {
-            "headline": "Weather: a roof tonight, a dome Monday",
-            "paragraphs": [
-              "No weather story in either remaining game. Jacksonville at Dallas is under the retractable roof in Arlington, and it is mild and clear outside anyway \u2014 mid-50s, light wind, no rain expected. Monday in Detroit is indoors at Ford Field, full stop.",
-              "How to use it: treat this as context for how the games may look, never as a totals edge by itself. If your book's total looks priced for weather that is not coming, enter your line and price in Check and let the app judge the number in front of you."
-            ],
-            "takeaway": "Both remaining games are effectively indoors; weather is context, not a reason to bet a total.",
-            "evidence_ids": [
-              "ev-weather-2026-12-27-pm"
-            ],
-            "sources": [
-              {
-                "label": "Sunday night and Monday night weather",
-                "url": "https://wageronweather.com/nfl-weather"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "what-it-means",
-        "title": "What It Means for NFL EDGE",
-        "icon": "\ud83d\udca1",
-        "items": [
-          {
-            "headline": "The cards tonight: Dallas is Value, the Giants are Balanced",
-            "paragraphs": [
-              "All three cards have a play tonight. Value \u2014 always the model's plus-EV play \u2014 is Dallas +3.5 at -120 on FanDuel against Jacksonville tonight, playable through -123. Hit Rate is Detroit moneyline at -290 on DraftKings against the Giants Monday night, playable through -301. That card answers one question: which supported pick looks most likely to win? It forgoes value for win probability \u2014 Hit Rate is not Profit Rate, and that is by design, not a flaw. Balanced is the other side of that Monday game: Giants +6 at -108 on DraftKings, playable through -111. Balanced is a strong pick without paying too much, the middle ground, and a good starting point if you are new. Yes, two cards can point at opposite sides of one game \u2014 they are answering different questions.",
-              "How to use it: pick the card that matches the job you want done, then compare your book's price to the play-through number. Dallas +3.5 at -120 is a good number on the board right now, inside its limit \u2014 if your book matches it and Check says bet, bet now rather than hoping the number improves before kickoff, because it can drift the wrong way too. Prices are mechanics, too: -120 means every $1.20 you risk wins $1. Your actual stake comes from the app, based on your bankroll and staking settings, which are deliberately conservative."
-            ],
-            "takeaway": "Dallas +3.5 tonight is Value; Monday splits Detroit to win and the Giants getting six.",
-            "evidence_ids": [
-              "ev-board-2026-12-27-pm"
-            ],
-            "sources": [
-              {
-                "label": "NFL EDGE live board",
-                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              }
-            ]
-          },
-          {
-            "headline": "Check is how you bet your book's number, not the board's",
-            "paragraphs": [
-              "The board refreshes every morning and evening with DraftKings and FanDuel prices. News does not wait for refreshes \u2014 Hunter and Hooker were ruled out tonight after this morning's edition, and St. Brown's status will not be settled until Monday's inactive list. That is what Check is for: tap Check, type in your book's line and price, and the app runs it back through NFL EDGE's model and evaluator and returns a bet or no-bet verdict on your price. It is a full re-evaluation, not a blind override.",
-              "One timing note, and it is grounded: St. Brown is a real pending information event for the Detroit game, so a final Check after Monday's inactives makes sense there. That patience is for that game and that named event \u2014 it is not a blanket reason to sit on a good number tonight. Monday game? Monday check."
-            ],
-            "takeaway": "Re-check Detroit after Monday inactives; use Check on any tonight price your book hangs differently.",
-            "evidence_ids": [
-              "ev-injury-2026-12-27-pm",
-              "ev-board-2026-12-27-pm"
-            ],
-            "sources": [
-              {
-                "label": "Hunter and Hooker inactive for Sunday night",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-cb-travis-hunter-cowboys-s-malik-hooker-are-inactive"
-              },
-              {
-                "label": "NFL EDGE live board",
-                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "fade",
-        "title": "Learn the Game",
-        "icon": "\u2696\ufe0f",
-        "mode": "learning",
-        "items": [
-          {
-            "headline": "The juice: why both sides are usually minus money",
-            "paragraphs": [
-              "Today's term is the juice \u2014 also called the vig. It is the book's built-in cut. Hypothetical example, clearly made up: a coin-flip game where both teams are priced at -110. That price means every $1.10 you risk wins $1. If you bet both sides for the same amount, you would lock in a small loss no matter who wins. That gap is the juice, and it is how the book gets paid.",
-              "The lesson is that a bet does not need to be likely to be good, and a likely bet is not automatically good either. The price has to clear the juice first. That is why the app shows a play-through number: past it, the price you are paying eats the whole edge, and passing is the right play."
-            ],
-            "takeaway": "The juice is the book's cut, so every price must clear it before a bet can be worth making at all.",
-            "editorial_only": true,
-            "evidence_ids": [],
-            "sources": []
-          }
-        ]
-      },
-      {
-        "id": "market-watch",
-        "title": "Line Movement",
-        "icon": "\ud83d\udc40",
-        "items": [
-          {
-            "headline": "Through the day: Dallas total climbs, Detroit money gets pricier",
-            "paragraphs": [
-              "The biggest move is tonight's total: Jacksonville at Dallas rose from 54.5 to 56.5 at both DraftKings and FanDuel. The spread barely budged \u2014 DraftKings held Jacksonville -3, FanDuel held -3.5, with Dallas +3.5 going from -115 to -120 at FanDuel, which is the Value price. Jacksonville's moneyline eased a touch, -180 to -175 on DraftKings. For Monday, Detroit's moneyline got more expensive: -286 to -290 on DraftKings and -275 to -295 on FanDuel, which is why Hit Rate now shows the DraftKings price. The spread held \u2014 Detroit -6 on DraftKings, -5.5 on FanDuel \u2014 and the total held 50.5 on DraftKings while FanDuel rose from 49.5 to 50.5.",
-              "How to use it: this evening's board already reflects these moves, so the cards are priced on current numbers. If your book is still hanging an older price, that gap is exactly what Check is built to judge. Enter your line and price and take the verdict on your number."
-            ],
-            "takeaway": "Tonight's total climbed two points and Detroit's moneyline firmed; Check judges any stale price your book still hangs.",
-            "evidence_ids": [
-              "ev-market-2026-12-27-pm"
-            ],
-            "sources": [
-              {
-                "label": "NFL EDGE live board",
-                "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "today-tip",
-        "title": "Today's Tip",
-        "icon": "\u2705",
-        "items": [
-          {
-            "headline": "Close Sunday out before you bet Sunday night",
-            "paragraphs": [
-              "Keep tonight simple. Log Sunday's finals in the tracker before kickoff \u2014 settlement in the app is manual, there is no auto-settle, so the tracker only works if you log the losers too. Arizona +7 goes in the book the same as any winner. A clean tracker tonight beats reconstructing the weekend from memory on Monday.",
-              "Then judge Jacksonville at Dallas on its own price, with Hunter and Hooker already ruled out, and give your book's exact number a final Check. Monday game? Monday check."
-            ],
-            "takeaway": "Log Sunday's finals honestly, then judge tonight on its own number with a final Check.",
-            "evidence_ids": [
-              "ev-sunday-finals-2026-12-27-pm",
-              "ev-injury-2026-12-27-pm"
-            ],
-            "sources": [
-              {
-                "label": "Sunday finals: Saints rout Cardinals, Panthers win in Pittsburgh",
-                "url": "https://bleacherreport.com/liveblogs/25549390-nfl-week-16-live-updates-and-highlights-sunday-dec-27"
-              },
-              {
-                "label": "Hunter and Hooker inactive for Sunday night",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-cb-travis-hunter-cowboys-s-malik-hooker-are-inactive"
-              }
-            ]
-          }
-        ]
-      }
-    ]
+   ]
+  },
+  {
+   "evidence_id": "ev-injury-2026-12-28-am",
+   "category": "injury",
+   "verification": "REPORTED",
+   "fact": "Monday Giants at Detroit 8:15 p.m. ET: Amon-Ra St. Brown (broken rib) is questionable, limited Friday and Saturday, a likely game-time decision resolving with inactives about 90 minutes before kickoff; Jay Glazer reported Sunday he is trying to play but Detroit may be careful. Also questionable for Detroit: Isiah Pacheco (ankle), Devin Cochran (knee), Tyler Lacy (shoulder), Trevor Nowaske (illness). Out for Detroit: Thomas Harper (ankle), Gio Manu (Achilles), Blake Miller (knee). Out for the Giants: Darnell Mooney (knee), Jon Runyan Jr. (knee), Paulson Adebo (shoulder), Deonte Banks (concussion). The app board lists J.J. McCarthy and Jared Goff as the expected starting quarterbacks.",
+   "interpretation": "St. Brown is the one unresolved name that can still move Monday's price; everything else on the report is settled.",
+   "sources": [
+    {
+     "label": "St. Brown doing all he can to play Monday, per Glazer",
+     "url": "https://foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer"
+    },
+    {
+     "label": "Giants Week 16 injury report and roster moves",
+     "url": "https://www.giants.com/news/detroit-lions-nfl-playoff-picture-scenarios-nfc-east-standings-injury-report-roster-transactions"
+    },
+    {
+     "label": "St. Brown injury update for Giants vs. Lions",
+     "url": "https://www.si.com/betting/amon-ra-st-brown-injury-update-betting-impact-for-giants-vs-lions-in-nfl-week-16-2026"
+    },
+    {
+     "label": "NFL EDGE live board",
+     "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+    }
+   ]
+  },
+  {
+   "evidence_id": "ev-weather-2026-12-28-am",
+   "category": "weather",
+   "verification": "REPORTED",
+   "fact": "Monday's Giants at Detroit game is indoors at Ford Field, 8:15 p.m. ET, so weather is not a factor in the game.",
+   "interpretation": "Weather is context only tonight; it is not a totals edge.",
+   "sources": [
+    {
+     "label": "NFL EDGE live board",
+     "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+    },
+    {
+     "label": "Giants Week 16 injury report and roster moves",
+     "url": "https://www.giants.com/news/detroit-lions-nfl-playoff-picture-scenarios-nfc-east-standings-injury-report-roster-transactions"
+    }
+   ]
+  },
+  {
+   "evidence_id": "ev-board-2026-12-28-am",
+   "category": "board",
+   "verification": "REPORTED",
+   "fact": "App board Week 16 generated 2026-12-28T12:09:35Z, read after the morning refresh. Balanced: NYG +6.5 -103 DraftKings BET, play through -106 at line 6.5, at Detroit Monday 8:15 p.m. ET. Hit Rate: NO_PLAY, no offer satisfies the lane. Value: NO_PLAY, no offer satisfies the lane. Detroit expected margin about 4.4 points. Board quarterbacks J.J. McCarthy and Jared Goff. Evening board had Hit Rate DET moneyline -290 DraftKings play through -301, Balanced NYG +6 -108, Value DAL +3.5 -120 FanDuel.",
+   "interpretation": "Only Balanced has a play this morning; the other two cards honestly say no play at current prices.",
+   "sources": [
+    {
+     "label": "NFL EDGE live board",
+     "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+    }
+   ]
+  },
+  {
+   "evidence_id": "ev-market-2026-12-28-am",
+   "category": "market",
+   "verification": "REPORTED",
+   "fact": "Evening board 2026-12-28T00:09:21Z to morning board 2026-12-28T12:09:35Z, Giants at Detroit: Detroit moneyline -290 to -329 DraftKings and -295 to -335 FanDuel. DraftKings spread Detroit -6 (Giants +6 -108) to Detroit -6.5 -117 (Giants +6.5 -103). FanDuel spread Detroit -5.5 -120 to Detroit -6.5 -115 (Giants +6.5 -105). Total held 50.5 at both books. Morning board also shows Pinnacle Detroit -7 at +100, Giants +7 -112, total 50.",
+   "interpretation": "Detroit money got much pricier overnight, which pushed Hit Rate past its play-through; the spread gave Giants backers the extra half point.",
+   "sources": [
+    {
+     "label": "NFL EDGE live board",
+     "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+    }
+   ]
   }
+ ],
+ "article": {
+  "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
+  "edition": "Morning Brief",
+  "title": "NFL EDGE Monday Morning Brief",
+  "dek": "Jacksonville beat Dallas 30-24 Sunday night, St. Brown still decides Monday, and only Balanced — Giants +6.5 — has a play this morning.",
+  "published_at_utc": "2026-12-28T13:19:12Z",
+  "research_generated_at_utc": "2026-12-28T13:19:12Z",
+  "sections": [
+   {
+    "id": "what-matters",
+    "title": "What Matters Today",
+    "icon": "📰",
+    "items": [
+     {
+      "headline": "Sunday night final: Jacksonville 30, Dallas 24 — one game left",
+      "paragraphs": [
+       "Jacksonville finished the job in Dallas, 30-24. Trevor Lawrence threw two touchdown passes in his return from concussion protocol, Cam Little kicked three field goals from beyond 50 yards, and Montaric Brown picked off Dak Prescott twice. Dallas led 24-20 early in the third quarter, then did not score again. Jacksonville is 11-4; Dallas has lost four straight and sits at 5-10.",
+       "Say it plainly: last night's Value card, Dallas +3.5, lost by six. That goes in the tracker the same as a winner. One game remains this week — the Giants at Detroit tonight at 8:15 p.m. ET. How to use it: close Sunday out, then judge tonight on tonight's number, not as a way to win Sunday back."
+      ],
+      "takeaway": "Jacksonville won 30-24, the Dallas Value play lost, and only Monday night remains.",
+      "evidence_ids": [
+       "ev-snf-final-2026-12-28-am"
+      ],
+      "sources": [
+       {
+        "label": "Jaguars hold off Cowboys 30-24 on Sunday night",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-hold-off-cowboys-30-24-to-move-to-11-4"
+       },
+       {
+        "label": "Jaguars game report: Jacksonville 30, Dallas 24",
+        "url": "https://www.jaguars.com/news/game-report-2026-week-16-jaguars-30-cowboys-24"
+       },
+       {
+        "label": "NFL EDGE live board",
+        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       }
+      ]
+     },
+     {
+      "headline": "Injury and quarterback news, grouped: St. Brown is the Monday question",
+      "paragraphs": [
+       "Giants at Detroit, 8:15 p.m. ET. Amon-Ra St. Brown is still questionable with his broken rib. He was limited Friday and Saturday, he is trying to play, and Detroit may still be careful with him — this one can go right down to the inactive list, about 90 minutes before kickoff. Also questionable for Detroit: Isiah Pacheco (ankle), Devin Cochran (knee), Tyler Lacy (shoulder) and Trevor Nowaske (illness). Out for Detroit: Thomas Harper, Gio Manu and Blake Miller.",
+       "For the Giants, the report is settled and it is not small: Darnell Mooney, Jon Runyan Jr., Paulson Adebo and Deonte Banks are all out — two starting cornerbacks among them. No quarterback drama: the board lists J.J. McCarthy for the Giants and Jared Goff for Detroit. How to use it: St. Brown is the one name that can still move this price, so the inactive list is your final check before kickoff. If your book's number looks like it was set assuming he is definitely in or definitely out, run your actual line and price through Check."
+      ],
+      "takeaway": "St. Brown's rib decides Monday; the Giants are down two corners, and both quarterbacks are set.",
+      "evidence_ids": [
+       "ev-injury-2026-12-28-am"
+      ],
+      "sources": [
+       {
+        "label": "St. Brown doing all he can to play Monday, per Glazer",
+        "url": "https://foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer"
+       },
+       {
+        "label": "Giants Week 16 injury report and roster moves",
+        "url": "https://www.giants.com/news/detroit-lions-nfl-playoff-picture-scenarios-nfc-east-standings-injury-report-roster-transactions"
+       },
+       {
+        "label": "St. Brown injury update for Giants vs. Lions",
+        "url": "https://www.si.com/betting/amon-ra-st-brown-injury-update-betting-impact-for-giants-vs-lions-in-nfl-week-16-2026"
+       },
+       {
+        "label": "NFL EDGE live board",
+        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       }
+      ]
+     },
+     {
+      "headline": "Weather: indoors in Detroit, nothing to chase",
+      "paragraphs": [
+       "No weather story tonight. Giants at Detroit is indoors at Ford Field, full stop.",
+       "How to use it: treat that as context for how the game may look, never as a totals edge by itself. If your book's total looks priced for weather that is not coming, enter your line and price in Check and let the app judge the number in front of you."
+      ],
+      "takeaway": "Tonight is indoors at Ford Field; weather is context, not a reason to bet a total.",
+      "evidence_ids": [
+       "ev-weather-2026-12-28-am"
+      ],
+      "sources": [
+       {
+        "label": "NFL EDGE live board",
+        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       },
+       {
+        "label": "Giants Week 16 injury report and roster moves",
+        "url": "https://www.giants.com/news/detroit-lions-nfl-playoff-picture-scenarios-nfc-east-standings-injury-report-roster-transactions"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "what-it-means",
+    "title": "What It Means for NFL EDGE",
+    "icon": "💡",
+    "items": [
+     {
+      "headline": "The cards this morning: Balanced plays, Hit Rate and Value pass",
+      "paragraphs": [
+       "Only one card has a play this morning, and that is the app being honest, not broken. Balanced — a strong pick without paying too much, and a good starting point for a new bettor — is the Giants +6.5 at -103 on DraftKings tonight, playable through -106. The app expects Detroit to win by about four to five points, so getting six and a half is the middle-ground way to take the points. That price, -103, means every $1.03 you risk wins $1; the app sets your actual stake from your bankroll and how aggressive you have told it to be.",
+       "Hit Rate and Value both say no play. Hit Rate answers which supported pick looks most likely to win, and last night that was Detroit's moneyline at -290, playable through -301. Detroit's price ran past that overnight, so the card stepped aside instead of chasing — Hit Rate is not Profit Rate, and passing at a bad price is the card working as designed. Value, always the model's plus-EV play, also finds nothing that clears its bar this morning. How to use it: one play is a fine Monday. Take the Balanced number if your book matches it, and let the other two cards sit."
+      ],
+      "takeaway": "Balanced takes Giants +6.5 at -103; Hit Rate and Value pass at current prices, and that is fine.",
+      "evidence_ids": [
+       "ev-board-2026-12-28-am"
+      ],
+      "sources": [
+       {
+        "label": "NFL EDGE live board",
+        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       }
+      ]
+     },
+     {
+      "headline": "Check is how you bet your book's number, not the board's",
+      "paragraphs": [
+       "The board refreshes every morning and evening, and this morning's board already has the overnight Detroit move in it. But your book may not match DraftKings or FanDuel — it might still hang Giants +6, or it might offer +7 at a steeper price. Either way, that is your number, and it deserves its own verdict.",
+       "Tap Check, type in your book's line and price, and the app runs it back through the model and evaluator and returns a bet or no-bet verdict on your price. It is a full re-evaluation, not a blind override. Monday game? Monday check — especially after the inactive list lands and St. Brown's status is final."
+      ],
+      "takeaway": "Whatever your book hangs tonight, Check re-judges that exact line and price before you bet it.",
+      "evidence_ids": [
+       "ev-board-2026-12-28-am",
+       "ev-injury-2026-12-28-am"
+      ],
+      "sources": [
+       {
+        "label": "NFL EDGE live board",
+        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       },
+       {
+        "label": "St. Brown doing all he can to play Monday, per Glazer",
+        "url": "https://foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fade",
+    "title": "Learn the Game",
+    "icon": "⚖️",
+    "mode": "learning",
+    "items": [
+     {
+      "headline": "The hook: why the half point matters",
+      "paragraphs": [
+       "Today's term is the hook — the half point in a spread. Hypothetical example, clearly made up: say you are getting +6.5 points with an underdog, and that team loses by exactly six. With +6, your bet pushes and your stake comes back. With +6.5, the hook turns that same loss into a win. Half a point, completely different result.",
+       "The lesson is that not all points are worth the same. A hook that carries you past a common final margin is worth real money, and a hook that does not may be worth very little. That is why the app judges the exact line and price together — the number you get is part of the bet, not a detail."
+      ],
+      "takeaway": "The hook is the half point that can turn a push into a win, so always judge line and price together.",
+      "evidence_ids": [],
+      "sources": [],
+      "editorial_only": true
+     }
+    ]
+   },
+   {
+    "id": "market-watch",
+    "title": "Line Movement",
+    "icon": "👀",
+    "items": [
+     {
+      "headline": "Overnight: Detroit money got expensive, Giants got the half point",
+      "paragraphs": [
+       "All of the movement is in tonight's game. Detroit's moneyline jumped from -290 to -329 on DraftKings and from -295 to -335 on FanDuel — well past the -301 play-through on last night's Hit Rate card, which is why that card is a no-play this morning. The spread moved with it: DraftKings went from Detroit -6 to -6.5, so Giants backers now get +6.5 at -103 instead of +6 at -108. FanDuel moved from Detroit -5.5 to -6.5, with the Giants +6.5 at -105. The total held at 50.5 at both books.",
+       "How to use it: this morning's board already reflects the move, so Balanced is priced on the current number. On timing, be honest about the trade: the +6.5 at -103 is live now and inside the play-through, while waiting on St. Brown's status cuts both ways — if he sits, that half point may disappear. If your book still hangs an older price in either direction, that gap is exactly what Check is built to judge."
+      ],
+      "takeaway": "Detroit's moneyline ran past Hit Rate's limit overnight, and the spread handed Giants backers +6.5.",
+      "evidence_ids": [
+       "ev-market-2026-12-28-am"
+      ],
+      "sources": [
+       {
+        "label": "NFL EDGE live board",
+        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "today-tip",
+    "title": "Today's Tip",
+    "icon": "✅",
+    "items": [
+     {
+      "headline": "Log the weekend honestly, then make one Monday decision",
+      "paragraphs": [
+       "Before kickoff tonight, settle the weekend in the tracker — settlement is manual, there is no auto-settle, so the tracker only works if you are honest with yourself. Dallas +3.5 from last night goes in as a loser, same as every winner goes in as a winner. A clean record is what makes next week's staking mean anything.",
+       "Then it is one decision: the Balanced number, your book's version of it through Check, and the inactive list about 90 minutes before kickoff for St. Brown. Monday game? Monday check."
+      ],
+      "takeaway": "Log Sunday's loser honestly, then judge Monday's one play on its own number with a final Check.",
+      "evidence_ids": [
+       "ev-snf-final-2026-12-28-am",
+       "ev-board-2026-12-28-am"
+      ],
+      "sources": [
+       {
+        "label": "Jaguars hold off Cowboys 30-24 on Sunday night",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-hold-off-cowboys-30-24-to-move-to-11-4"
+       },
+       {
+        "label": "NFL EDGE live board",
+        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
 }
