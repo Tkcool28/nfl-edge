@@ -1,0 +1,92 @@
+{
+  "builder_version": "prospective-card-tracking-v1",
+  "lane_results": [
+    {
+      "correction": null,
+      "game_id": "2026_16_ARI_NO",
+      "grade": "PENDING",
+      "lane_key": "balanced",
+      "official_score": null,
+      "official_source_product_sha256": "bf69673b4edab18187eb7cf880fe90aa51055bf9dc4188aa42894a26fb593430",
+      "official_source_publication_id": "publication-bf69673b4edab18187eb7cf8",
+      "price_used_for_scoring": -105,
+      "realized_units": null,
+      "result_id": "result-b11b835bc8c6689bc2bdeeeb",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.75
+    },
+    {
+      "correction": null,
+      "game_id": "2026_16_JAX_DAL",
+      "grade": "PENDING",
+      "lane_key": "value",
+      "official_score": null,
+      "official_source_product_sha256": "9bc8007dde162d3214e089f87c71399cc8136806e49bf59eede74bdba6f3299c",
+      "official_source_publication_id": "publication-9bc8007dde162d3214e089f8",
+      "price_used_for_scoring": -120,
+      "realized_units": null,
+      "result_id": "result-9625f47b1efffd4b0e626792",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 1.0
+    },
+    {
+      "correction": null,
+      "game_id": "2026_16_NYG_DET",
+      "grade": "PENDING",
+      "lane_key": "balanced",
+      "official_score": null,
+      "official_source_product_sha256": "74e38d582c39cd5617e38de6cfc78c949571e6cd2c29888e4e795eef91a7e6ff",
+      "official_source_publication_id": "publication-74e38d582c39cd5617e38de6",
+      "price_used_for_scoring": -106,
+      "realized_units": null,
+      "result_id": "result-9795614af36c9ff0c99b7d04",
+      "result_source": null,
+      "result_source_provenance": null,
+      "settled_at_utc": null,
+      "units_risked": 0.75
+    }
+  ],
+  "portfolio_results": [
+    {
+      "game_id": "2026_16_ARI_NO",
+      "grade": "PENDING",
+      "lane_keys": [
+        "balanced"
+      ],
+      "portfolio_entry_id": "portfolio-ce694f49795e8e99c909ac87",
+      "price_used_for_scoring": -105,
+      "realized_units": null,
+      "units_risked": 0.75
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "grade": "PENDING",
+      "lane_keys": [
+        "value"
+      ],
+      "portfolio_entry_id": "portfolio-9c86fa0d1ae0d4577e6b8a0a",
+      "price_used_for_scoring": -120,
+      "realized_units": null,
+      "units_risked": 1.0
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "grade": "PENDING",
+      "lane_keys": [
+        "balanced"
+      ],
+      "portfolio_entry_id": "portfolio-3dda4936df062320600cdbe7",
+      "price_used_for_scoring": -106,
+      "realized_units": null,
+      "units_risked": 0.75
+    }
+  ],
+  "schema_version": "NFL_EDGE_PROSPECTIVE_CARD_RESULT_V1",
+  "season": 2026,
+  "settlement_status": "PENDING",
+  "week": 16
+}
