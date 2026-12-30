@@ -1,100 +1,101 @@
 {
  "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
- "submitted_at_utc": "2026-12-29T13:17:24Z",
- "research_generated_at_utc": "2026-12-29T13:17:24Z",
+ "submitted_at_utc": "2026-12-30T01:11:15Z",
+ "research_generated_at_utc": "2026-12-30T01:11:15Z",
  "evidence": [
   {
-   "evidence_id": "ev-result-2026-12-29-am",
-   "category": "result",
-   "verification": "REPORTED",
-   "fact": "Detroit beat the Giants 17-10 Monday night to close Week 16. Jahmyr Gibbs scored two touchdowns. Amon-Ra St. Brown caught five passes for 104 yards playing through his rib injury. Detroit is 12-3, the Giants 8-6-1. Detroit at Chicago Sunday 4:25 p.m. ET decides the NFC North.",
-   "interpretation": "Monday's Balanced play, Giants +7, landed exactly on seven: a push, not a win or a loss.",
-   "sources": [
-    {
-     "label": "Lions 17, Giants 10 recap",
-     "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/28/detroit-lions-new-york-giants-monday-night-football-live-updates-score--live/93395701007/"
-    },
-    {
-     "label": "Lamar Jackson out final two games",
-     "url": "https://www.draftwithdoug.com/daily-huddle/archive/dwd-daily-huddle-2026-12-29"
-    },
-    {
-     "label": "Week 17 schedule finalized",
-     "url": "https://www.patriots.com/news/patriots-broncos-week-17-game-to-be-played-on-january-3-at-8-20-pm"
-    }
-   ]
-  },
-  {
-   "evidence_id": "ev-injuries-2026-12-29-am",
+   "evidence_id": "ev-mccarthy-2026-12-29-pm",
    "category": "injury",
    "verification": "REPORTED",
-   "fact": "Giants QB J.J. McCarthy injured his throwing thumb late Monday, had X-rays, and was set for an MRI Tuesday; Jameis Winston finished the game and could start Sunday at Dallas. Ravens QB Lamar Jackson will miss Baltimore's final two games recovering from thumb surgery. Bengals QB Joe Burrow (ribs) and RB Chase Brown (ankle) were estimated full participants Monday ahead of Thursday vs Baltimore. Patriots QB Drake Maye will not practice this week; Tommy DeVito remains the starter for Sunday night vs Denver. Jets QB Geno Smith has a low-grade MCL sprain, is not ruled out Sunday vs Minnesota, and Cade Klubnik would start if Smith cannot go.",
-   "interpretation": "Three Week 17 quarterback situations are unresolved or changed; the app board has not flipped to Week 17 yet, so none of this is in a card yet.",
+   "fact": "Giants QB J.J. McCarthy fractured the thumb on his throwing hand Monday night against Detroit. Coach John Harbaugh confirmed Tuesday it looks non-surgical, a couple to a few weeks, and McCarthy is expected to miss the final two regular-season games. Jameis Winston will start Sunday at Dallas and the finale against Philadelphia. The Giants are 8-6-1 and control their NFC East fate, one game ahead of Washington.",
+   "interpretation": "The Giants' Week 17 quarterback is settled: Winston, not McCarthy. Any price still built on McCarthy is stale.",
    "sources": [
     {
-     "label": "McCarthy hand X-rays and MRI",
-     "url": "https://www.thescore.com/nfl/news/3695161"
+     "label": "McCarthy fractured thumb, out a few weeks",
+     "url": "https://www.usatoday.com/story/sports/nfl/giants/2026/12/29/jj-mccarthy-injury-update-giants/93409279007/"
     },
     {
-     "label": "Lamar Jackson out final two games",
-     "url": "https://www.draftwithdoug.com/daily-huddle/archive/dwd-daily-huddle-2026-12-29"
-    },
-    {
-     "label": "Burrow and Chase Brown full participants",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-chase-brown-listed-as-full-participants"
-    },
-    {
-     "label": "Drake Maye will not practice this week",
-     "url": "https://www.usatoday.com/story/sports/nfl/patriots/2026/12/28/drake-maye-injury-update-return-timeline/93396942007/"
-    },
-    {
-     "label": "Geno Smith MCL sprain",
-     "url": "https://clutchpoints.com/nfl/new-york-jets/jets-news-geno-smith-mcl-sprain-vikings-game-twist"
+     "label": "Winston takes over for Giants",
+     "url": "https://www.northjersey.com/story/sports/nfl/giants/2026/12/29/jameis-winston-jj-mccarthy-new-york-giants-nfc-east/93410306007/"
     }
    ]
   },
   {
-   "evidence_id": "ev-weather-2026-12-29-am",
+   "evidence_id": "ev-injuries-2026-12-29-pm",
+   "category": "injury",
+   "verification": "REPORTED",
+   "fact": "Ravens QB Lamar Jackson will miss the final two games recovering from thumb surgery; Jacoby Brissett starts Thursday at Cincinnati. Bengals QB Joe Burrow (ribs) and RB Chase Brown (ankle) were estimated full participants Monday. Ravens S Kyle Hamilton (groin), CB Marlon Humphrey (stinger), LT Ronnie Stanley (ankle) and S Jaylinn Hawkins (back) were estimated non-participants Monday; CBs Nate Wiggins and Keyon Martin (concussions) were full. Patriots QB Drake Maye will not practice this week; Tommy DeVito starts Sunday night vs Denver. Jets QB Geno Smith has a low-grade MCL sprain, not ruled out Sunday vs Minnesota; Cade Klubnik would start if Smith cannot go.",
+   "interpretation": "Thursday's quarterback gap is set; Baltimore's secondary and left tackle are the open questions. Geno Smith is the one Sunday quarterback still unresolved.",
+   "sources": [
+    {
+     "label": "Week 17 injury report updates",
+     "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs"
+    },
+    {
+     "label": "Lamar Jackson done for the season",
+     "url": "https://www.baltimoreravens.com/news/lamar-jackson-done-for-2026-ryan-eckley-bilhal-kone-joins-53-week-17"
+    },
+    {
+     "label": "Ravens Monday walkthrough report",
+     "url": "https://www.baltimoreravens.com/news/injury-report-nate-wiggins-kyle-hamilton-marlon-humphrey-week-17-whos-practicing-whos-not"
+    }
+   ]
+  },
+  {
+   "evidence_id": "ev-weather-2026-12-29-pm",
    "category": "weather",
    "verification": "REPORTED",
-   "fact": "No NFL game today. Next game is Baltimore at Cincinnati Thursday 8:15 p.m. ET at Paycor Stadium. Thursday night in Cincinnati: mostly cloudy, low around 27 degrees, south wind about 4 mph, about a 10 percent chance of wintry precipitation.",
-   "interpretation": "Cold but calm on the current forecast; context only, not a totals edge.",
+   "fact": "No NFL game today or tomorrow. Next kickoff is Baltimore at Cincinnati Thursday 8:15 p.m. ET. Thursday night in Cincinnati: partly cloudy, low around 27 degrees, south wind about 4 mph, about a 10 percent chance of wintry precipitation.",
+   "interpretation": "Cold but calm; context only, not a totals edge.",
    "sources": [
     {
      "label": "Cincinnati 10-day forecast",
      "url": "https://weather.com/us/ohio/city/cincinnati/tenday"
-    },
-    {
-     "label": "Week 17 schedule finalized",
-     "url": "https://www.patriots.com/news/patriots-broncos-week-17-game-to-be-played-on-january-3-at-8-20-pm"
     }
    ]
   },
   {
-   "evidence_id": "ev-board-2026-12-29-am",
+   "evidence_id": "ev-board-2026-12-29-pm",
    "category": "board",
    "verification": "REPORTED",
-   "fact": "Morning app board generated 2026-12-29T12:09:50Z still shows Week 16, with all 16 games played and empty market boards. Hit Rate NO_PLAY, Balanced NO_PLAY, Value NO_PLAY, each with no selection, line, or price. Week 17 opens Baltimore at Cincinnati Thursday Dec. 31, 8:15 p.m. ET, then Saturday and Sunday games, closing Houston at Green Bay Monday Jan. 4, 8:15 p.m. ET.",
-   "interpretation": "There is no live card to bet this morning; the honest play is to wait for the board to flip to Week 17, then judge real prices through Check.",
+   "fact": "App board read tonight was still the morning board, generated 2026-12-29T12:09:50Z, showing Week 16 with empty market boards. Headline cards: Hit Rate: no play; Balanced: no play; Value: no play. Week 16 Giants game still lists {'away': 'J.J. McCarthy', 'home': 'Jared Goff'}; Week 16 Ravens game lists {'away': 'Shedeur Sanders', 'home': 'Jacoby Brissett'}. The app has not updated to Week 17 or to Winston starting for the Giants.",
+   "interpretation": "Use the real card numbers above; check the listed quarterback before trusting a price.",
    "sources": [
     {
      "label": "NFL EDGE live board",
      "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+    }
+   ]
+  },
+  {
+   "evidence_id": "ev-lines-2026-12-29-pm",
+   "category": "market",
+   "verification": "REPORTED",
+   "fact": "Week 17 lines Tuesday: Cincinnati -8.5 over Baltimore at DraftKings and FanDuel (Ravens +8.5 -115, Bengals -8.5 -105, total 51.5), up from Cincinnati -7 in the Dec. 25 shadow snapshot. Dallas -3.5 over the Giants at FanDuel (Giants +3.5 -115), up from Dallas -2.5 on Dec. 25. Chicago -4.5 over Detroit, up from -3.5 on Dec. 25. Minnesota -4.5 at the Jets, up from -3.5 on Dec. 25 while Geno Smith's status is unresolved. Buffalo -17.5 at Miami in Monday's snapshot, up from -15.5 on Dec. 25.",
+   "interpretation": "The moves track the quarterback news: Winston in for the Giants, Brissett confirmed for Baltimore, Geno Smith uncertain for the Jets.",
+   "sources": [
+    {
+     "label": "Week 17 opening lines",
+     "url": "https://www.covers.com/nfl/week-17-odds-opening-lines-2026"
     },
     {
-     "label": "Week 17 schedule finalized",
-     "url": "https://www.patriots.com/news/patriots-broncos-week-17-game-to-be-played-on-january-3-at-8-20-pm"
+     "label": "Giants at Cowboys odds",
+     "url": "https://www.fanduel.com/research/cowboys-vs-giants-predictions-odds-picks-best-bets-for-nfl-week-17-2026"
+    },
+    {
+     "label": "Ravens at Bengals odds",
+     "url": "https://rg.org/news/football/ravens-vs-bengals-odds-new-years-eve-tnf-spread-total-picks"
     }
    ]
   }
  ],
  "article": {
   "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-  "edition": "Morning Brief",
-  "title": "NFL EDGE Tuesday Morning Brief",
-  "dek": "Week 16 closed with Detroit 17, Giants 10 \u2014 exactly on the seven \u2014 and the board has not flipped to Week 17 yet, so all three cards pass this morning.",
-  "published_at_utc": "2026-12-29T13:17:24Z",
-  "research_generated_at_utc": "2026-12-29T13:17:24Z",
+  "edition": "Evening Brief",
+  "title": "NFL EDGE Tuesday Evening Brief",
+  "dek": "J.J. McCarthy's thumb is fractured and Jameis Winston takes over for the Giants, while the board has not flipped to Week 17 yet.",
+  "published_at_utc": "2026-12-30T01:11:15Z",
+  "research_generated_at_utc": "2026-12-30T01:11:15Z",
   "sections": [
    {
     "id": "what-matters",
@@ -102,77 +103,65 @@
     "icon": "\ud83d\udcf0",
     "items": [
      {
-      "headline": "Detroit 17, Giants 10: Week 16 ends exactly on the number",
+      "headline": "McCarthy's thumb is fractured: Winston starts the Giants' final two games",
       "paragraphs": [
-       "Detroit held off the Giants 17-10 on Monday night to close Week 16. Jahmyr Gibbs scored both Detroit touchdowns, and Amon-Ra St. Brown \u2014 active after a week of rib questions \u2014 caught five passes for 104 yards. Detroit is 12-3. The Giants fall to 8-6-1.",
-       "That final margin matters in the app: Monday's Balanced card was Giants +7, and Detroit won by exactly seven. That is a push. Your stake comes back; it is neither a win nor a loss. And the win sets up Sunday's 4:25 p.m. ET game at Chicago, where Detroit and the Bears decide the NFC North."
+       "The MRI question from this morning is answered. J.J. McCarthy fractured the thumb on his throwing hand late Monday night against Detroit. Giants coach John Harbaugh said Tuesday it looks non-surgical \u2014 a couple of weeks, a few weeks \u2014 and McCarthy is expected to miss the final two regular-season games. Jameis Winston starts Sunday at Dallas (1:00 p.m. ET) and again in the finale against Philadelphia.",
+       "This is not a lost season for the Giants: at 8-6-1 they still control the NFC East, a game ahead of Washington. But it is a different offense. Winston will throw it \u2014 that is the good and the risk in one sentence. How to use it in the app: the board has not caught up to this yet \u2014 it still shows Week 16, with McCarthy listed for Monday's game. So do not trust a stale listing. If your book has a Week 17 number, run your book's exact line and price through Check and let the app re-price it on your number."
       ],
-      "takeaway": "Detroit won by exactly seven, so Giants +7 pushed \u2014 and Sunday at Chicago now decides the division.",
+      "takeaway": "McCarthy is out with a fractured thumb; Winston starts Sunday at Dallas with the NFC East still in the Giants' hands.",
       "evidence_ids": [
-       "ev-result-2026-12-29-am"
+       "ev-mccarthy-2026-12-29-pm"
       ],
       "sources": [
        {
-        "label": "Lions 17, Giants 10 recap",
-        "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/28/detroit-lions-new-york-giants-monday-night-football-live-updates-score--live/93395701007/"
+        "label": "McCarthy fractured thumb, out a few weeks",
+        "url": "https://www.usatoday.com/story/sports/nfl/giants/2026/12/29/jj-mccarthy-injury-update-giants/93409279007/"
        },
        {
-        "label": "Week 17 schedule finalized",
-        "url": "https://www.patriots.com/news/patriots-broncos-week-17-game-to-be-played-on-january-3-at-8-20-pm"
+        "label": "Winston takes over for Giants",
+        "url": "https://www.northjersey.com/story/sports/nfl/giants/2026/12/29/jameis-winston-jj-mccarthy-new-york-giants-nfc-east/93410306007/"
        }
       ]
      },
      {
-      "headline": "Injury and quarterback news, grouped: three Week 17 questions",
+      "headline": "Injury and quarterback news, grouped: Thursday is set, Geno Smith is not",
       "paragraphs": [
-       "Giants: J.J. McCarthy hurt his throwing thumb late Monday night, had X-rays, and was set for an MRI today. Jameis Winston finished the game and could start Sunday at Dallas if McCarthy cannot go. Ravens: Lamar Jackson will miss Baltimore's final two games while recovering from thumb surgery, so Thursday night at Cincinnati is a backup-quarterback game for Baltimore. Bengals: Joe Burrow (ribs) and Chase Brown (ankle) were both estimated as full participants on Monday's report ahead of that Thursday game.",
-       "Patriots: Drake Maye will not practice this week, so Tommy DeVito stays the starter for Sunday night against Denver. Jets: Geno Smith has a low-grade MCL sprain and has not been ruled out for Sunday against Minnesota; if he cannot go, Cade Klubnik gets the start. How to use it: none of this is on a card yet, because the board has not flipped to Week 17. When it does, check the quarterback listed for each game before you trust any price \u2014 and if your book moves first, run your book's line and price through Check."
+       "Ravens: Lamar Jackson will miss the final two games recovering from thumb surgery, so Jacoby Brissett starts Thursday night at Cincinnati. Bengals: Joe Burrow (ribs) and Chase Brown (ankle) were both estimated full participants on Monday's report. The open Baltimore questions are on defense and the line: Kyle Hamilton (groin), Marlon Humphrey (stinger), Ronnie Stanley (ankle) and Jaylinn Hawkins (back) were estimated non-participants Monday, while Nate Wiggins and Keyon Martin returned as full participants after concussions.",
+       "Patriots: Drake Maye will not practice this week, so Tommy DeVito stays the starter Sunday night against Denver. Jets: Geno Smith's low-grade MCL sprain has not ruled him out for Sunday against Minnesota; Cade Klubnik starts if Smith cannot go \u2014 that is the one Sunday quarterback still genuinely unresolved. How to use it: Thursday's quarterback gap is settled, so judge that game on price. For the Jets game, the named pending event is Smith's practice week \u2014 first Sunday-team reports land Wednesday, and inactives come about 90 minutes before kickoff."
       ],
-      "takeaway": "McCarthy's thumb, Lamar Jackson's absence, and Geno Smith's knee are the quarterback stories to watch this week.",
+      "takeaway": "Brissett vs Burrow is set for Thursday; Geno Smith's knee is the Sunday quarterback question that is still open.",
       "evidence_ids": [
-       "ev-injuries-2026-12-29-am"
+       "ev-injuries-2026-12-29-pm"
       ],
       "sources": [
        {
-        "label": "McCarthy hand X-rays and MRI",
-        "url": "https://www.thescore.com/nfl/news/3695161"
+        "label": "Week 17 injury report updates",
+        "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs"
        },
        {
-        "label": "Lamar Jackson out final two games",
-        "url": "https://www.draftwithdoug.com/daily-huddle/archive/dwd-daily-huddle-2026-12-29"
+        "label": "Lamar Jackson done for the season",
+        "url": "https://www.baltimoreravens.com/news/lamar-jackson-done-for-2026-ryan-eckley-bilhal-kone-joins-53-week-17"
        },
        {
-        "label": "Burrow and Chase Brown full participants",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-chase-brown-listed-as-full-participants"
-       },
-       {
-        "label": "Drake Maye will not practice this week",
-        "url": "https://www.usatoday.com/story/sports/nfl/patriots/2026/12/28/drake-maye-injury-update-return-timeline/93396942007/"
-       },
-       {
-        "label": "Geno Smith MCL sprain",
-        "url": "https://clutchpoints.com/nfl/new-york-jets/jets-news-geno-smith-mcl-sprain-vikings-game-twist"
+        "label": "Ravens Monday walkthrough report",
+        "url": "https://www.baltimoreravens.com/news/injury-report-nate-wiggins-kyle-hamilton-marlon-humphrey-week-17-whos-practicing-whos-not"
        }
       ]
      },
      {
-      "headline": "Weather: no game today, cold and calm for Thursday in Cincinnati",
+      "headline": "Weather: no game until Thursday, cold and calm in Cincinnati",
       "paragraphs": [
-       "There is no game today. The next kickoff is Baltimore at Cincinnati on Thursday at 8:15 p.m. ET. The current forecast for Thursday night in Cincinnati is mostly cloudy with a low around 27 degrees, a light south wind around 4 mph, and about a 10 percent chance of wintry precipitation.",
-       "How to use it: that is cold, but calm. Treat it as context for how the game may look, never as a totals edge by itself. Inactives for Thursday land about 90 minutes before kickoff."
+       "There is no game today or tomorrow. Week 17 opens Thursday at 8:15 p.m. ET with Baltimore at Cincinnati. Thursday night in Cincinnati looks partly cloudy with a low around 27 degrees, a light south wind around 4 mph, and about a 10 percent chance of wintry precipitation.",
+       "How to use it: cold, but calm. That is context for how the game may look \u2014 never a totals edge by itself. Thursday inactives land about 90 minutes before kickoff."
       ],
-      "takeaway": "Thursday in Cincinnati looks cold and calm; weather is context, not a reason to bet a total.",
+      "takeaway": "Thursday in Cincinnati looks cold and calm; treat the weather as context, not a reason to bet a total.",
       "evidence_ids": [
-       "ev-weather-2026-12-29-am"
+       "ev-weather-2026-12-29-pm"
       ],
       "sources": [
        {
         "label": "Cincinnati 10-day forecast",
         "url": "https://weather.com/us/ohio/city/cincinnati/tenday"
-       },
-       {
-        "label": "Week 17 schedule finalized",
-        "url": "https://www.patriots.com/news/patriots-broncos-week-17-game-to-be-played-on-january-3-at-8-20-pm"
        }
       ]
      }
@@ -184,45 +173,19 @@
     "icon": "\ud83d\udca1",
     "items": [
      {
-      "headline": "The cards this morning: all three pass, and that is the honest answer",
+      "headline": "The cards tonight, in real numbers",
       "paragraphs": [
-       "The board this morning still shows Week 16 \u2014 every game played, no live prices \u2014 and all three headline cards read no play: Hit Rate, Balanced, and Value, with no selection, line, or price on any of them. That is not the app being broken. There is simply no current-week game left to price, and the board has not flipped to Week 17 yet.",
-       "A quick refresher for when it does flip: Hit Rate is the supported pick that looks most likely to win \u2014 it trades value for win probability, and Hit Rate is not profit rate. Balanced is a strong pick without paying too much, a good starting point. Value is the model's plus-EV play. The board refreshes every morning and evening, so check back after the next refresh for real Week 17 cards."
+       "The board tonight still shows Week 16, with all three headline cards passing: Hit Rate: no play; Balanced: no play; Value: no play. That is not the app being broken. Week 16 is finished and the board has not flipped to Week 17 yet, so there is no live price to bet. For when it does flip: Hit Rate is the supported pick that looks most likely to win \u2014 it trades value for win probability, and Hit Rate is not profit rate. Balanced is a strong pick without paying too much, a good starting point. Value is the model's plus-EV play.",
+       "Quarterback news is moving Week 17 lines at the books before the board flips \u2014 the Giants are the clearest case, with Winston now starting. That is what Check is for: tap Check, type in your book's line and price, and the app runs that exact number back through the model and evaluator for a bet or no-bet verdict on your price, not the board's stale one. It is a full re-evaluation, not a blind override. And when you do bet, let the app set the stake from your bankroll and staking aggressiveness \u2014 it is deliberately conservative."
       ],
-      "takeaway": "No live card exists this morning; wait for the Week 17 flip, then judge real numbers.",
+      "takeaway": "Judge tonight's cards on the real numbers above \u2014 and check the listed quarterback before you bet any of them.",
       "evidence_ids": [
-       "ev-board-2026-12-29-am"
+       "ev-board-2026-12-29-pm"
       ],
       "sources": [
        {
         "label": "NFL EDGE live board",
         "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-       },
-       {
-        "label": "Week 17 schedule finalized",
-        "url": "https://www.patriots.com/news/patriots-broncos-week-17-game-to-be-played-on-january-3-at-8-20-pm"
-       }
-      ]
-     },
-     {
-      "headline": "Check is how you bet your book's number when news breaks first",
-      "paragraphs": [
-       "Quarterback news like McCarthy's thumb can move a line at your book before the board refreshes, and your book may not be DraftKings or FanDuel anyway. That is what Check is for: tap Check, type in your book's line and price, and the app runs that exact number back through its model and evaluator and gives you a bet or no-bet verdict on your price. It is a full re-evaluation, not a blind override.",
-       "One timing note, and it is specific: McCarthy's MRI result is a real pending event. If a Giants price looks tempting before that result is known, you are guessing at the quarterback. Once the starter is clear and Check says bet at your book's number, a good number in hand beats hoping for a better one later."
-      ],
-      "takeaway": "When your book moves before the board does, Check re-judges your exact line and price.",
-      "evidence_ids": [
-       "ev-board-2026-12-29-am",
-       "ev-injuries-2026-12-29-am"
-      ],
-      "sources": [
-       {
-        "label": "NFL EDGE live board",
-        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
-       },
-       {
-        "label": "McCarthy hand X-rays and MRI",
-        "url": "https://www.thescore.com/nfl/news/3695161"
        }
       ]
      }
@@ -235,15 +198,47 @@
     "mode": "learning",
     "items": [
      {
-      "headline": "Push: when the final margin lands exactly on the spread",
+      "headline": "The hook: why -3.5 and -3 are different bets",
       "paragraphs": [
-       "A push is a tie against the spread. Hypothetical example: you bet a team at +7 and that team loses by exactly seven points. You did not win, because you needed to lose by six or fewer. You did not lose, because seven points of cushion covered a seven-point loss exactly. Your stake is returned.",
-       "Pushes only happen on whole numbers. A spread of +7 can push; a spread of +7.5 cannot, because a team cannot lose by half a point. That half point is exactly what you are paying for when a price looks a little steeper at +7.5 than at +7."
+       "Here is a clearly hypothetical example. Say a favorite is -3 at one book and -3.5 at another. That extra half point is called the hook. If the favorite wins by exactly three \u2014 one of the most common margins in football \u2014 the -3 bet pushes and your stake comes back, while the -3.5 bet loses outright. Same team, same game, different result, decided by half a point.",
+       "The lesson is not that -3.5 is always bad. It is that the hook has a real price, so compare books before you bet: -120 means every $1.20 you risk wins $1, and paying extra juice to buy the hook back can be worth it or not depending on the price. Run both numbers through Check and let the app tell you which one is actually the better bet."
       ],
-      "takeaway": "A push returns your stake, and it can only happen on a whole-number spread, never on a half point.",
+      "takeaway": "The hook matters most on key numbers like three: -3 pushes where -3.5 loses, so always compare the half point across books.",
+      "editorial_only": true,
       "evidence_ids": [],
-      "sources": [],
-      "editorial_only": true
+      "sources": []
+     }
+    ]
+   },
+   {
+    "id": "market-watch",
+    "title": "Line Movement",
+    "icon": "\ud83d\udc40",
+    "items": [
+     {
+      "headline": "Week 17 lines have moved with the quarterback news",
+      "paragraphs": [
+       "All of tonight's movement in one place. Cincinnati is -8.5 over Baltimore at DraftKings and FanDuel \u2014 Ravens +8.5 at -115, Bengals -8.5 at -105, total 51.5 \u2014 up from Cincinnati -7 when this line was first tracked on Dec. 25. That is the Brissett-for-Lamar gap getting priced in, with Baltimore's secondary questions on top. Dallas is -3.5 over the Giants at FanDuel, up from -2.5 on Dec. 25, as the market digests Winston starting. Chicago is -4.5 over Detroit, up from -3.5, after Detroit's Monday win set up Sunday's NFC North decider. Minnesota is -4.5 at the Jets, up from -3.5, while Geno Smith's status stays unresolved. Buffalo has steamed to -17.5 at Miami from -15.5.",
+       "What it means: the books have already charged you for the quarterback news in the settled cases \u2014 Cincinnati and Dallas are not secrets anymore. If your book is still offering yesterday's number on any of these, that is exactly when Check earns its keep: type in your book's line and price and get a verdict on your number. And if Check says bet at a good number your book has right now, bet it now \u2014 a good number today beats a hoped-for number on Sunday, because waiting lets the line drift against you too."
+      ],
+      "takeaway": "Cincinnati, Dallas, Chicago and Minnesota have all moved since Dec. 25; if your book lags the move, Check your number and take it.",
+      "evidence_ids": [
+       "ev-lines-2026-12-29-pm"
+      ],
+      "sources": [
+       {
+        "label": "Week 17 opening lines",
+        "url": "https://www.covers.com/nfl/week-17-odds-opening-lines-2026"
+       },
+       {
+        "label": "Giants at Cowboys odds",
+        "url": "https://www.fanduel.com/research/cowboys-vs-giants-predictions-odds-picks-best-bets-for-nfl-week-17-2026"
+       },
+       {
+        "label": "Ravens at Bengals odds",
+        "url": "https://rg.org/news/football/ravens-vs-bengals-odds-new-years-eve-tnf-spread-total-picks"
+       }
+      ]
      }
     ]
    },
@@ -253,24 +248,27 @@
     "icon": "\u2705",
     "items": [
      {
-      "headline": "Settle Monday honestly, then let the board flip",
+      "headline": "Write down the quarterback you are betting on",
       "paragraphs": [
-       "Today's job is bookkeeping, not betting. If you played Monday's Balanced card, log it as what it was: a push. Settlement in the app is manual \u2014 there is no auto-settle \u2014 so the tracker only works if you are honest with yourself. Log the pushes and the losers, not just the wins.",
-       "Then stop. No game today, no live card this morning. Come back after the board flips to Week 17, look at the real Hit Rate, Balanced, and Value cards, and run your own book's number through Check before you bet anything."
+       "Week 17 is backup-quarterback season: Winston for the Giants, Brissett for Baltimore, DeVito for New England, maybe Klubnik for the Jets. Before you place anything this week, write one line in your notes: the starter you assumed and the price you got. If the starter changes after you bet, you will know immediately whether your ticket is still the bet you meant to make \u2014 and Check can re-price the new situation in seconds.",
+       "One more thing, because it decides whether any of this works: settlement is manual. There is no auto-settle quietly fixing your record. Log the losers too. The tracker only helps if you are honest with yourself."
       ],
-      "takeaway": "Log Monday's push honestly, and wait for the Week 17 board before looking for a bet.",
+      "takeaway": "Note the assumed starter and your price on every Week 17 bet, and log the losers \u2014 settlement is manual, so honesty is the system.",
       "evidence_ids": [
-       "ev-result-2026-12-29-am",
-       "ev-board-2026-12-29-am"
+       "ev-injuries-2026-12-29-pm"
       ],
       "sources": [
        {
-        "label": "Lions 17, Giants 10 recap",
-        "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/28/detroit-lions-new-york-giants-monday-night-football-live-updates-score--live/93395701007/"
+        "label": "Week 17 injury report updates",
+        "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs"
        },
        {
-        "label": "NFL EDGE live board",
-        "url": "https://nfl.tkhermes.duckdns.org/api/v1/product/latest"
+        "label": "Lamar Jackson done for the season",
+        "url": "https://www.baltimoreravens.com/news/lamar-jackson-done-for-2026-ryan-eckley-bilhal-kone-joins-53-week-17"
+       },
+       {
+        "label": "Ravens Monday walkthrough report",
+        "url": "https://www.baltimoreravens.com/news/injury-report-nate-wiggins-kyle-hamilton-marlon-humphrey-week-17-whos-practicing-whos-not"
        }
       ]
      }
