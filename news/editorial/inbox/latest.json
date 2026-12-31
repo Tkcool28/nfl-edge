@@ -1,61 +1,61 @@
 {
  "schema_version": "NFL_EDGE_DAILY_NEWS_EDITORIAL_SUBMISSION_V1",
- "submitted_at_utc": "2026-12-31T01:09:39Z",
- "research_generated_at_utc": "2026-12-31T01:09:39Z",
+ "submitted_at_utc": "2026-12-31T13:17:09Z",
+ "research_generated_at_utc": "2026-12-31T13:17:09Z",
  "evidence": [
   {
-   "evidence_id": "ev-thursday-final-2026-12-30-pm",
+   "evidence_id": "ev-thursday-final-2026-12-31-am",
    "category": "injury",
    "verification": "REPORTED",
-   "fact": "Wednesday final designations for Baltimore at Cincinnati Thursday 8:15 p.m. ET: Ravens S Kyle Hamilton (groin), CB Marlon Humphrey (stinger), CB Chidobe Awuzie (neck) and LT Ronnie Stanley (ankle) are all OUT, per Cincinnati's official Wednesday report; S Jaylinn Hawkins (back) went on injured reserve Tuesday. Bengals QB Joe Burrow (ribs) and RB Chase Brown (ankle) were full all week with no designation; Bengals out: CB Dax Hill (concussion), LB Swayze Bozeman (neck), DE Cedric Johnson (shoulder), G Dalton Risner (illness/knee), DE Shemar Stewart (knee). Cincinnati 10-5 clinches the AFC North with a win. Inactives about 90 minutes before kickoff Thursday.",
-   "interpretation": "The Humphrey upgrade from Tuesday morning did not survive Wednesday: Baltimore's secondary is missing Hamilton, Humphrey, Awuzie and Hawkins against Burrow, and Stanley is out too. Cincinnati's quarterback and lead back are set.",
+   "fact": "Thursday Baltimore at Cincinnati 8:15 p.m. ET final designations unchanged overnight: Ravens S Kyle Hamilton (groin), CB Marlon Humphrey, CB Chidobe Awuzie (neck) and LT Ronnie Stanley (ankle) are OUT; S Jaylinn Hawkins is on injured reserve; CB Nate Wiggins returns from concussion and Carson Vinson starts at left tackle. Bengals QB Joe Burrow (ribs) and RB Chase Brown (ankle) practiced fully with no designation; CB Dax Hill, G Dalton Risner, DE Shemar Stewart, DE Cedric Johnson and LB Swayze Bozeman are out.",
+   "interpretation": "Baltimore's secondary is thin against Burrow; the news is final, inactives are confirmation.",
+   "app_guidance": "Judge Thursday on price; check inactives about 90 minutes before kickoff.",
    "sources": [
     {
      "label": "Week 17 Ravens-Bengals injury report",
      "url": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
     },
     {
-     "label": "Ravens rule out Hamilton, Humphrey, Awuzie, Stanley",
-     "url": "https://www.nbcsports.com/nfl/baltimore-ravens/rumor-mill"
+     "label": "Ravens at Bengals odds and injuries, Dec 31",
+     "url": "https://linesmart.app/nfl/games/baltimore-ravens-at-cincinnati-bengals-2026-12-31/"
     }
    ]
   },
   {
-   "evidence_id": "ev-qbs-2026-12-30-pm",
+   "evidence_id": "ev-qbs-2026-12-31-am",
    "category": "injury",
    "verification": "REPORTED",
-   "fact": "Wednesday QB update: Jets QB Geno Smith (low-grade MCL sprain) was a limited participant in Wednesday's walkthrough; coach Aaron Glenn reiterated Smith starts Sunday vs Minnesota if healthy, otherwise rookie Cade Klubnik makes his first start. Settled starters unchanged from the morning: Jameis Winston for the Giants Sunday at Dallas (J.J. McCarthy fractured thumb), Jacoby Brissett for Baltimore Thursday (Lamar Jackson done), Tommy DeVito for New England Sunday night vs Denver (Drake Maye not practicing), Kyle McCord for Miami Sunday vs Buffalo (Malik Willis done).",
-   "interpretation": "Smith practicing in a limited role is a step toward playing, but Sunday's starter is still undecided; the other four are settled.",
+   "fact": "Jets QB Geno Smith (low-grade MCL sprain) was limited in Wednesday's walkthrough; coach Aaron Glenn reiterated Smith starts Sunday vs Minnesota if healthy, otherwise rookie Cade Klubnik makes his first start; the Jets' first full practice is Thursday. Settled starters from the evening brief remain: Jameis Winston (Giants), Jacoby Brissett (Ravens Thursday), Tommy DeVito (Patriots), Kyle McCord (Dolphins).",
+   "interpretation": "Only the Jets game still has a quarterback name to resolve.",
+   "app_guidance": "Watch Thursday's full practice report for Smith; the other four are price questions.",
    "sources": [
     {
      "label": "Geno Smith limited Wednesday, starts if healthy",
      "url": "https://www.newyorkjets.com/news/jets-geno-smith-declares-if-doctors-clear-me-i-will-play-in-week-17-vs-vikings-12-30-2026"
-    },
-    {
-     "label": "Geno Smith limited practice Wednesday",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-to-be-a-limited-practice-participant-on-wednesday"
     }
    ]
   },
   {
-   "evidence_id": "ev-weather-2026-12-30-pm",
+   "evidence_id": "ev-weather-2026-12-31-am",
    "category": "weather",
    "verification": "REPORTED",
-   "fact": "No NFL game today, Wednesday. Next kickoff Baltimore at Cincinnati Thursday 8:15 p.m. ET: Thursday night in Cincinnati partly cloudy, low around 28 degrees, south wind about 4 mph, about a 10 percent chance of wintry precipitation — unchanged from the morning forecast.",
-   "interpretation": "Cold and calm Thursday; weather is context, not a totals edge.",
+   "fact": "Cincinnati Thursday kickoff window: about 34 degrees and cloudy at 8 p.m. ET, about 32 degrees at 9 p.m., south-southeast wind about 4 mph, about a 3 percent chance of wintry precipitation.",
+   "interpretation": "Cold and calm; context only, not a totals edge.",
+   "app_guidance": "Treat weather as context; inactives about 90 minutes before kickoff are the last check.",
    "sources": [
     {
-     "label": "Cincinnati 10-day forecast",
-     "url": "https://weather.com/us/ohio/city/cincinnati/tenday"
+     "label": "Cincinnati hourly forecast",
+     "url": "https://weather.com/us/ohio/city/cincinnati/hourbyhour"
     }
    ]
   },
   {
-   "evidence_id": "ev-board-2026-12-30-pm",
+   "evidence_id": "ev-board-2026-12-31-am",
    "category": "market",
    "verification": "REPORTED",
-   "fact": "App board read Wednesday evening after the evening refresh window was still generated 2026-12-29T12:09:50Z, showing Week 16 with empty market boards on all 16 games. Headline cards: Hit Rate NO_PLAY, Balanced NO_PLAY, Value NO_PLAY. Week 16 games still list J.J. McCarthy for the Giants and Shedeur Sanders at Jacoby Brissett for Baltimore. The app has not flipped to Week 17 and does not yet show Winston starting for the Giants or Thursday's Baltimore-Cincinnati game.",
-   "interpretation": "Use the board's real numbers; where it has not caught up to news or prices, Check re-prices your book's number.",
+   "fact": "App board read Thursday morning was still generated 2026-12-29T12:09:50Z, showing Week 16 with empty market boards on all 16 games. Headline cards: Hit Rate NO_PLAY, Balanced NO_PLAY, Value NO_PLAY, each with no selection, line, book or recommended units. It still lists J.J. McCarthy for the Giants, so it has not caught up to Winston, and Thursday's Baltimore at Cincinnati game is not on it.",
+   "interpretation": "The Week 17 board has not landed; there is no live board price to bet.",
+   "app_guidance": "Use Check on your book's exact line and price until the board flips.",
    "sources": [
     {
      "label": "NFL EDGE live board",
@@ -64,30 +64,27 @@
    ]
   },
   {
-   "evidence_id": "ev-lines-2026-12-30-pm",
+   "evidence_id": "ev-lines-2026-12-31-am",
    "category": "market",
    "verification": "REPORTED",
-   "fact": "Wednesday evening lines: Cincinnati -11.5 at DraftKings and -10.5 at FanDuel over Baltimore, total 51.5 at both, after Wednesday's final designations ruled Hamilton, Humphrey, Awuzie and Stanley out; the morning brief had Cincinnati -10.5 at both books. Settled Sunday lines held through Wednesday: Dallas -3.5 over the Giants (total 53.5), Chicago -5.5 over Detroit, Minnesota -4.5 at the Jets, Buffalo about -17.5 at Miami.",
-   "interpretation": "DraftKings charged another point for Wednesday's Baltimore news while FanDuel held -10.5, so the same opinion costs different points depending on your book; the Sunday numbers did not move.",
+   "fact": "Thursday morning lines held overnight from Wednesday evening: Cincinnati -11.5 at DraftKings and -10.5 at FanDuel over Baltimore, total 51.5 at both, checked early Thursday morning Eastern. Wednesday morning both books were -10.5; DraftKings moved after Wednesday's final designations.",
+   "interpretation": "The books have charged for Baltimore's news and DraftKings charged a point extra; the disagreement remains.",
+   "app_guidance": "Shop the exact number and run it through Check; if a good number passes Check, bet it rather than waiting for drift.",
    "sources": [
     {
      "label": "Ravens at Bengals odds by book",
-     "url": "https://thesportingbase.com/us/nfl-tips-odds"
-    },
-    {
-     "label": "Ravens at Bengals odds, DraftKings and FanDuel",
-     "url": "https://agentbets.ai/odds/nfl/baltimore-ravens-vs-cincinnati-bengals/"
+     "url": "https://linesmart.app/nfl/games/baltimore-ravens-at-cincinnati-bengals-2026-12-31/"
     }
    ]
   }
  ],
  "article": {
   "schema_version": "NFL_EDGE_DAILY_NEWS_V1",
-  "edition": "Evening Brief",
-  "title": "NFL EDGE Wednesday Evening Brief",
-  "dek": "Baltimore ruled out Hamilton, Humphrey, Awuzie and Stanley for Thursday, DraftKings pushed Cincinnati to -11.5, and Geno Smith got back on the practice field in a limited role.",
-  "published_at_utc": "2026-12-31T01:09:39Z",
-  "research_generated_at_utc": "2026-12-31T01:09:39Z",
+  "edition": "Morning Brief",
+  "title": "NFL EDGE Thursday Morning Brief",
+  "dek": "Thursday night is set with Baltimore missing Hamilton, Humphrey, Awuzie and Stanley, the Cincinnati line held overnight at -11.5 and -10.5 depending on the book, and Geno Smith's first full practice is today's quarterback watch.",
+  "published_at_utc": "2026-12-31T13:17:09Z",
+  "research_generated_at_utc": "2026-12-31T13:17:09Z",
   "sections": [
    {
     "id": "what-matters",
@@ -95,14 +92,14 @@
     "icon": "📰",
     "items": [
      {
-      "headline": "Thursday is set, and it is bad for Baltimore: Hamilton, Humphrey, Awuzie and Stanley all out",
+      "headline": "Game day in Cincinnati, and Baltimore's news did not get better overnight",
       "paragraphs": [
-       "No game tonight, so Thursday night is the whole ballgame: Baltimore at Cincinnati, 8:15 p.m. ET, with 10-5 Cincinnati able to clinch the AFC North with a win. Wednesday's final designations settled it the hard way for Baltimore. Safety Kyle Hamilton (groin), cornerback Marlon Humphrey (stinger), cornerback Chidobe Awuzie (neck) and left tackle Ronnie Stanley (ankle) are all out. Add safety Jaylinn Hawkins, who went on injured reserve Tuesday, and that is three secondary starters plus Hawkins missing against Joe Burrow. The Humphrey upgrade we reported this morning did not survive the day.",
-       "Cincinnati's side is clean where it counts: Burrow (ribs) and Chase Brown (ankle) were full all week with no designation. The Bengals ruled out cornerback Dax Hill (concussion), guard Dalton Risner (illness/knee) and three others. How to use it in the app: this news is final, not pending — inactives about 90 minutes before kickoff Thursday are just confirmation. Judge Thursday on price now, not on hope for better Baltimore news."
+       "Thursday night is the game: Baltimore at Cincinnati, 8:15 p.m. ET, with Cincinnati able to clinch the AFC North with a win. Nothing changed overnight on the final designations. Safety Kyle Hamilton, cornerbacks Marlon Humphrey and Chidobe Awuzie, and left tackle Ronnie Stanley are all out for Baltimore, and safety Jaylinn Hawkins is on injured reserve. Cornerback Nate Wiggins is back from a concussion, and Carson Vinson starts at left tackle. That is a thin secondary against Joe Burrow.",
+       "Cincinnati's key names are clean: Burrow and Chase Brown practiced fully with no designation. The Bengals are missing cornerback Dax Hill, guard Dalton Risner and three others, but the headline gap is Baltimore's. How to use it in the app: this news is final, not pending. Inactives about 90 minutes before kickoff are confirmation, not a rescue. Judge Thursday on the price you can actually get."
       ],
-      "takeaway": "Hamilton, Humphrey, Awuzie and Stanley are all out Thursday; Burrow and Brown are full go, so Thursday is a price question now.",
+      "takeaway": "Hamilton, Humphrey, Awuzie and Stanley are out, Burrow and Brown are full go, so Thursday is a price question.",
       "evidence_ids": [
-       "ev-thursday-final-2026-12-30-pm"
+       "ev-thursday-final-2026-12-31-am"
       ],
       "sources": [
        {
@@ -112,14 +109,14 @@
       ]
      },
      {
-      "headline": "Quarterback news, grouped: Geno Smith practiced limited, the rest stayed settled",
+      "headline": "Quarterback news, grouped: today is Geno Smith's first full practice",
       "paragraphs": [
-       "Jets: Geno Smith (knee) was a limited participant in Wednesday's walkthrough, and coach Aaron Glenn said again that Smith starts Sunday against Minnesota if he is healthy. If he cannot go, rookie Cade Klubnik makes his first start. That is a step toward Smith playing, not a decision — his practice week is still the pending event, with inactives about 90 minutes before kickoff Sunday.",
-       "Everyone else is settled, same as this morning. Giants: Jameis Winston starts Sunday at Dallas, 1:00 p.m. ET, with J.J. McCarthy's thumb fractured. Ravens: Jacoby Brissett starts Thursday with Lamar Jackson done. Patriots: Tommy DeVito stays in Sunday night against Denver with Drake Maye not practicing. Dolphins: Kyle McCord starts Sunday against Buffalo with Malik Willis done. How to use it: four of these five are price questions, not news questions. Only the Jets game still has a name to wait on."
+       "Jets: Geno Smith was limited in Wednesday's walkthrough with a low-grade knee sprain, and coach Aaron Glenn said again that Smith starts Sunday against Minnesota if he is healthy. If he cannot go, rookie Cade Klubnik makes his first start. Today matters because it is the Jets' first full practice of the week — that report is the next real signal, ahead of inactives about 90 minutes before kickoff Sunday.",
+       "The rest stayed settled. Giants: Jameis Winston starts Sunday at Dallas. Ravens: Jacoby Brissett starts tonight. Patriots: Tommy DeVito stays in Sunday night against Denver. Dolphins: Kyle McCord starts Sunday against Buffalo. How to use it: four of these five are price questions, not news questions. Only the Jets game still has a name to wait on, and today's practice report is when to check it."
       ],
-      "takeaway": "Smith practiced limited Wednesday and starts Sunday if healthy; Winston, Brissett, DeVito and McCord are confirmed starters.",
+      "takeaway": "Smith's first full practice is today and he starts Sunday if healthy; Winston, Brissett, DeVito and McCord are settled.",
       "evidence_ids": [
-       "ev-qbs-2026-12-30-pm"
+       "ev-qbs-2026-12-31-am"
       ],
       "sources": [
        {
@@ -129,19 +126,19 @@
       ]
      },
      {
-      "headline": "Weather: still cold and calm Thursday in Cincinnati",
+      "headline": "Weather: cold and calm for tonight's kickoff in Cincinnati",
       "paragraphs": [
-       "Thursday night in Cincinnati still looks partly cloudy with a low around 28 degrees, a light south wind around 4 mph, and about a 10 percent chance of wintry precipitation — unchanged from this morning. No game tonight, so this is the only kickoff window that matters right now.",
-       "How to use it: cold, but calm. That is context for how the game may look — never a totals edge by itself. Thursday inactives land about 90 minutes before kickoff."
+       "Tonight in Cincinnati looks cloudy and cold, about 34 degrees at kickoff and about 32 degrees an hour later, with a light wind around 4 mph and only about a 3 percent chance of wintry precipitation. A little warmer than the low we quoted last night, same story otherwise.",
+       "How to use it: cold, but calm. That is context for how the game may look — never a totals edge by itself. Your last clean personnel check is inactives about 90 minutes before kickoff."
       ],
-      "takeaway": "Thursday in Cincinnati looks cold and calm; treat the weather as context, not a reason to bet a total.",
+      "takeaway": "Tonight in Cincinnati looks cold and calm; treat the weather as context, not a reason to bet a total.",
       "evidence_ids": [
-       "ev-weather-2026-12-30-pm"
+       "ev-weather-2026-12-31-am"
       ],
       "sources": [
        {
-        "label": "Cincinnati 10-day forecast",
-        "url": "https://weather.com/us/ohio/city/cincinnati/tenday"
+        "label": "Cincinnati hourly forecast",
+        "url": "https://weather.com/us/ohio/city/cincinnati/hourbyhour"
        }
       ]
      }
@@ -155,12 +152,12 @@
      {
       "headline": "The board still has not flipped — here are the real numbers",
       "paragraphs": [
-       "Plainly: the board tonight still shows Week 16, generated yesterday, with empty market boards and all three headline cards passing: Hit Rate: no play; Balanced: no play; Value: no play. It still lists J.J. McCarthy for the Giants' Monday game, so it has not caught up to Winston starting Sunday, and Thursday's Baltimore at Cincinnati game is not on it at all. That is not a broken app — Week 16 is finished and the Week 17 board has not landed yet, so there is no live price on the board to bet.",
-       "For when it flips, know what each card is for. Hit Rate is the supported pick that looks most likely to win — it trades value for win probability, and Hit Rate is not profit rate. Balanced is a strong pick without paying too much, a good starting point for a new bettor. Value is NFL EDGE's plus-EV play. Until the flip, Check is your bridge: tap Check, type in your book's line and price — Thursday's -10.5 or -11.5, whichever your book shows — and the app runs that exact number back through NFL EDGE for a bet or no-bet verdict on your price. Full re-evaluation, not a blind override. And when you bet, let the app set the stake from your bankroll and staking aggressiveness — it is deliberately conservative."
+       "Plainly: the board this morning still shows Week 16, generated Tuesday, with empty market boards and all three headline cards passing: Hit Rate: no play; Balanced: no play; Value: no play. It still lists J.J. McCarthy for the Giants, so it has not caught up to Winston starting Sunday, and tonight's Baltimore at Cincinnati game is not on it at all. That is not a broken app — Week 16 is finished and the Week 17 board has not landed yet, so there is no live price on the board to bet.",
+       "For when it flips, know what each card is for. Hit Rate is the supported pick that looks most likely to win — it trades value for win probability, and Hit Rate is not profit rate. Balanced is a strong pick without paying too much, a good starting point for a new bettor. Value is NFL EDGE's plus-EV play. Until the flip, Check is your bridge: tap Check, type in your book's line and price — tonight's -10.5 or -11.5, whichever your book shows — and the app runs that exact number back through NFL EDGE for a bet or no-bet verdict on your price. Full re-evaluation, not a blind override. And when you bet, let the app set the stake from your bankroll and staking aggressiveness — it is deliberately conservative."
       ],
-      "takeaway": "All three cards say no play because the Week 17 board has not landed; use Check on your book's Thursday number in the meantime.",
+      "takeaway": "All three cards say no play because the Week 17 board has not landed; use Check on your book's number tonight.",
       "evidence_ids": [
-       "ev-board-2026-12-30-pm"
+       "ev-board-2026-12-31-am"
       ],
       "sources": [
        {
@@ -178,12 +175,12 @@
     "mode": "learning",
     "items": [
      {
-      "headline": "Hook numbers: why -10.5 and -11.5 are different bets",
+      "headline": "The vig: why -115 and -105 are different prices for the same opinion",
       "paragraphs": [
-       "Here is a clearly hypothetical example. Say Team A is favored by 10.5 points at one book and 11.5 at another. That one point is not decoration. Football margins land on certain numbers more often than others — 3, 7 and 10 are the big ones — and 11 sits right next to 10. If Team A wins by exactly 11, the -10.5 ticket cashes and the -11.5 ticket loses. Same team, same game, opposite result, decided by one point you shopped or did not shop.",
-       "Why it matters to you: a half point that crosses a common margin is worth more than a half point that does not. So when two books disagree by a point, do not average them in your head — run the exact line and price your book offers through Check, and let NFL EDGE tell you whether your number is still a bet."
+       "Here is a clearly hypothetical example. Say you like Team A, and one book prices that side at -115 while another prices the same side, same line, at -105. The vig — the book's cut, also called juice — is built into that price. At -115, every $1.15 you risk wins $1. At -105, every $1.05 you risk wins $1. Same team, same line, same opinion. The second ticket simply pays you more for being right, and costs you less when you are wrong.",
+       "Why it matters to you: you cannot control whether the kick goes through, but you can control the price you pay. So before you bet, compare the exact line and price your book offers against another book if you have one, then run your number through Check and let NFL EDGE tell you whether your price is still a bet."
       ],
-      "takeaway": "One point across a common margin can flip a ticket from cash to loss, so always Check the exact line your book offers.",
+      "takeaway": "The vig is the book's cut inside the price, so shopping -105 over -115 pays you more for the same opinion.",
       "editorial_only": true,
       "evidence_ids": [],
       "sources": []
@@ -196,19 +193,19 @@
     "icon": "👀",
     "items": [
      {
-      "headline": "DraftKings pushed Cincinnati to -11.5 after Wednesday's designations; FanDuel held -10.5",
+      "headline": "Thursday's line held overnight: DraftKings -11.5, FanDuel -10.5, total 51.5",
       "paragraphs": [
-       "All of the movement in one place. This morning Cincinnati was -10.5 over Baltimore at both DraftKings and FanDuel, total 51.5. After Wednesday's final designations ruled Hamilton, Humphrey, Awuzie and Stanley out, DraftKings moved to Cincinnati -11.5 while FanDuel held -10.5, total still 51.5 at both. That is a full point of disagreement between the two books on the same game. The settled Sunday lines held through Wednesday: Dallas -3.5 over the Giants with a 53.5 total, Chicago -5.5 over Detroit, Minnesota -4.5 at the Jets, and Buffalo about -17.5 at Miami. The board has not caught any of this yet, since it has not flipped to Week 17.",
-       "What it means: the books have now charged you for all of Thursday's Baltimore news, and DraftKings charged extra. Cincinnati -11.5 is a different bet than Cincinnati -10.5, and both are a long way from the -8.5 of Tuesday evening. So shop the number, then verify it: tap Check, type in your book's line and price, and the app runs that exact number back through NFL EDGE for a bet or no-bet verdict on your price. If your book still has a good number and Check says bet, bet it now — Thursday's news is final, and waiting only lets the price drift further."
+       "All of the movement in one place. Wednesday morning Cincinnati was -10.5 over Baltimore at both DraftKings and FanDuel. After Wednesday's final designations ruled Hamilton, Humphrey, Awuzie and Stanley out, DraftKings moved to Cincinnati -11.5 while FanDuel held -10.5. Overnight into this morning, both numbers held exactly there, with the total still 51.5 at both books. No new move, and still a full point of disagreement between the two books on the same game. The board has not caught any of this yet, since it has not flipped to Week 17.",
+       "What it means: the books have charged you for all of Baltimore's news, and DraftKings charged extra. Cincinnati -11.5 is a different bet than Cincinnati -10.5. So shop the number, then verify it: tap Check, type in your book's line and price, and the app runs that exact number back through NFL EDGE for a bet or no-bet verdict on your price. If your book still has a good number and Check says bet, bet it now — tonight's news is final, and waiting only lets the price drift further."
       ],
-      "takeaway": "DraftKings is Cincinnati -11.5, FanDuel -10.5, total 51.5; Sunday's settled lines held, so your book's exact number is worth a Check.",
+      "takeaway": "DraftKings held Cincinnati -11.5 and FanDuel -10.5 overnight, total 51.5, so your book's exact number is worth a Check.",
       "evidence_ids": [
-       "ev-lines-2026-12-30-pm"
+       "ev-lines-2026-12-31-am"
       ],
       "sources": [
        {
         "label": "Ravens at Bengals odds by book",
-        "url": "https://thesportingbase.com/us/nfl-tips-odds"
+        "url": "https://linesmart.app/nfl/games/baltimore-ravens-at-cincinnati-bengals-2026-12-31/"
        }
       ]
      }
@@ -220,19 +217,19 @@
     "icon": "✅",
     "items": [
      {
-      "headline": "Shop Thursday's point before you bet it",
+      "headline": "Set your price limit before kickoff, then do the Thursday check",
       "paragraphs": [
-       "Today's practical move: if you are betting Thursday, compare your book's Cincinnati number against the -10.5 still out there before you tap anything. One point across 11 is exactly the kind of difference that decides tickets, and tonight the two big books disagree by that point. Whichever number you can actually get, run it through Check first and let NFL EDGE re-price it — and let the app set your stake from your bankroll and staking aggressiveness. It is deliberately conservative, on purpose.",
-       "Thursday game? Thursday check. Inactives land about 90 minutes before the 8:15 p.m. ET kickoff, and that is your last clean look at who is actually dressing. And a housekeeping nudge: settlement in the tracker is manual, with no auto-settle, so it only works if you are honest with yourself — log the losers too."
+       "Today's practical move: decide your limit before the game gets close. If you are betting tonight, compare your book's Cincinnati number against the -10.5 still out there, run the exact line and price through Check, and only bet if NFL EDGE says your number is a bet. If the price runs past your limit while you are deciding, that is the market answering for you — do not chase it just because kickoff is near. And let the app set your stake from your bankroll and staking aggressiveness. It is deliberately conservative, on purpose.",
+       "Thursday game? Thursday check. Inactives land about 90 minutes before the 8:15 p.m. ET kickoff, and that is your last clean look at who is actually dressing."
       ],
-      "takeaway": "Compare your book's Thursday number to -10.5, run it through Check, and log the result honestly either way.",
+      "takeaway": "Compare your book's number to -10.5, run it through Check, and do not chase the price past your limit.",
       "evidence_ids": [
-       "ev-lines-2026-12-30-pm"
+       "ev-lines-2026-12-31-am"
       ],
       "sources": [
        {
         "label": "Ravens at Bengals odds by book",
-        "url": "https://thesportingbase.com/us/nfl-tips-odds"
+        "url": "https://linesmart.app/nfl/games/baltimore-ravens-at-cincinnati-bengals-2026-12-31/"
        }
       ]
      }
